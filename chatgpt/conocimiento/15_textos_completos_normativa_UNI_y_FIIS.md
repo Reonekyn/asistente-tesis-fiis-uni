@@ -14031,6 +14031,107 @@ I+D+i que se ejecuten en la UNI.
 10
 
 
+## ── Documento: documentos_uni/01_Reglamentos_UNI/RR_1794-2019_Modifica_Reglamento_Anexo5_Estructura_Tesis ──
+
+
+
+===== Página 1 =====
+Resolución Rectoral No. 179½
+2 6 DIC 2019
+Lima.
+CONSIDERANDO:
+Que, estando a lo acordado por el Consejo Universitario en la sesión ordinaria N°
+2016 se aprobó el Reglamento de Otorgamiento del Grado Académico de Bachiller y
+Título Profesional de la UNI; adicionándose requisitos a los establecidos en los artículos
+Profesional de la UNI, mediante la Resolución Rectoral N° 1741 del 04 de noviembre de
+2016;
+Que, la Comisión Académica del Consejo Universitario mediante el documento del visto, en
+sesión N° 17-2019 del 30 de setiembre de 2019, considerando lo opinado por la Oficina
+Central de Asesoría Legal de la UNI mediante los Oficios N° 1732-2019-OCAL-UNI y N°
+1615-2019-OCAL-UNI, respecto al comunicado de la Superintendencia Nacional de
+Educación Superior Universitaria (SUNEDU), acordó: proponer al Consejo Universitario,
+aprobar las modificaciones de la Segunda Disposición Transitoria y Anexo 5 del
+Reglamento para el Otorgamiento del Grado Académico de Bachiller y Título Profesional
+adjunta;
+25° del Estatuto de la Universidad Nacional de Ingeniería;
+SE RESUELVE:
+5 del Reglamento para el Otorgamiento del Grado Académico de Bachiller y Título
+conforme se muestra a continuación:
+"DISPOSICIONES TRANSITORIAS (...)
+examen de admisión del Periodo Académico 2016 - 1."
+1
+SAUDLCA DEL REPO
+
+===== Página 2 =====
+UNIVERSIDAD NACIONAL DE INGENIERIA
+Resolución Rectoral No. 1794
+2 6 DIC 2019
+Lima.
+"ANEXOS (...)
+ANEXO 5
+REUBLICA DEL PEROÙ
+(PARA TITULO PROFESIONAL)
+Debe contener como mínimo los siguientes aspectos:
+V TÍTULO
+RESUMEN
+/ ABSTRACT
+V PRÓLOGO
+V INDICE
+CAPITULO I. INTRODUCCIÓN
+1.1 Generalidades
+1.2 Descripción del Problema de Investigación
+1.3 Objetivos del Estudio
+1.3.1 Objetivo General
+1.3.2. Objetivos Específicos
+1.4 Antecedentes investigativos (Resumen de tesis, artículos, etc.)
+referidos al tema de investigación
+• CAPITULO II. MARCOS TEORICO Y CONCEPTUAL
+relacionados directamente e indirectamente con la investigación).
+2.1.1...
+212.
+conceptos que se utilizan en la investigación.)
+a) ...
+b)...
+c)...
+2.3 ....
+2
+ania General
+
+===== Página 3 =====
+UNIVERSIDAD NACIONAL DE INGENIERIA
+Resolución Rectoral No. 1794
+2 6 DIC 2019
+Lima.
+3.1 ...
+3.2 ...
+3.1.1...
+3.1.2...
+3.2.1...
+3.2.2...
+4.1 ...
+4.1.1...
+4.1.2...
+4.2 ...
+4.2.1...
+4.2.2...
+• CONCLUSIONES
+• RECOMENDACIONES
+Psychological Association)
+• ANEXOS.
+mediante el artículo precedente.
+Registrese, comuniquese y archivese.
+Marlazar
+Mag. ARMANDO BALTAZAR FRAŃCO
+Secretario General
+Secretaria Gene
+Ta Nacional do
+ABLICA DEL ACT
+Dr. JORGE ELÍAS ALVA HURTADO
+Rector
+genteria
+ECTORADO"
+
+
 ## ── Documento: documentos_uni/01_Reglamentos_UNI/RR_3549-2024_Reglamento_Otorgamiento_Bachiller_y_Titulo_Profesional_VIGENTE ──
 
 

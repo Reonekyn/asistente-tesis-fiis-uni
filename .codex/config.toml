@@ -1,0 +1,5 @@
+# Configuración de Codex para este proyecto (Codex la carga solo si el proyecto es de confianza).
+# Modelo: GPT-6.2 Sol, el insignia de OpenAI (ID de la API: gpt-6.2-sol). Si tu cuenta no lo tiene,
+# elige Sol con /model o en el selector de la app.
+model = "gpt-6.2-sol"
+model_reasoning_effort = "high"

@@ -90,3 +90,23 @@ Notas:
 |---|---|---|
 | [FIC_Guia_de_Tesis_Profesional_2020.pdf](06_Referencia_Otras_Facultades/FIC_Guia_de_Tesis_Profesional_2020.pdf) | Guía de tesis de Ingeniería Civil | [enlace](https://oefic.uni.edu.pe/pdf/Guia%20de%20Tesis%20Profesional%202020.pdf) |
 | [FAUA_Guia_de_Tesis_2025.pdf](06_Referencia_Otras_Facultades/FAUA_Guia_de_Tesis_2025.pdf) | Guía de tesis de Arquitectura | [enlace](https://faua.uni.edu.pe/wp-content/uploads/2025/06/GUIA-DE-TESIS-2025-final.pdf) |
+
+## Agregados después (diciembre 2026)
+
+| Archivo | Qué es | Fuente |
+|---|---|---|
+| [RR_1794-2019_Modifica_Reglamento_Anexo5_Estructura_Tesis.pdf](01_Reglamentos_UNI/RR_1794-2019_Modifica_Reglamento_Anexo5_Estructura_Tesis.pdf) | RR 1794-2019: Anexo 5 con la estructura de cuatro capítulos de la tesis | [enlace](https://drive.google.com/file/d/1-MF29u-dTh8w02U0cYbEEGzbY7QTuFeU/view) |
+| [Estatuto_UNI_Titulo_IV_Investigacion.pdf](01_Reglamentos_UNI/Estatuto_UNI_Titulo_IV_Investigacion.pdf) | Estatuto UNI, título de investigación | [enlace](https://vri.uni.edu.pe/wp-content/uploads/2020/11/ESTATUTO_UNI-Investigacion.pdf) |
+| [RR_1716-2017_Politica_de_Investigacion_UNI.pdf](01_Reglamentos_UNI/RR_1716-2017_Politica_de_Investigacion_UNI.pdf) | Política de investigación UNI | [enlace](https://vri.uni.edu.pe/wp-content/uploads/2019/07/RR-1716-2017.politica-de-investigacion-unipdf.pdf) |
+| [Investigar_en_la_UNI_VRI_2020.pdf](01_Reglamentos_UNI/Investigar_en_la_UNI_VRI_2020.pdf) | Guía «Investigar en la UNI» del VRI | [enlace](https://vri.uni.edu.pe/wp-content/uploads/2020/12/Investigar-en-la-UNI-30-12.pdf) |
+| [Ley_30220_Ley_Universitaria.pdf](07_Normativa_Nacional/Ley_30220_Ley_Universitaria.pdf) | Ley Universitaria | [enlace](https://vri.uni.edu.pe/wp-content/uploads/2017/05/00-Ley-Universitaria-N%C2%BA-30220.pdf) |
+| [RENATI_Reglamento_SUNEDU_texto_integrado_2023.pdf](07_Normativa_Nacional/RENATI_Reglamento_SUNEDU_texto_integrado_2023.pdf) | Reglamento RENATI (SUNEDU), texto integrado | [enlace](https://repositorio.minedu.gob.pe/handle/20.500.12799/8979) |
+| [RCD_174-2019-SUNEDU_modifica_RENATI.pdf](07_Normativa_Nacional/RCD_174-2019-SUNEDU_modifica_RENATI.pdf) | Modificación del RENATI | [enlace](https://static.legis.pe/wp-content/uploads/2019/12/Resoluci%C3%B3n-174-2019-SUNEDU-LP.pdf) |
+| [Ley_30035_Repositorio_Nacional_Acceso_Abierto.pdf](07_Normativa_Nacional/Ley_30035_Repositorio_Nacional_Acceso_Abierto.pdf) | Ley del Repositorio Nacional de acceso abierto | [enlace](https://faolex.fao.org/docs/pdf/per124367.pdf) |
+| [DS_006-2015-PCM_Reglamento_Ley_30035.pdf](07_Normativa_Nacional/DS_006-2015-PCM_Reglamento_Ley_30035.pdf) | Reglamento de la Ley 30035 | [enlace](https://faolex.fao.org/docs/pdf/per158802.pdf) |
+| [Directiva_004-2016-CONCYTEC_Repositorios_RP_087-2016.pdf](07_Normativa_Nacional/Directiva_004-2016-CONCYTEC_Repositorios_RP_087-2016.pdf) | Directiva de repositorios de CONCYTEC | [enlace](https://faolex.fao.org/docs/pdf/per158803.pdf) |
+| [Guia_ALICIA_CONCYTEC_v2.pdf](07_Normativa_Nacional/Guia_ALICIA_CONCYTEC_v2.pdf) | Guía ALICIA 2.0 (metadatos de repositorios) | [enlace](https://portal.concytec.gob.pe/images/publicaciones/guias-doc/guia_ALICIA_version_2.0.pdf) |
+| [Vocabulario_OCDE_FORD_CONCYTEC.html](07_Normativa_Nacional/Vocabulario_OCDE_FORD_CONCYTEC.html) | Vocabulario OCDE para la hoja de metadatos | [enlace](https://catalogos.concytec.gob.pe/vocabulario/ocde_ford.html) |
+| [FAUA_Guia_Plan_de_Tesis.pdf](06_Referencia_Otras_Facultades/FAUA_Guia_Plan_de_Tesis.pdf) | Guía de plan de tesis de Arquitectura (referencia) | [enlace](https://faua.uni.edu.pe/wp-content/uploads/2025/03/GUIA-PLAN-DE-TESIS.pdf) |
+
+El texto de todos los documentos está en `textos/` (índice: `textos/INDICE.md`).

@@ -13,8 +13,8 @@ Valdivia Camacho**. Funciona en **ChatGPT, Codex, Claude Code y Claude.ai**.
 - **Pregunta antes de cada cambio sustancial**: título, problema, objetivos, hipótesis, variables, metodología, muestra,
   conclusiones… se proponen con opciones, impacto y recomendación, y solo se aplican con tu aprobación. Funciona igual en
   toda la jerarquía: los subagentes proponen y el coordinador pregunta. Todo queda registrado en `tesis/CAMBIOS.md`.
-- **Modelos más capaces**: en Claude, el Opus más reciente con esfuerzo alto (ya configurado); en Codex y ChatGPT, el
-  modelo más avanzado del selector con razonamiento alto.
+- **Modelos más capaces, ya configurados**: en Claude, el Opus más reciente (`.claude/settings.json` y subagentes); en
+  Codex, **GPT-6.2 Sol** con razonamiento alto (`.codex/config.toml`); en ChatGPT, Sol (disponible en ChatGPT Work).
 - **Jurado simulado de 5 revisores**: presidente, especialista, metodólogo, formato y citas, con informe de observaciones,
   dictamen simulado y preguntas de sustentación.
 - **11 skills**: asistente, jurado, matriz de consistencia, antecedentes, formato, búsqueda de papers, revisión de
@@ -38,8 +38,8 @@ Valdivia Camacho**. Funciona en **ChatGPT, Codex, Claude Code y Claude.ai**.
 ### ChatGPT (Proyecto o GPT personalizado)
 1. Descarga el repositorio (botón **Code → Download ZIP**) y descomprímelo.
 2. **Proyecto de ChatGPT**: crea un proyecto, pega el contenido de `chatgpt/instrucciones.md` en *Instrucciones* y sube
-   los 19 archivos de `chatgpt/conocimiento/` (incluyen el texto completo de toda la normativa). Elige el modelo más
-   avanzado con razonamiento alto.
+   los 19 archivos de `chatgpt/conocimiento/` (incluyen el texto completo de toda la normativa). Usa **GPT-6.2 Sol**
+   (en ChatGPT Work) con razonamiento alto; si tu plan no lo tiene, el modelo más avanzado del selector.
    **GPT personalizado**: *Crear GPT → Configurar*: pega `chatgpt/instrucciones.md` en *Instrucciones*, sube los archivos de
    `chatgpt/conocimiento/` en *Conocimiento* y activa **Búsqueda web** e **Intérprete de código**.
 3. Escribe: «Soy tesista de Industrial, quiero empezar mi tesis» o «Revisa este capítulo como jurado» (adjunta el Word).
@@ -49,7 +49,8 @@ Valdivia Camacho**. Funciona en **ChatGPT, Codex, Claude Code y Claude.ai**.
 git clone <url-de-este-repo> kit-tesis-uni && cd kit-tesis-uni && codex
 ```
 Codex lee `AGENTS.md` automáticamente y desde ahí usa los agentes de `agentes/`, el jurado de `jurado/` y los skills de `skills/`.
-Elige el modelo más avanzado con razonamiento alto (por ejemplo `codex -c model_reasoning_effort="high"`, o desde `/model`).
+`.codex/config.toml` ya fija **GPT-6.2 Sol** (`gpt-6.2-sol`) con razonamiento `high`; Codex lo carga cuando marcas el proyecto
+como de confianza. Si tu cuenta no tiene ese modelo, elige Sol con `/model`.
 Ejemplo: «Usa el coordinador y dime en qué etapa estoy; mis avances están en tesis/».
 
 Buscador de papers opcional (MCP) en `~/.codex/config.toml`:
@@ -96,14 +97,15 @@ python3 herramientas/revisar_formato_docx.py mi_tesis.docx
 python3 herramientas/extraer_texto.py mi_tesis.docx      # para que el agente lea el borrador completo
 ```
 
-**Lo que no está en el repo**: el texto de la RR 1794-2019 (estructura de cuatro capítulos) no se publica en línea; las
-guías y la RR 1439-2023 la citan. Los formatos y costos vigentes propios de la FIIS se confirman en su Oficina de Grados y
-Títulos. Las tesis con acceso restringido solo se leen en físico en la Biblioteca Central.
+**Lo que no está en el repo**: los formatos y costos vigentes propios de la FIIS se confirman en su Oficina de Grados y
+Títulos. De los 66 trabajos asesorados por la profesora Valdivia, solo 3 son de acceso abierto (incluidos); los otros 63
+están restringidos en el repositorio y solo se leen en físico en la Biblioteca Central.
 
 ## Estructura del repositorio
 
 ```
 AGENTS.md            instrucciones maestras (Codex, ChatGPT; Claude vía CLAUDE.md)
+.codex/config.toml   modelo de Codex: GPT-6.2 Sol, razonamiento alto
 agentes/             18 agentes: coordinador + una etapa por archivo + ruta TSP + mejora de tesis avanzada
 jurado/              5 revisores del jurado simulado
 skills/              11 skills (formato SKILL.md)

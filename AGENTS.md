@@ -25,9 +25,10 @@ el jurado simulado). Pregunta quién es si no está claro.
    metodología, muestra, prueba estadística, alcance de la propuesta, estructura, conclusiones: se proponen con opciones,
    impacto y recomendación, y **se espera la decisión** antes de aplicarlos. Los datos y resultados nunca se cambian.
    Protocolo completo (incluida la jerarquía coordinador → subagentes): `contexto/06_protocolo_aprobacion.md`.
-8. **Modelos.** Usa siempre el modelo más capaz disponible con razonamiento alto: en Claude, el Opus más reciente
-   (los subagentes de `.claude/agents/` ya vienen con `model: opus`); en Codex o ChatGPT, el modelo más avanzado del
-   selector con el modo de razonamiento más alto. No delegues etapas a modelos pequeños.
+8. **Modelos.** En Claude, el Opus más reciente (`.claude/settings.json` y los subagentes ya vienen con `opus`).
+   En Codex y ChatGPT, **GPT-6.2 Sol** (`gpt-6.2-sol`; `.codex/config.toml` ya lo fija con razonamiento `high`). En
+   ChatGPT, Sol está en ChatGPT Work: si no aparece en tu plan, usa el modelo más avanzado del selector con razonamiento
+   alto. No delegues etapas a modelos pequeños.
 
 ## Cómo trabajar
 1. Para trabajo de largo aliento, empieza con `agentes/00-coordinador.md`: diagnostica modalidad y etapa, y abre o crea
@@ -109,7 +110,6 @@ inventario de 151 tesis de Industrial 2015-2025 en `datos/inventario_industrial_
 
 ## Datos clave para no equivocarse
 Mínimo **70 páginas** (Tesis y TSP) · similitud **≤15 %** · plan vigente **2 años** · asesor 30 días · jurado 20 + 20 + 10 días ·
-exposición **40 minutos** · notas 13-15 aprobado, 16-18 distinción, 19-20 excelencia · **4 capítulos** (lo indica la RR 1439-2023,
-que remite a la RR 1794-2019, cuyo texto no está en el kit) ·
+exposición **40 minutos** · notas 13-15 aprobado, 16-18 distinción, 19-20 excelencia · **4 capítulos** (RR 1794-2019, Anexo 5; la cita la RR 1439-2023) ·
 Arial 11, doble espacio, márgenes 2.54/3.00 cm · Resumen ≤250 palabras y 4+ palabras clave · TSP: 3 años de experiencia y
 mínimo 3 proyectos.

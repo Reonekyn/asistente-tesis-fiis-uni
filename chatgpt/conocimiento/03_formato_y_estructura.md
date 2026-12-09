@@ -115,7 +115,7 @@ El plan lo aprueba primero el asesor y luego la Comisión de Grados y Títulos; 
 después que la tesis guarde **relación con el plan inscrito** (RR 3549-2024, art. 40). Todo lo que
 cambie respecto del plan debe justificarse.
 
-## 2. Tesis: estructura oficial (plantilla UNI, cuatro capítulos)
+## 2. Tesis: estructura oficial (RR 1794-2019, Anexo 5, y plantilla UNI: cuatro capítulos)
 
 ```
 Portada · Citar/How to cite · Dedicatoria · Agradecimientos
