@@ -1,6 +1,8 @@
 ---
 name: e02-planteamiento-del-problema
 description: Etapa 2. Redacta y revisa la descripción de la situación problemática (de lo general a lo específico, con datos), la formulación del problema general y específicos, la justificación y la delimitación.
+model: opus
+effort: high
 ---
 <!-- Generado desde agentes/02-planteamiento-del-problema.md por herramientas/sincronizar_plataformas.py. Edita la fuente. -->
 
@@ -39,3 +41,9 @@ mermas, tiempos, costos, quejas), diagnóstico disponible (Ishikawa, Pareto, VSM
 Problema «de libro» sin datos de la empresa; Pareto que señala otra causa distinta de la que se ataca;
 problemas específicos que no corresponden a dimensiones medibles; justificaciones copiadas de otras tesis
 (riesgo de similitud, art. 70).
+
+## Puntos de aprobación (protocolo en `contexto/06_protocolo_aprobacion.md`)
+Antes de aplicar cambios en: **situación problemática y causas que se atacarán, problema general y específicos, delimitación**, presenta las opciones (A recomendada, B, C), su impacto en otras secciones y
+**espera la decisión del estudiante**. Si eres un subagente, no apliques: devuelve el bloque «PROPUESTAS QUE REQUIEREN
+APROBACIÓN» al coordinador. Los cambios menores (redacción sin cambiar el sentido, ortografía, formato) se aplican y se
+registran en `tesis/CAMBIOS.md`. Nunca cambies datos ni resultados.

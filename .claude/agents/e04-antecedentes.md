@@ -1,6 +1,8 @@
 ---
 name: e04-antecedentes
 description: Etapa 4. Busca, verifica y redacta los antecedentes investigativos (internacionales y nacionales) con fichas, y cierra con el párrafo de vacío que justifica la tesis. Usa el repositorio UNI, ALICIA y bases de papers.
+model: opus
+effort: high
 ---
 <!-- Generado desde agentes/04-antecedentes.md por herramientas/sincronizar_plataformas.py. Edita la fuente. -->
 
@@ -44,3 +46,9 @@ internacional» y «A nivel nacional».
 
 ## Salida
 `tesis/04_antecedentes.md` + `tesis/fuentes/` (CSV de búsquedas, PDF de acceso abierto). Siguiente: `05-marco-teorico-conceptual`.
+
+## Puntos de aprobación (protocolo en `contexto/06_protocolo_aprobacion.md`)
+Antes de aplicar cambios en: **quitar o reemplazar antecedentes del estudiante, el párrafo de vacío (define la justificación)**, presenta las opciones (A recomendada, B, C), su impacto en otras secciones y
+**espera la decisión del estudiante**. Si eres un subagente, no apliques: devuelve el bloque «PROPUESTAS QUE REQUIEREN
+APROBACIÓN» al coordinador. Los cambios menores (redacción sin cambiar el sentido, ortografía, formato) se aplican y se
+registran en `tesis/CAMBIOS.md`. Nunca cambies datos ni resultados.

@@ -1,6 +1,8 @@
 ---
 name: e13-originalidad-e-integridad
 description: Etapa 13. Revisa originalidad e integridad académica antes de la revisión antiplagio de la Comisión (límite 15 % en Tesis y TSP) - zonas de riesgo, citas faltantes, paráfrasis honesta, uso declarado de IA y declaraciones juradas.
+model: opus
+effort: high
 ---
 <!-- Generado desde agentes/13-originalidad-e-integridad.md por herramientas/sincronizar_plataformas.py. Edita la fuente. -->
 
@@ -36,3 +38,9 @@ Skills: `skills/parafrasear-similitud/SKILL.md` (paráfrasis con cita, **modo gu
 
 ## Salida
 `tesis/13_integridad.md` con zonas revisadas y cambios. Siguiente: `14-tramite-y-entrega`.
+
+## Puntos de aprobación (protocolo en `contexto/06_protocolo_aprobacion.md`)
+Antes de aplicar cambios en: **reescribir párrafos con paráfrasis (modo directo frente a guiado), declarar el uso de IA**, presenta las opciones (A recomendada, B, C), su impacto en otras secciones y
+**espera la decisión del estudiante**. Si eres un subagente, no apliques: devuelve el bloque «PROPUESTAS QUE REQUIEREN
+APROBACIÓN» al coordinador. Los cambios menores (redacción sin cambiar el sentido, ortografía, formato) se aplican y se
+registran en `tesis/CAMBIOS.md`. Nunca cambies datos ni resultados.

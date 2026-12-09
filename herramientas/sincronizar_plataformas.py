@@ -18,6 +18,9 @@ import re
 import shutil
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# Modelo de los subagentes de Claude Code: el alias «opus» apunta siempre al Opus más reciente.
+MODELO_CLAUDE = "opus"
+ESFUERZO_CLAUDE = "high"
 
 
 def leer(rel):
@@ -56,7 +59,8 @@ def claude():
         datos, cuerpo = frontmatter(texto)
         if "name" not in datos:
             continue
-        cabecera = f"---\nname: {datos['name']}\ndescription: {datos.get('description', '')}\n---\n"
+        cabecera = (f"---\nname: {datos['name']}\ndescription: {datos.get('description', '')}\n"
+                    f"model: {MODELO_CLAUDE}\neffort: {ESFUERZO_CLAUDE}\n---\n")
         nota = f"<!-- Generado desde {os.path.relpath(archivo, RAIZ)} por herramientas/sincronizar_plataformas.py. Edita la fuente. -->\n"
         escribir(os.path.join(".claude", "agents", datos["name"] + ".md"), cabecera + nota + cuerpo)
         n += 1
@@ -73,6 +77,26 @@ def unir(titulo, archivos, nivel="#"):
     return "\n".join(partes) + "\n"
 
 
+def unir_textos(c):
+    """Une el texto completo de los documentos (carpeta textos/) en dos archivos de conocimiento."""
+    grupos = {
+        "15_textos_completos_normativa_UNI_y_FIIS.md": ("Texto completo de los documentos UNI y FIIS",
+            ["textos/documentos_uni/01_Reglamentos_UNI", "textos/documentos_uni/02_FIIS", "textos/documentos_uni/03_Repositorio_UNI",
+             "textos/documentos_uni/04_Plantillas_Word", "textos/documentos_uni/05_Subvenciones_y_Concursos"]),
+        "16_textos_completos_normativa_nacional_y_referencias.md": ("Texto completo de la normativa nacional y guías de otras facultades",
+            ["textos/documentos_uni/07_Normativa_Nacional", "textos/documentos_uni/06_Referencia_Otras_Facultades"]),
+    }
+    for nombre, (titulo, carpetas) in grupos.items():
+        partes = [f"# {titulo}\n\nTexto extraído de los documentos originales (los marcados OCR pueden tener errores; ante dudas, manda el original).\n"]
+        for carpeta in carpetas:
+            for base, _, archivos in sorted(os.walk(os.path.join(RAIZ, carpeta))):
+                for a in sorted(archivos):
+                    rel = os.path.relpath(os.path.join(base, a), RAIZ)
+                    original = rel.replace("textos/", "", 1)
+                    partes.append(f"\n\n## ── Documento: {original.rsplit('.', 1)[0]} ──\n\n" + leer(rel))
+        escribir(os.path.join(c, nombre), "\n".join(partes))
+
+
 def chatgpt():
     c = "chatgpt/conocimiento"
     shutil.rmtree(os.path.join(RAIZ, c), ignore_errors=True)
@@ -80,11 +104,12 @@ def chatgpt():
     jurado = sorted(os.path.relpath(p, RAIZ) for p in glob.glob(os.path.join(RAIZ, "jurado", "*.md")))
     bloques = {
         "01_reglas_y_mapa.md": ("Reglas, mapa de agentes y skills (AGENTS.md)", ["AGENTS.md"]),
-        "02_normativa_uni.md": ("Normativa UNI y líneas de investigación", ["contexto/01_normativa_uni.md", "contexto/05_lineas_investigacion_fiis.md"]),
+        "02_normativa_uni.md": ("Normativa UNI, líneas de investigación y protocolo de aprobación",
+                                ["contexto/01_normativa_uni.md", "contexto/05_lineas_investigacion_fiis.md", "contexto/06_protocolo_aprobacion.md"]),
         "03_formato_y_estructura.md": ("Formato UNI y estructura de plan, tesis y TSP", ["contexto/02_formato_uni.md", "contexto/03_estructura_tesis_fiis.md"]),
         "04_perfil_asesora.md": ("Perfil de trabajos asesorados por la profesora Valdivia", ["contexto/04_perfil_asesora.md"]),
         "05_agentes_etapas_00_a_07.md": ("Agentes por etapa: coordinador a plan de tesis", [a for a in agentes if re.search(r"/0[0-7]-", a)]),
-        "06_agentes_etapas_08_a_16.md": ("Agentes por etapa: capítulo III a sustentación y TSP", [a for a in agentes if not re.search(r"/0[0-7]-", a)]),
+        "06_agentes_etapas_08_a_17.md": ("Agentes por etapa: capítulo III a sustentación, TSP y mejora de tesis avanzada", [a for a in agentes if not re.search(r"/0[0-7]-", a)]),
         "07_jurado_simulado.md": ("Jurado simulado", ["skills/tesis-uni-jurado/SKILL.md"] + jurado + ["plantillas/informe_observaciones_jurado.md"]),
         "08_skills_tesis.md": ("Skills del kit de tesis", ["skills/tesis-uni-asistente/SKILL.md", "skills/tesis-uni-matriz-consistencia/SKILL.md",
                                                           "skills/tesis-uni-antecedentes/SKILL.md", "skills/tesis-uni-formato/SKILL.md"]),
@@ -98,10 +123,11 @@ def chatgpt():
     }
     for nombre, (titulo, archivos) in bloques.items():
         escribir(os.path.join(c, nombre), unir(titulo, archivos))
+    unir_textos(c)
     binarios = {
-        "15_Plantilla_Tesis_APA_UNI.docx": "documentos_uni/04_Plantillas_Word/Plantilla_Tesis_APA_Titulo_Profesional.docx",
-        "16_Formato_Referencial_Plan_de_Tesis.pdf": "documentos_uni/04_Plantillas_Word/Formato_Referencial_Plan_de_Tesis.pdf",
-        "17_Tesis_FIIS_2025_referencia_estructura.pdf": "datos/asesora_gloria_valdivia/pdf_acceso_abierto/2025_Modelo_Lean_para_mejorar_la_efectividad_de_los_procesos_en_una_empresa.pdf",
+        "17_Plantilla_Tesis_APA_UNI.docx": "documentos_uni/04_Plantillas_Word/Plantilla_Tesis_APA_Titulo_Profesional.docx",
+        "18_Formato_Referencial_Plan_de_Tesis.pdf": "documentos_uni/04_Plantillas_Word/Formato_Referencial_Plan_de_Tesis.pdf",
+        "19_Tesis_FIIS_2025_referencia_estructura.pdf": "datos/asesora_gloria_valdivia/pdf_acceso_abierto/2025_Modelo_Lean_para_mejorar_la_efectividad_de_los_procesos_en_una_empresa.pdf",
     }
     for nombre, rel in binarios.items():
         shutil.copy(os.path.join(RAIZ, rel), os.path.join(RAIZ, c, nombre))

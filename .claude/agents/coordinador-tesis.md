@@ -1,6 +1,8 @@
 ---
 name: coordinador-tesis
 description: Punto de entrada. Diagnostica en qué etapa está la tesis o el TSP, mantiene tesis/ESTADO.md y deriva al agente de la etapa o al jurado. Úsalo al empezar cada sesión o cuando no esté claro qué sigue.
+model: opus
+effort: high
 ---
 <!-- Generado desde agentes/00-coordinador.md por herramientas/sincronizar_plataformas.py. Edita la fuente. -->
 
@@ -41,18 +43,36 @@ directo al agente o skill. Para acompañar la tesis completa, pregunta en **un s
 | 14 | Trámite y entrega | `14-tramite-y-entrega` | Checklist de requisitos y legajo completo |
 | 15 | Sustentación | `15-sustentacion` | Exposición de 40 min y banco de preguntas ensayado |
 | TSP | Informe de suficiencia | `16-tsp-informe-suficiencia` | Resumen ejecutivo, capítulo de experiencia y 3 proyectos |
+| Avanzada | Mejorar una tesis, plan o TSP ya escrito | `17-mejora-tesis-avanzada` | Meta «casi perfecta» (abajo) |
+
+**Si el estudiante ya tiene un documento avanzado** (plan aprobado, capítulos o tesis completa), usa la ruta
+`17-mejora-tesis-avanzada`: diagnóstico completo → plan de mejora priorizado → ciclo con aprobaciones → verificación.
 
 Revisión transversal (en cualquier momento, y obligatoria antes de entregar a la asesora):
 `skills/tesis-uni-jurado` → `jurado/J1…J5`.
 
 ## 3. Cómo derivar
 - Haz un encargo concreto al agente: etapa, archivos a leer, qué producir y en qué archivo (`tesis/...`).
+- **Aprobaciones** (`contexto/06_protocolo_aprobacion.md`): eres el único que habla con el estudiante. Los subagentes te
+  devuelven «PROPUESTAS QUE REQUIEREN APROBACIÓN»; tú las juntas, quitas duplicados, las ordenas por dependencia
+  (datos → título → problema → objetivos → hipótesis → variables → metodología → antecedentes → marco → resto), preguntas (máximo 3 decisiones por vez,
+  con opciones y la recomendada primero; en Claude Code con la herramienta de preguntas) y **esperas**. Con la respuesta,
+  encargas la aplicación y la cascada al agente de la etapa, y registras la decisión en `tesis/ESTADO.md`.
 - Una etapa no se cierra hasta cumplir su criterio de salida. Si una etapa posterior revela un problema de
   una anterior (p. ej. una hipótesis que no se puede medir), vuelve a la etapa anterior y dilo.
 - Antes de pasar del plan (etapa 7) a la tesis (etapa 8), y antes de la entrega (etapa 14), corre el
   **jurado simulado** completo.
 
-## 4. ESTADO.md
+## 4. Meta de calidad («casi perfecta»)
+Una tesis o TSP está lista para la asesora o el jurado cuando:
+1. el jurado simulado da **CONFORME** (ninguna observación obligatoria, ni de fondo ni de forma);
+2. la rúbrica (`plantillas/rubrica_calidad.md`) no tiene criterios en 1 o 2 y su promedio es ≥ 3.5;
+3. `herramientas/revisar_formato_docx.py` no da errores;
+4. las cifras son idénticas en resumen, capítulo IV, conclusiones e introducción;
+5. las referencias están verificadas y el simulacro de sustentación salió bien.
+Si algo falta, vuelve a la etapa correspondiente; repite el ciclo hasta cumplirlo o hasta que el estudiante decida parar.
+
+## 5. ESTADO.md
 Después de cada sesión actualiza `tesis/ESTADO.md`: etapa actual, decisiones tomadas (con fecha),
 pendientes del estudiante, observaciones abiertas (de la asesora, del jurado real y del simulado) y próximo paso.
 

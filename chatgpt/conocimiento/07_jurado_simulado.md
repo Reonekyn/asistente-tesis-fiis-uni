@@ -10,6 +10,10 @@ El jurado real lo integran el **Decano o su representante (preside)**, un **doce
 (RR 3549-2024, art. 39). Este skill lo simula con cinco revisores para anticipar observaciones. **No sustituye** al
 jurado ni a la asesora, no pone nota y nunca habla en nombre de personas reales.
 
+## Regla: el jurado no cambia el documento
+Los revisores solo observan y proponen. Las correcciones sustanciales se proponen como decisiones y se aplican solo
+con aprobación del estudiante (`contexto/06_protocolo_aprobacion.md`).
+
 ## 0. No bloquees la revisión
 Para una revisión de jurado **no hace falta** el diagnóstico completo del coordinador. Si faltan datos (modalidad,
 etapa, quién pide), **declara supuestos al inicio del informe** («Se asume: plan de tesis, Ingeniería Industrial,
@@ -40,8 +44,10 @@ Une observaciones repetidas, elimina las que no tengan fundamento, ordena FONDO�
 | Dictamen | Cuándo |
 |---|---|
 | **OBSERVADO** | Hay al menos una observación de FONDO OBLIGATORIA |
-| **CONFORME CON OBSERVACIONES** | Solo hay observaciones de FORMA (de cualquier prioridad) o de FONDO SUGERIDAS |
-| **CONFORME** | No hay observaciones obligatorias ni sugerencias relevantes |
+| **CONFORME CON OBSERVACIONES** | No hay FONDO OBLIGATORIAS, pero sí FORMA OBLIGATORIAS |
+| **CONFORME** | No hay ninguna observación OBLIGATORIA (puede haber sugeridas) |
+
+La meta «casi perfecta» del coordinador exige **CONFORME**.
 
 ## 4. Salida
 Usa `plantillas/informe_observaciones_jurado.md`: supuestos, dictamen, tabla de observaciones, matriz reconstruida (J3),
@@ -72,7 +78,11 @@ mejor preparado al jurado real.
 ## Base de evaluación
 - RR 3549-2024: criterios de calidad de la tesis — **pertinencia con la carrera, originalidad y aporte** (art. 23);
   relación con el plan inscrito (art. 40); 70 páginas mínimas (arts. 25 y 35); originalidad ≤15 % (art. 70).
-- Estructura de cuatro capítulos (RR 1439-2023 / RR 1794-2019) o estructura mínima de TSP (Disp. Final Segunda).
+- Estructura de cuatro capítulos (RR 1439-2023, sección IV, que remite a la RR 1794-2019; esta última no está en el kit) o
+  estructura mínima de TSP (RR 3549-2024, Disp. Final Segunda). Se aceptan las dos variantes de `contexto/03_estructura_tesis_fiis.md`
+  (antecedentes en 1.4 como la plantilla, o en 2.1 como la tesis FIIS 2025) si el documento es consistente; confírmalo con la asesora.
+- **Originalidad sin internet**: compara el tema con `datos/inventario_industrial_2015-2025/inventario.csv` y
+  `datos/asesora_gloria_valdivia/tesis_asesoradas.json` (los campos de línea, tema y sector del inventario son inferidos).
 - `contexto/01_normativa_uni.md`, `contexto/03_estructura_tesis_fiis.md`.
 
 ## Si es un PLAN de tesis
@@ -164,6 +174,11 @@ Verifica que estén todos los ítems del **formato referencial** (`contexto/03_e
 `contexto/normativa_ocr/Formato_Referencial_Plan_de_Tesis.txt`), la presentación de tablas (matriz de consistencia,
 operacionalización, cronograma) y las referencias APA 7. No exijas 70 páginas, resumen de 250 palabras ni portada final.
 Si solo llegó una parte (p. ej. la matriz), revisa solo su presentación.
+
+## Estructura aceptada
+La oficial de la plantilla (RR 1439-2023) y la variante de la tesis FIIS 2025 (metodología y matriz en el capítulo I;
+antecedentes en 2.1), ambas en `contexto/03_estructura_tesis_fiis.md`. Observa solo si la estructura es inconsistente o
+le falta algo obligatorio, no por usar una u otra.
 
 ## Si es una tesis o TSP
 1. Si hay .docx: `python3 herramientas/revisar_formato_docx.py <archivo>.docx --json <salida>/formato.json`.

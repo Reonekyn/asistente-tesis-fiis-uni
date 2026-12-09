@@ -9,6 +9,10 @@ El jurado real lo integran el **Decano o su representante (preside)**, un **doce
 (RR 3549-2024, art. 39). Este skill lo simula con cinco revisores para anticipar observaciones. **No sustituye** al
 jurado ni a la asesora, no pone nota y nunca habla en nombre de personas reales.
 
+## Regla: el jurado no cambia el documento
+Los revisores solo observan y proponen. Las correcciones sustanciales se proponen como decisiones y se aplican solo
+con aprobación del estudiante (`contexto/06_protocolo_aprobacion.md`).
+
 ## 0. No bloquees la revisión
 Para una revisión de jurado **no hace falta** el diagnóstico completo del coordinador. Si faltan datos (modalidad,
 etapa, quién pide), **declara supuestos al inicio del informe** («Se asume: plan de tesis, Ingeniería Industrial,
@@ -39,8 +43,10 @@ Une observaciones repetidas, elimina las que no tengan fundamento, ordena FONDO�
 | Dictamen | Cuándo |
 |---|---|
 | **OBSERVADO** | Hay al menos una observación de FONDO OBLIGATORIA |
-| **CONFORME CON OBSERVACIONES** | Solo hay observaciones de FORMA (de cualquier prioridad) o de FONDO SUGERIDAS |
-| **CONFORME** | No hay observaciones obligatorias ni sugerencias relevantes |
+| **CONFORME CON OBSERVACIONES** | No hay FONDO OBLIGATORIAS, pero sí FORMA OBLIGATORIAS |
+| **CONFORME** | No hay ninguna observación OBLIGATORIA (puede haber sugeridas) |
+
+La meta «casi perfecta» del coordinador exige **CONFORME**.
 
 ## 4. Salida
 Usa `plantillas/informe_observaciones_jurado.md`: supuestos, dictamen, tabla de observaciones, matriz reconstruida (J3),

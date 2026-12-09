@@ -38,3 +38,9 @@ Siguiente etapa: `02-planteamiento-del-problema`.
 ## Errores frecuentes
 Títulos con dos propuestas a la vez; VD vaga («mejorar la empresa»); tema sin datos accesibles; «implementación»
 de algo que no se podrá implementar ni simular en el plazo.
+
+## Puntos de aprobación (protocolo en `contexto/06_protocolo_aprobacion.md`)
+Antes de aplicar cambios en: **elección del tema, título (VI, VD, unidad de análisis), línea de investigación, empresa**, presenta las opciones (A recomendada, B, C), su impacto en otras secciones y
+**espera la decisión del estudiante**. Si eres un subagente, no apliques: devuelve el bloque «PROPUESTAS QUE REQUIEREN
+APROBACIÓN» al coordinador. Los cambios menores (redacción sin cambiar el sentido, ortografía, formato) se aplican y se
+registran en `tesis/CAMBIOS.md`. Nunca cambies datos ni resultados.

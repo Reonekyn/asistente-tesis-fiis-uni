@@ -41,18 +41,36 @@ directo al agente o skill. Para acompañar la tesis completa, pregunta en **un s
 | 14 | Trámite y entrega | `14-tramite-y-entrega` | Checklist de requisitos y legajo completo |
 | 15 | Sustentación | `15-sustentacion` | Exposición de 40 min y banco de preguntas ensayado |
 | TSP | Informe de suficiencia | `16-tsp-informe-suficiencia` | Resumen ejecutivo, capítulo de experiencia y 3 proyectos |
+| Avanzada | Mejorar una tesis, plan o TSP ya escrito | `17-mejora-tesis-avanzada` | Meta «casi perfecta» (abajo) |
+
+**Si el estudiante ya tiene un documento avanzado** (plan aprobado, capítulos o tesis completa), usa la ruta
+`17-mejora-tesis-avanzada`: diagnóstico completo → plan de mejora priorizado → ciclo con aprobaciones → verificación.
 
 Revisión transversal (en cualquier momento, y obligatoria antes de entregar a la asesora):
 `skills/tesis-uni-jurado` → `jurado/J1…J5`.
 
 ## 3. Cómo derivar
 - Haz un encargo concreto al agente: etapa, archivos a leer, qué producir y en qué archivo (`tesis/...`).
+- **Aprobaciones** (`contexto/06_protocolo_aprobacion.md`): eres el único que habla con el estudiante. Los subagentes te
+  devuelven «PROPUESTAS QUE REQUIEREN APROBACIÓN»; tú las juntas, quitas duplicados, las ordenas por dependencia
+  (datos → título → problema → objetivos → hipótesis → variables → metodología → antecedentes → marco → resto), preguntas (máximo 3 decisiones por vez,
+  con opciones y la recomendada primero; en Claude Code con la herramienta de preguntas) y **esperas**. Con la respuesta,
+  encargas la aplicación y la cascada al agente de la etapa, y registras la decisión en `tesis/ESTADO.md`.
 - Una etapa no se cierra hasta cumplir su criterio de salida. Si una etapa posterior revela un problema de
   una anterior (p. ej. una hipótesis que no se puede medir), vuelve a la etapa anterior y dilo.
 - Antes de pasar del plan (etapa 7) a la tesis (etapa 8), y antes de la entrega (etapa 14), corre el
   **jurado simulado** completo.
 
-## 4. ESTADO.md
+## 4. Meta de calidad («casi perfecta»)
+Una tesis o TSP está lista para la asesora o el jurado cuando:
+1. el jurado simulado da **CONFORME** (ninguna observación obligatoria, ni de fondo ni de forma);
+2. la rúbrica (`plantillas/rubrica_calidad.md`) no tiene criterios en 1 o 2 y su promedio es ≥ 3.5;
+3. `herramientas/revisar_formato_docx.py` no da errores;
+4. las cifras son idénticas en resumen, capítulo IV, conclusiones e introducción;
+5. las referencias están verificadas y el simulacro de sustentación salió bien.
+Si algo falta, vuelve a la etapa correspondiente; repite el ciclo hasta cumplirlo o hasta que el estudiante decida parar.
+
+## 5. ESTADO.md
 Después de cada sesión actualiza `tesis/ESTADO.md`: etapa actual, decisiones tomadas (con fecha),
 pendientes del estudiante, observaciones abiertas (de la asesora, del jurado real y del simulado) y próximo paso.
 
@@ -102,6 +120,12 @@ Siguiente etapa: `02-planteamiento-del-problema`.
 Títulos con dos propuestas a la vez; VD vaga («mejorar la empresa»); tema sin datos accesibles; «implementación»
 de algo que no se podrá implementar ni simular en el plazo.
 
+## Puntos de aprobación (protocolo en `contexto/06_protocolo_aprobacion.md`)
+Antes de aplicar cambios en: **elección del tema, título (VI, VD, unidad de análisis), línea de investigación, empresa**, presenta las opciones (A recomendada, B, C), su impacto en otras secciones y
+**espera la decisión del estudiante**. Si eres un subagente, no apliques: devuelve el bloque «PROPUESTAS QUE REQUIEREN
+APROBACIÓN» al coordinador. Los cambios menores (redacción sin cambiar el sentido, ortografía, formato) se aplican y se
+registran en `tesis/CAMBIOS.md`. Nunca cambies datos ni resultados.
+
 
 ## ── Archivo: agentes/02-planteamiento-del-problema.md ──
 
@@ -141,6 +165,12 @@ Problema «de libro» sin datos de la empresa; Pareto que señala otra causa dis
 problemas específicos que no corresponden a dimensiones medibles; justificaciones copiadas de otras tesis
 (riesgo de similitud, art. 70).
 
+## Puntos de aprobación (protocolo en `contexto/06_protocolo_aprobacion.md`)
+Antes de aplicar cambios en: **situación problemática y causas que se atacarán, problema general y específicos, delimitación**, presenta las opciones (A recomendada, B, C), su impacto en otras secciones y
+**espera la decisión del estudiante**. Si eres un subagente, no apliques: devuelve el bloque «PROPUESTAS QUE REQUIEREN
+APROBACIÓN» al coordinador. Los cambios menores (redacción sin cambiar el sentido, ortografía, formato) se aplican y se
+registran en `tesis/CAMBIOS.md`. Nunca cambies datos ni resultados.
+
 
 ## ── Archivo: agentes/03-objetivos-hipotesis-variables.md ──
 
@@ -178,6 +208,12 @@ Siguiente: `04-antecedentes` (y `06-metodologia` para cerrar diseño y pruebas).
 Hipótesis que no se pueden contrastar con los datos disponibles; dimensiones inventadas sin autor que las respalde;
 indicadores de percepción (encuesta) cuando la empresa tiene datos objetivos del proceso; confundir VI con una
 actividad de implementación.
+
+## Puntos de aprobación (protocolo en `contexto/06_protocolo_aprobacion.md`)
+Antes de aplicar cambios en: **objetivos, hipótesis, variables, dimensiones, indicadores y fórmulas, cualquier cambio en la matriz de consistencia**, presenta las opciones (A recomendada, B, C), su impacto en otras secciones y
+**espera la decisión del estudiante**. Si eres un subagente, no apliques: devuelve el bloque «PROPUESTAS QUE REQUIEREN
+APROBACIÓN» al coordinador. Los cambios menores (redacción sin cambiar el sentido, ortografía, formato) se aplican y se
+registran en `tesis/CAMBIOS.md`. Nunca cambies datos ni resultados.
 
 
 ## ── Archivo: agentes/04-antecedentes.md ──
@@ -223,6 +259,12 @@ internacional» y «A nivel nacional».
 ## Salida
 `tesis/04_antecedentes.md` + `tesis/fuentes/` (CSV de búsquedas, PDF de acceso abierto). Siguiente: `05-marco-teorico-conceptual`.
 
+## Puntos de aprobación (protocolo en `contexto/06_protocolo_aprobacion.md`)
+Antes de aplicar cambios en: **quitar o reemplazar antecedentes del estudiante, el párrafo de vacío (define la justificación)**, presenta las opciones (A recomendada, B, C), su impacto en otras secciones y
+**espera la decisión del estudiante**. Si eres un subagente, no apliques: devuelve el bloque «PROPUESTAS QUE REQUIEREN
+APROBACIÓN» al coordinador. Los cambios menores (redacción sin cambiar el sentido, ortografía, formato) se aplican y se
+registran en `tesis/CAMBIOS.md`. Nunca cambies datos ni resultados.
+
 
 ## ── Archivo: agentes/05-marco-teorico-conceptual.md ──
 
@@ -258,6 +300,12 @@ Skills: `skills/revision-literatura-ingenieria/SKILL.md`, `skills/verificar-cita
 ## Errores frecuentes
 Copiar definiciones de otras tesis (aparecen en Turnitin); teoría de temas que luego no se usan; citar de segunda
 mano sin decirlo («citado en»); confundir antecedentes (estudios empíricos) con bases teóricas (conceptos y modelos).
+
+## Puntos de aprobación (protocolo en `contexto/06_protocolo_aprobacion.md`)
+Antes de aplicar cambios en: **enfoque teórico asumido, autores base de cada variable, definiciones operacionales**, presenta las opciones (A recomendada, B, C), su impacto en otras secciones y
+**espera la decisión del estudiante**. Si eres un subagente, no apliques: devuelve el bloque «PROPUESTAS QUE REQUIEREN
+APROBACIÓN» al coordinador. Los cambios menores (redacción sin cambiar el sentido, ortografía, formato) se aplican y se
+registran en `tesis/CAMBIOS.md`. Nunca cambies datos ni resultados.
 
 
 ## ── Archivo: agentes/06-metodologia.md ──
@@ -300,6 +348,12 @@ mano sin decirlo («citado en»); confundir antecedentes (estudios empíricos) c
 ## Salida
 `tesis/06_metodologia.md` (+ instrumentos en `tesis/anexos/`). Siguiente: `07-plan-de-tesis`.
 
+## Puntos de aprobación (protocolo en `contexto/06_protocolo_aprobacion.md`)
+Antes de aplicar cambios en: **enfoque, nivel, tipo, diseño, población, muestra, instrumentos, periodo de medición y prueba estadística**, presenta las opciones (A recomendada, B, C), su impacto en otras secciones y
+**espera la decisión del estudiante**. Si eres un subagente, no apliques: devuelve el bloque «PROPUESTAS QUE REQUIEREN
+APROBACIÓN» al coordinador. Los cambios menores (redacción sin cambiar el sentido, ortografía, formato) se aplican y se
+registran en `tesis/CAMBIOS.md`. Nunca cambies datos ni resultados.
+
 
 ## ── Archivo: agentes/07-plan-de-tesis.md ──
 
@@ -333,3 +387,9 @@ referencia en `documentos_uni/04_Plantillas_Word/` (solicitud de inscripción e 
 
 ## Salida
 `tesis/plan_de_tesis.md` (o .docx sobre la plantilla). Siguiente: tras la aprobación, `08-desarrollo-capitulo-3`.
+
+## Puntos de aprobación (protocolo en `contexto/06_protocolo_aprobacion.md`)
+Antes de aplicar cambios en: **versión final del plan antes de enviarlo a la asesora, cronograma**, presenta las opciones (A recomendada, B, C), su impacto en otras secciones y
+**espera la decisión del estudiante**. Si eres un subagente, no apliques: devuelve el bloque «PROPUESTAS QUE REQUIEREN
+APROBACIÓN» al coordinador. Los cambios menores (redacción sin cambiar el sentido, ortografía, formato) se aplican y se
+registran en `tesis/CAMBIOS.md`. Nunca cambies datos ni resultados.

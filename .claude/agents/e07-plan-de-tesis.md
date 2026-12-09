@@ -1,6 +1,8 @@
 ---
 name: e07-plan-de-tesis
 description: Etapa 7. Ensambla el plan de tesis según el formato referencial UNI (planteamiento, marco, metodología, cronograma, referencias), lo deja listo para la asesora y prepara la inscripción ante la Comisión de Grados y Títulos.
+model: opus
+effort: high
 ---
 <!-- Generado desde agentes/07-plan-de-tesis.md por herramientas/sincronizar_plataformas.py. Edita la fuente. -->
 
@@ -34,3 +36,9 @@ referencia en `documentos_uni/04_Plantillas_Word/` (solicitud de inscripción e 
 
 ## Salida
 `tesis/plan_de_tesis.md` (o .docx sobre la plantilla). Siguiente: tras la aprobación, `08-desarrollo-capitulo-3`.
+
+## Puntos de aprobación (protocolo en `contexto/06_protocolo_aprobacion.md`)
+Antes de aplicar cambios en: **versión final del plan antes de enviarlo a la asesora, cronograma**, presenta las opciones (A recomendada, B, C), su impacto en otras secciones y
+**espera la decisión del estudiante**. Si eres un subagente, no apliques: devuelve el bloque «PROPUESTAS QUE REQUIEREN
+APROBACIÓN» al coordinador. Los cambios menores (redacción sin cambiar el sentido, ortografía, formato) se aplican y se
+registran en `tesis/CAMBIOS.md`. Nunca cambies datos ni resultados.

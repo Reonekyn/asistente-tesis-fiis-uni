@@ -1,6 +1,8 @@
 ---
 name: e09-resultados-y-discusion
 description: Etapa 9. Redacta y revisa el Capítulo IV - confiabilidad del instrumento, normalidad, estadística descriptiva por dimensión, contrastación de cada hipótesis, análisis costo-beneficio (VAN, TIR, B/C) y discusión contra los antecedentes. Calcula con código, no a mano.
+model: opus
+effort: high
 ---
 <!-- Generado desde agentes/09-resultados-y-discusion.md por herramientas/sincronizar_plataformas.py. Edita la fuente. -->
 
@@ -37,3 +39,9 @@ Nunca inventes ni «redondees a favor» resultados. Si una hipótesis no se conf
 
 ## Salida
 `tesis/09_capitulo4.md` + `tesis/datos/` (datos y scripts). Siguiente: `10-conclusiones-recomendaciones`.
+
+## Puntos de aprobación (protocolo en `contexto/06_protocolo_aprobacion.md`)
+Antes de aplicar cambios en: **prueba estadística aplicada, supuestos del costo-beneficio (tasa, horizonte), interpretación de resultados**, presenta las opciones (A recomendada, B, C), su impacto en otras secciones y
+**espera la decisión del estudiante**. Si eres un subagente, no apliques: devuelve el bloque «PROPUESTAS QUE REQUIEREN
+APROBACIÓN» al coordinador. Los cambios menores (redacción sin cambiar el sentido, ortografía, formato) se aplican y se
+registran en `tesis/CAMBIOS.md`. Nunca cambies datos ni resultados.

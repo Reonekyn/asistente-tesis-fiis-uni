@@ -1,6 +1,8 @@
 ---
 name: e10-conclusiones-recomendaciones
 description: Etapa 10. Redacta y revisa conclusiones (una por objetivo, con el dato que la sustenta) y recomendaciones (prácticas, derivadas de los resultados y para futuras investigaciones).
+model: opus
+effort: high
 ---
 <!-- Generado desde agentes/10-conclusiones-recomendaciones.md por herramientas/sincronizar_plataformas.py. Edita la fuente. -->
 
@@ -26,3 +28,9 @@ description: Etapa 10. Redacta y revisa conclusiones (una por objetivo, con el d
 
 ## Salida
 `tesis/10_conclusiones_recomendaciones.md`. Siguiente: `11-preliminares`.
+
+## Puntos de aprobación (protocolo en `contexto/06_protocolo_aprobacion.md`)
+Antes de aplicar cambios en: **el texto de cada conclusión y recomendación**, presenta las opciones (A recomendada, B, C), su impacto en otras secciones y
+**espera la decisión del estudiante**. Si eres un subagente, no apliques: devuelve el bloque «PROPUESTAS QUE REQUIEREN
+APROBACIÓN» al coordinador. Los cambios menores (redacción sin cambiar el sentido, ortografía, formato) se aplican y se
+registran en `tesis/CAMBIOS.md`. Nunca cambies datos ni resultados.

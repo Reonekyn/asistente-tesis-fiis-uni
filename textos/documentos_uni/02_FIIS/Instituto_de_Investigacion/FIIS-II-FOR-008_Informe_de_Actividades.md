@@ -1,0 +1,11 @@
+PROYECTO DE INVESTIGACIÓN FIIS-UNI-20XX“NOMBRE DE PROYECTO”PROYECTO DE INVESTIGACIÓN FIIS-UNI-20XX“NOMBRE DE PROYECTO”
+
+MES: XXXX DEL 20XX
+
+Actividades por realizar:
+
+Jefe de Proyecto / Co-Investigador / Alumno Investigador:
+
+Código UNI:
+
+DNI:

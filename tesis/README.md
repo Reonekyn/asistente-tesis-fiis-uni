@@ -5,7 +5,11 @@ contener datos confidenciales de la empresa.
 
 | Archivo | Lo produce |
 |---|---|
-| `ESTADO.md` | Coordinador (estado, decisiones, observaciones abiertas) |
+| `ESTADO.md` | Coordinador (estado, decisiones tomadas y pendientes, contadores OBS/P/D, observaciones abiertas) |
+| `CAMBIOS.md` | Todos los cambios aplicados: sección, antes, después, motivo, ID de decisión |
+| `original_<AAAA-MM-DD>.<ext>` | Copia intacta del documento que trajo el estudiante (ruta 17) |
+| `diagnostico_<AAAA-MM-DD>.md` | Diagnóstico de la ruta 17 |
+| `plan_mejora_<AAAA-MM-DD>.md` | Plan de mejora priorizado (P-xx) de la ruta 17 |
 | `01_tema_y_titulo.md` | Etapa 1 |
 | `02_planteamiento.md` | Etapa 2 |
 | `03_objetivos_hipotesis_variables.md` | Etapa 3 |

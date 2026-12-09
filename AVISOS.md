@@ -3,7 +3,11 @@
 - **Documentos oficiales** (`documentos_uni/`): reglamentos, formatos y plantillas publicados por la UNI, la FIIS, la
   FIEECS, el VRI y la Biblioteca Central en sus sitios web públicos; se incluyen sin modificaciones para uso académico.
   Los enlaces de origen están en `documentos_uni/INDICE.md`. Verifica siempre la versión vigente en la fuente.
-- **Texto OCR** (`contexto/normativa_ocr/`): transcripción automática (macOS Vision) de PDF escaneados; puede tener
+- **Normativa nacional** (`documentos_uni/07_Normativa_Nacional/`): Ley 30220, Reglamento RENATI (SUNEDU, texto integrado
+  2023, copia del repositorio del MINEDU), RCD 174-2019-SUNEDU, Ley 30035 y DS 006-2015-PCM (copias de FAOLEX), Directiva
+  004-2016-CONCYTEC, Guía ALICIA y vocabulario OCDE de CONCYTEC. Son normas públicas; verifica la versión vigente en El Peruano o gob.pe.
+- **Textos** (`textos/`): texto de cada documento generado con `herramientas/generar_textos.py`.
+- **Texto OCR** (`contexto/normativa_ocr/` y los marcados OCR en `textos/INDICE.md`): transcripción automática (macOS Vision) de PDF escaneados; puede tener
   errores. Ante cualquier duda manda el PDF original.
 - **Tesis de acceso abierto** (`datos/asesora_gloria_valdivia/pdf_acceso_abierto/`): descargadas del Repositorio
   Institucional UNI bajo sus licencias Creative Commons (p. ej. CC BY-NC-ND 4.0). Se usan solo como referencia de

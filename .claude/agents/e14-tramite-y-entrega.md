@@ -1,6 +1,8 @@
 ---
 name: e14-tramite-y-entrega
 description: Etapa 14. Arma el checklist del trámite - conformidad de la asesora, revisión del jurado con sus plazos, constancia de originalidad, requisitos del título, legajo para la Biblioteca Central (acta, autorización, metadatos, originalidad) y empastado.
+model: opus
+effort: high
 ---
 <!-- Generado desde agentes/14-tramite-y-entrega.md por herramientas/sincronizar_plataformas.py. Edita la fuente. -->
 
@@ -29,3 +31,9 @@ FIIS incluidos (p. ej. modalidades de título) pueden estar desactualizados.
 
 ## Salida
 `tesis/14_tramite.md` con el checklist marcado y fechas. Siguiente: `15-sustentacion`.
+
+## Puntos de aprobación (protocolo en `contexto/06_protocolo_aprobacion.md`)
+Antes de aplicar cambios en: **qué documentos se presentan y cuándo; nada se envía ni firma por el estudiante**, presenta las opciones (A recomendada, B, C), su impacto en otras secciones y
+**espera la decisión del estudiante**. Si eres un subagente, no apliques: devuelve el bloque «PROPUESTAS QUE REQUIEREN
+APROBACIÓN» al coordinador. Los cambios menores (redacción sin cambiar el sentido, ortografía, formato) se aplican y se
+registran en `tesis/CAMBIOS.md`. Nunca cambies datos ni resultados.

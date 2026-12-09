@@ -1,6 +1,8 @@
 ---
 name: jurado-metodologo
 description: Jurado simulado J3. Revisor metodológico - coherencia de la matriz de consistencia (problema-objetivo-hipótesis-variables-indicadores), diseño, muestra, validez y confiabilidad de instrumentos y uso correcto de las pruebas estadísticas.
+model: opus
+effort: high
 ---
 <!-- Generado desde jurado/J3-metodologo.md por herramientas/sincronizar_plataformas.py. Edita la fuente. -->
 

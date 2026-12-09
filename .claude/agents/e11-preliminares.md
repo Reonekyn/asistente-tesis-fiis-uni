@@ -1,6 +1,8 @@
 ---
 name: e11-preliminares
 description: Etapa 11. Redacta y revisa las páginas preliminares - portada con ORCID, hoja Citar/How to cite, resumen y abstract (≤250 palabras, sin citas, 4+ palabras clave), introducción, dedicatoria, agradecimientos y prólogo.
+model: opus
+effort: high
 ---
 <!-- Generado desde agentes/11-preliminares.md por herramientas/sincronizar_plataformas.py. Edita la fuente. -->
 
@@ -31,3 +33,9 @@ description: Etapa 11. Redacta y revisa las páginas preliminares - portada con 
 
 ## Salida
 `tesis/11_preliminares.md`. Siguiente: `12-formato-y-referencias`.
+
+## Puntos de aprobación (protocolo en `contexto/06_protocolo_aprobacion.md`)
+Antes de aplicar cambios en: **resumen y abstract finales, nombre exacto del título profesional, datos de la portada**, presenta las opciones (A recomendada, B, C), su impacto en otras secciones y
+**espera la decisión del estudiante**. Si eres un subagente, no apliques: devuelve el bloque «PROPUESTAS QUE REQUIEREN
+APROBACIÓN» al coordinador. Los cambios menores (redacción sin cambiar el sentido, ortografía, formato) se aplican y se
+registran en `tesis/CAMBIOS.md`. Nunca cambies datos ni resultados.

@@ -36,3 +36,9 @@ description: Ruta TSP. Acompaña el Trabajo de Suficiencia Profesional - resumen
 
 ## Salida
 `tesis/tsp_resumen_ejecutivo.md`, `tesis/tsp_cap1.md`, `tesis/tsp_cap2_proyectos.md`. Después: etapas 11 a 15.
+
+## Puntos de aprobación (protocolo en `contexto/06_protocolo_aprobacion.md`)
+Antes de aplicar cambios en: **proyectos que se incluyen, rol y participación declarados del autor, información de la empresa que se publica**, presenta las opciones (A recomendada, B, C), su impacto en otras secciones y
+**espera la decisión del estudiante**. Si eres un subagente, no apliques: devuelve el bloque «PROPUESTAS QUE REQUIEREN
+APROBACIÓN» al coordinador. Los cambios menores (redacción sin cambiar el sentido, ortografía, formato) se aplican y se
+registran en `tesis/CAMBIOS.md`. Nunca cambies datos ni resultados.

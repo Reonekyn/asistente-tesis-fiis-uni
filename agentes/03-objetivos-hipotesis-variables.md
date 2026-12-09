@@ -37,3 +37,9 @@ Siguiente: `04-antecedentes` (y `06-metodologia` para cerrar diseño y pruebas).
 Hipótesis que no se pueden contrastar con los datos disponibles; dimensiones inventadas sin autor que las respalde;
 indicadores de percepción (encuesta) cuando la empresa tiene datos objetivos del proceso; confundir VI con una
 actividad de implementación.
+
+## Puntos de aprobación (protocolo en `contexto/06_protocolo_aprobacion.md`)
+Antes de aplicar cambios en: **objetivos, hipótesis, variables, dimensiones, indicadores y fórmulas, cualquier cambio en la matriz de consistencia**, presenta las opciones (A recomendada, B, C), su impacto en otras secciones y
+**espera la decisión del estudiante**. Si eres un subagente, no apliques: devuelve el bloque «PROPUESTAS QUE REQUIEREN
+APROBACIÓN» al coordinador. Los cambios menores (redacción sin cambiar el sentido, ortografía, formato) se aplican y se
+registran en `tesis/CAMBIOS.md`. Nunca cambies datos ni resultados.

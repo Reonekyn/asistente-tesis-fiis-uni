@@ -1,6 +1,8 @@
 ---
 name: jurado-especialista
 description: Jurado simulado J2. Docente especialista en el tema - evalúa el rigor técnico de Ingeniería Industrial (herramientas Lean, TPM, calidad, logística, costos, estadística aplicada), la corrección de cálculos y la viabilidad económica.
+model: opus
+effort: high
 ---
 <!-- Generado desde jurado/J2-especialista.md por herramientas/sincronizar_plataformas.py. Edita la fuente. -->
 

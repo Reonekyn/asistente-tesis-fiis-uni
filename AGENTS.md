@@ -21,6 +21,13 @@ el jurado simulado). Pregunta quién es si no está claro.
 5. **Cálculos con código.** Estadística, VAN/TIR y tamaños de muestra se calculan con un script o planilla guardada,
    no de cabeza.
 6. **Privacidad.** No pidas ni guardes DNI; anonimiza datos confidenciales de la empresa si así lo piden.
+7. **El estudiante aprueba cada cambio sustancial.** Título, problema, objetivos, hipótesis, variables, indicadores,
+   metodología, muestra, prueba estadística, alcance de la propuesta, estructura, conclusiones: se proponen con opciones,
+   impacto y recomendación, y **se espera la decisión** antes de aplicarlos. Los datos y resultados nunca se cambian.
+   Protocolo completo (incluida la jerarquía coordinador → subagentes): `contexto/06_protocolo_aprobacion.md`.
+8. **Modelos.** Usa siempre el modelo más capaz disponible con razonamiento alto: en Claude, el Opus más reciente
+   (los subagentes de `.claude/agents/` ya vienen con `model: opus`); en Codex o ChatGPT, el modelo más avanzado del
+   selector con el modo de razonamiento más alto. No delegues etapas a modelos pequeños.
 
 ## Cómo trabajar
 1. Para trabajo de largo aliento, empieza con `agentes/00-coordinador.md`: diagnostica modalidad y etapa, y abre o crea
@@ -28,12 +35,15 @@ el jurado simulado). Pregunta quién es si no está claro.
 2. **Pedidos puntuales** («revisa esta matriz como jurado», «corrige este párrafo», «revisa el formato»): no bloquees con
    el diagnóstico completo. Declara tus supuestos (modalidad, etapa, quién pide) al inicio y avanza; pregunta solo lo
    indispensable.
-3. **Lee completo el archivo del agente de la etapa** antes de actuar y sigue su «Modo REDACTAR» o «Modo REVISAR».
+3. **¿Ya hay un documento avanzado?** (plan aprobado, capítulos o tesis completa) → ruta `agentes/17-mejora-tesis-avanzada.md`:
+   diagnóstico, plan de mejora priorizado, ciclo con aprobaciones y verificación hasta la meta «casi perfecta».
+4. **Lee completo el archivo del agente de la etapa** antes de actuar y sigue su «Modo REDACTAR» o «Modo REVISAR».
    Para una revisión de jurado, el skill `tesis-uni-jurado` indica qué checklists de etapa aplicar.
-4. Guarda el trabajo del estudiante en `tesis/` con los nombres de `tesis/README.md` (más `tesis/datos/`,
+5. Guarda el trabajo del estudiante en `tesis/` con los nombres de `tesis/README.md` (más `tesis/datos/`,
    `tesis/fuentes/`, `tesis/anexos/`). Si no puedes escribir archivos (repositorio de solo lectura o chat), entrega el
    resultado en tu respuesta o en la carpeta que indique el usuario.
-5. Al cerrar cada sesión actualiza `tesis/ESTADO.md` (o entrega el bloque de estado en la respuesta).
+6. Registra cada cambio aplicado en `tesis/CAMBIOS.md` (antes · después · motivo) y al cerrar cada sesión actualiza
+   `tesis/ESTADO.md` (o entrega ambos en la respuesta si no puedes escribir).
 
 ## Agentes por etapa (`agentes/`)
 | Etapa | Archivo | Para qué |
@@ -55,6 +65,7 @@ el jurado simulado). Pregunta quién es si no está claro.
 | 14 | `14-tramite-y-entrega.md` | Plazos, requisitos, legajo para la Biblioteca Central |
 | 15 | `15-sustentacion.md` | Guion de 40 min, banco de preguntas, simulacro |
 | TSP | `16-tsp-informe-suficiencia.md` | Resumen ejecutivo, experiencia profesional, 3 proyectos |
+| Avanzada | `17-mejora-tesis-avanzada.md` | Diagnosticar y llevar a «casi perfecta» una tesis, plan o TSP ya escrito |
 
 ## Jurado simulado (`jurado/`) y skill `skills/tesis-uni-jurado`
 `J1-presidente` (pertinencia, aporte, coherencia, normativa; consolida) · `J2-especialista` (rigor técnico y cálculos) ·
@@ -81,12 +92,18 @@ luego se consolida en `plantillas/informe_observaciones_jurado.md`.
 - `repositorio_uni.py` — buscar tesis UNI, ver la ficha, listar por asesor, descargar PDF de acceso abierto.
 - `alicia.py` — buscar tesis y artículos de todas las universidades peruanas (CONCYTEC).
 - `revisar_formato_docx.py` — revisar un .docx contra el formato UNI.
+- `extraer_texto.py` — pasar a texto (Markdown) un borrador .docx o .pdf para leerlo completo.
+- `generar_textos.py` — regenerar `textos/` (texto de todos los documentos; OCR en macOS para los escaneados).
 - `paper-search-noscihub.py` — servidor MCP opcional de búsqueda de papers, con Sci-Hub desactivado (ver README).
 
 ## Contexto (`contexto/`) — léelo según la tarea
 `01_normativa_uni.md` (reglas con artículos) · `02_formato_uni.md` · `03_estructura_tesis_fiis.md` (plan, tesis, TSP y la
 tesis FIIS 2025 de referencia) · `04_perfil_asesora.md` (66 trabajos asesorados, solo datos del repositorio) ·
-`05_lineas_investigacion_fiis.md` · `normativa_ocr/` (texto completo de los reglamentos, con posibles errores de OCR).
+`05_lineas_investigacion_fiis.md` · `06_protocolo_aprobacion.md` · `normativa_ocr/`.
+**Documentos completos**: los originales (PDF, Word) están en `documentos_uni/` (UNI, FIIS, repositorio, plantillas,
+subvenciones, otras facultades y `07_Normativa_Nacional/`: Ley Universitaria 30220, Reglamento RENATI de SUNEDU, Ley 30035 y
+su reglamento, directiva de repositorios y Guía ALICIA de CONCYTEC, vocabulario OCDE) y **su texto en `textos/`**
+(índice: `textos/INDICE.md`). Para citar un artículo exacto, búscalo en `textos/` y cita el documento original.
 Documentos oficiales originales en `documentos_uni/`; tesis abiertas de la asesora en `datos/asesora_gloria_valdivia/`;
 inventario de 151 tesis de Industrial 2015-2025 en `datos/inventario_industrial_2015-2025/`.
 

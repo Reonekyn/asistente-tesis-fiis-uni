@@ -1,6 +1,8 @@
 ---
 name: revisor-citas-y-fuentes
 description: Revisor simulado J5. Comprueba que cada referencia exista (DOI/enlace), que sus datos sean correctos, que no esté retractada, que respalde lo que se le atribuye, que no haya fuentes prohibidas y que citas y referencias coincidan.
+model: opus
+effort: high
 ---
 <!-- Generado desde jurado/J5-revisor-citas.md por herramientas/sincronizar_plataformas.py. Edita la fuente. -->
 

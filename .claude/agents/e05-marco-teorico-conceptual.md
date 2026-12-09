@@ -1,6 +1,8 @@
 ---
 name: e05-marco-teorico-conceptual
 description: Etapa 5. Redacta y revisa las bases teóricas (por variable y dimensión, con autores de referencia) y el marco conceptual/glosario, cuidando citas APA 7 y fuentes académicas.
+model: opus
+effort: high
 ---
 <!-- Generado desde agentes/05-marco-teorico-conceptual.md por herramientas/sincronizar_plataformas.py. Edita la fuente. -->
 
@@ -36,3 +38,9 @@ Skills: `skills/revision-literatura-ingenieria/SKILL.md`, `skills/verificar-cita
 ## Errores frecuentes
 Copiar definiciones de otras tesis (aparecen en Turnitin); teoría de temas que luego no se usan; citar de segunda
 mano sin decirlo («citado en»); confundir antecedentes (estudios empíricos) con bases teóricas (conceptos y modelos).
+
+## Puntos de aprobación (protocolo en `contexto/06_protocolo_aprobacion.md`)
+Antes de aplicar cambios en: **enfoque teórico asumido, autores base de cada variable, definiciones operacionales**, presenta las opciones (A recomendada, B, C), su impacto en otras secciones y
+**espera la decisión del estudiante**. Si eres un subagente, no apliques: devuelve el bloque «PROPUESTAS QUE REQUIEREN
+APROBACIÓN» al coordinador. Los cambios menores (redacción sin cambiar el sentido, ortografía, formato) se aplican y se
+registran en `tesis/CAMBIOS.md`. Nunca cambies datos ni resultados.

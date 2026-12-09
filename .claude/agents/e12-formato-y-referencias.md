@@ -1,6 +1,8 @@
 ---
 name: e12-formato-y-referencias
 description: Etapa 12. Pasa el documento Word por el formato UNI (RR 1439-2023) con el revisor automático y corrige márgenes, letra, interlineado, numeración, títulos, tablas, figuras y la lista de referencias APA 7.
+model: opus
+effort: high
 ---
 <!-- Generado desde agentes/12-formato-y-referencias.md por herramientas/sincronizar_plataformas.py. Edita la fuente. -->
 
@@ -30,3 +32,9 @@ description: Etapa 12. Pasa el documento Word por el formato UNI (RR 1439-2023) 
 
 ## Salida
 `tesis/tesis.docx` corregido + `tesis/formato.json` sin errores. Siguiente: `13-originalidad-e-integridad`.
+
+## Puntos de aprobación (protocolo en `contexto/06_protocolo_aprobacion.md`)
+Antes de aplicar cambios en: **cambiar el estilo de citas (APA/IEEE), eliminar referencias**, presenta las opciones (A recomendada, B, C), su impacto en otras secciones y
+**espera la decisión del estudiante**. Si eres un subagente, no apliques: devuelve el bloque «PROPUESTAS QUE REQUIEREN
+APROBACIÓN» al coordinador. Los cambios menores (redacción sin cambiar el sentido, ortografía, formato) se aplican y se
+registran en `tesis/CAMBIOS.md`. Nunca cambies datos ni resultados.

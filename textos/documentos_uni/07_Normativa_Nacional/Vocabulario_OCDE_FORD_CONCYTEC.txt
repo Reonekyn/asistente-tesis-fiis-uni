@@ -1,0 +1,4309 @@
+
+https://purl.org/pe-repo/ocde/ford
+Campos de la Investigación y el Desarrollo OCDE
+title:
+Campos de la Investigación y el Desarrollo OCDE
+description:
+Los Campos de Investigación y Desarrollo (FORD) constituyen un esquema de distribución del conocimiento, propuesto por la Organización para la Cooperación y el Desarrollo Económicos (OCDE), para clasificar las unidades de ejecución de investigación y desarrollo experimental (I+D) y distribuir sus recursos en función del ámbito de conocimiento en el que se lleva a cabo. (Fuente: OCDE (2015), Frascati Manual 2015: Guidelines for Collecting and Reporting Data on Research and Experimental Development, The Measurement of Scientific, Technological and Innovation Activities. Publicado por acuerdo con la OCDE, París (Francia). DOI: http://dx.doi.org/10.1787/9789264239012-en)
+creator:
+Concytec
+version:
+0.3.3
+license:
+CC BY 4.0
+Ciencias naturales
+ -->
+ 1.00.00 -- Ciencias naturales
+Matemáticas
+ -->
+ 1.01.00 -- Matemáticas
+Matemáticas puras
+ -->
+ 1.01.01 -- Matemáticas puras
+Matemáticas aplicadas
+ -->
+ 1.01.02 -- Matemáticas aplicadas
+Estadísticas, Probabilidad
+ -->
+ 1.01.03 -- Estadísticas, Probabilidad
+Informática y Ciencias de la Información
+ -->
+ 1.02.00 -- Informática y Ciencias de la Información
+Ciencias de la computación
+ -->
+ 1.02.01 -- Ciencias de la computación
+Ciencias de la información
+ -->
+ 1.02.02 -- Ciencias de la información
+Bioinformática
+ -->
+ 1.02.03 -- Bioinformática
+Física y Astronomía
+ -->
+ 1.03.00 -- Física y Astronomía
+Física atómica, molecular y química
+ -->
+ 1.03.01 -- Física atómica, molecular y química
+Física de la materia condensada
+ -->
+ 1.03.02 -- Física de la materia condensada
+Física de partículas, Campos de la Física
+ -->
+ 1.03.03 -- Física de partículas, Campos de la Física
+Física nuclear
+ -->
+ 1.03.04 -- Física nuclear
+Física de plasmas y fluidos
+ -->
+ 1.03.05 -- Física de plasmas y fluidos
+Óptica
+ -->
+ 1.03.06 -- Óptica
+Acústica
+ -->
+ 1.03.07 -- Acústica
+Astronomía
+ -->
+ 1.03.08 -- Astronomía
+Química
+ -->
+ 1.04.00 -- Química
+Química orgánica
+ -->
+ 1.04.01 -- Química orgánica
+Química inorgánica, Química nuclear
+ -->
+ 1.04.02 -- Química inorgánica, Química nuclear
+Química física
+ -->
+ 1.04.03 -- Química física
+Ciencia de los polímeros
+ -->
+ 1.04.04 -- Ciencia de los polímeros
+Electroquímica
+ -->
+ 1.04.05 -- Electroquímica
+Química coloidal
+ -->
+ 1.04.06 -- Química coloidal
+Química analítica
+ -->
+ 1.04.07 -- Química analítica
+Ciencias de la Tierra, Ciencias ambientales
+ -->
+ 1.05.00 -- Ciencias de la Tierra, Ciencias ambientales
+Geociencias, Multidisciplinar
+ -->
+ 1.05.01 -- Geociencias, Multidisciplinar
+Mineralogía
+ -->
+ 1.05.02 -- Mineralogía
+Paleontología
+ -->
+ 1.05.03 -- Paleontología
+Geoquímica, Geofísica
+ -->
+ 1.05.04 -- Geoquímica, Geofísica
+Geografía física
+ -->
+ 1.05.05 -- Geografía física
+Geología
+ -->
+ 1.05.06 -- Geología
+Vulcanología
+ -->
+ 1.05.07 -- Vulcanología
+Ciencias del medio ambiente
+ -->
+ 1.05.08 -- Ciencias del medio ambiente
+Meteorología y ciencias atmosféricas
+ -->
+ 1.05.09 -- Meteorología y ciencias atmosféricas
+Investigación climática
+ -->
+ 1.05.10 -- Investigación climática
+Oceanografía, Hidrología, Recursos hídricos
+ -->
+ 1.05.11 -- Oceanografía, Hidrología, Recursos hídricos
+Biología
+ -->
+ 1.06.00 -- Biología
+Biología celular, Microbiología
+ -->
+ 1.06.01 -- Biología celular, Microbiología
+Virología
+ -->
+ 1.06.02 -- Virología
+Bioquímica, Biología molecular
+ -->
+ 1.06.03 -- Bioquímica, Biología molecular
+Métodos de investigación bioquímica
+ -->
+ 1.06.04 -- Métodos de investigación bioquímica
+Micología
+ -->
+ 1.06.05 -- Micología
+Biofísica
+ -->
+ 1.06.06 -- Biofísica
+Genética, Herencia
+ -->
+ 1.06.07 -- Genética, Herencia
+Biología reproductiva
+ -->
+ 1.06.08 -- Biología reproductiva
+Biología del desarrollo
+ -->
+ 1.06.09 -- Biología del desarrollo
+Ciencias de las plantas, Botánica
+ -->
+ 1.06.10 -- Ciencias de las plantas, Botánica
+Zoología, Ornitología, Entomología, ciencias biológicas del comportamiento
+ -->
+ 1.06.11 -- Zoología, Ornitología, Entomología, ciencias biológicas del comportamiento
+Biología marina, Biología de agua dulce, Limnología
+ -->
+ 1.06.12 -- Biología marina, Biología de agua dulce, Limnología
+Ecología
+ -->
+ 1.06.13 -- Ecología
+Conservación de la Biodiversidad
+ -->
+ 1.06.14 -- Conservación de la Biodiversidad
+Biología (teórica, matemática, térmica, criobiología, ritmo biológico), Biología evolutiva
+ -->
+ 1.06.15 -- Biología (teórica, matemática, térmica, criobiología, ritmo biológico), Biología evolutiva
+Otros temas de Biología
+ -->
+ 1.06.16 -- Otros temas de Biología
+Otras ciencias naturales
+ -->
+ 1.07.00 -- Otras ciencias naturales
+Ingeniería, Tecnología
+ -->
+ 2.00.00 -- Ingeniería, Tecnología
+Ingeniería civil
+ -->
+ 2.01.00 -- Ingeniería civil
+Ingeniería civil
+ -->
+ 2.01.01 -- Ingeniería civil
+Ingeniería arquitectónica
+ -->
+ 2.01.02 -- Ingeniería arquitectónica
+Ingeniería de la construcción
+ -->
+ 2.01.03 -- Ingeniería de la construcción
+Ingeniería estructural y municipal
+ -->
+ 2.01.04 -- Ingeniería estructural y municipal
+Ingeniería del transporte
+ -->
+ 2.01.05 -- Ingeniería del transporte
+Ingeniería eléctrica, Ingeniería electrónica
+ -->
+ 2.02.00 -- Ingeniería eléctrica, Ingeniería electrónica
+Ingeniería eléctrica, Ingeniería electrónica
+ -->
+ 2.02.01 -- Ingeniería eléctrica, Ingeniería electrónica
+Robótica, Control automático
+ -->
+ 2.02.02 -- Robótica, Control automático
+Sistemas de automatización, Sistemas de control
+ -->
+ 2.02.03 -- Sistemas de automatización, Sistemas de control
+Ingeniería de sistemas y comunicaciones
+ -->
+ 2.02.04 -- Ingeniería de sistemas y comunicaciones
+Telecomunicaciones
+ -->
+ 2.02.05 -- Telecomunicaciones
+Hardware, Arquitectura de computadoras
+ -->
+ 2.02.06 -- Hardware, Arquitectura de computadoras
+Ingeniería mecánica
+ -->
+ 2.03.00 -- Ingeniería mecánica
+Ingeniería mecánica
+ -->
+ 2.03.01 -- Ingeniería mecánica
+Mecánica aplicada
+ -->
+ 2.03.02 -- Mecánica aplicada
+Termodinámica
+ -->
+ 2.03.03 -- Termodinámica
+Ingeniería aeroespacial
+ -->
+ 2.03.04 -- Ingeniería aeroespacial
+Ingeniería relacionada con la energía nuclear
+ -->
+ 2.03.05 -- Ingeniería relacionada con la energía nuclear
+Ingeniería de audio, Análisis de confiabilidad
+ -->
+ 2.03.06 -- Ingeniería de audio, Análisis de confiabilidad
+Ingeniería química
+ -->
+ 2.04.00 -- Ingeniería química
+Ingeniería química
+ -->
+ 2.04.01 -- Ingeniería química
+Ingeniería de procesos
+ -->
+ 2.04.02 -- Ingeniería de procesos
+Ingeniería de materiales
+ -->
+ 2.05.00 -- Ingeniería de materiales
+Ingeniería de materiales
+ -->
+ 2.05.01 -- Ingeniería de materiales
+Cerámica
+ -->
+ 2.05.02 -- Cerámica
+Recubrimiento, Películas
+ -->
+ 2.05.03 -- Recubrimiento, Películas
+Compuestos
+ -->
+ 2.05.04 -- Compuestos
+Papel, Madera
+ -->
+ 2.05.05 -- Papel, Madera
+Textiles
+ -->
+ 2.05.06 -- Textiles
+Incluidos colorantes sintéticos, Colores, Fibras
+ -->
+ 2.05.07 -- Incluidos colorantes sintéticos, Colores, Fibras
+Ingeniería médica
+ -->
+ 2.06.00 -- Ingeniería médica
+Ingeniería médica
+ -->
+ 2.06.01 -- Ingeniería médica
+Tecnología médica de laboratorio (análisis de muestras, tecnologías para el diagnóstico)
+ -->
+ 2.06.02 -- Tecnología médica de laboratorio (análisis de muestras, tecnologías para el diagnóstico)
+Ingeniería ambiental
+ -->
+ 2.07.00 -- Ingeniería ambiental
+Ingeniería ambiental y geológica
+ -->
+ 2.07.01 -- Ingeniería ambiental y geológica
+Geotecnia
+ -->
+ 2.07.02 -- Geotecnia
+Ingeniería del Petróleo, (combustibles, aceites), Energía, Combustibles
+ -->
+ 2.07.03 -- Ingeniería del Petróleo, (combustibles, aceites), Energía, Combustibles
+Sensores remotos
+ -->
+ 2.07.04 -- Sensores remotos
+Minería, Procesamiento de minerales
+ -->
+ 2.07.05 -- Minería, Procesamiento de minerales
+Ingeniería marina, naves
+ -->
+ 2.07.06 -- Ingeniería marina, naves
+Ingeniería oceanográfica
+ -->
+ 2.07.07 -- Ingeniería oceanográfica
+Biotecnología ambiental
+ -->
+ 2.08.00 -- Biotecnología ambiental
+Biotecnología ambiental
+ -->
+ 2.08.01 -- Biotecnología ambiental
+Biorremediación, Biotecnologías de diagnóstico en la gestión ambiental
+ -->
+ 2.08.02 -- Biorremediación, Biotecnologías de diagnóstico en la gestión ambiental
+Ética relacionada con la biotecnología ambiental
+ -->
+ 2.08.03 -- Ética relacionada con la biotecnología ambiental
+Biotecnología industrial
+ -->
+ 2.09.00 -- Biotecnología industrial
+Biotecnología industrial
+ -->
+ 2.09.01 -- Biotecnología industrial
+Tecnologías de bioprocesamiento, Biocatálisis, Fermentación
+ -->
+ 2.09.02 -- Tecnologías de bioprocesamiento, Biocatálisis, Fermentación
+Bioproductos (productos que se manufacturan usando biotecnología), biomateriales, bioplásticos, biocombustibles, materiales nuevos bioderivados, químicos finos bioderivados
+ -->
+ 2.09.03 -- Bioproductos (productos que se manufacturan usando biotecnología), biomateriales, bioplásticos, biocombustibles, materiales nuevos bioderivados, químicos finos bioderivados
+Nano-tecnología
+ -->
+ 2.10.00 -- Nano-tecnología
+Nano-materiales
+ -->
+ 2.10.01 -- Nano-materiales
+Nano-procesos
+ -->
+ 2.10.02 -- Nano-procesos
+Otras ingenierías, Otras tecnologías
+ -->
+ 2.11.00 -- Otras ingenierías, Otras tecnologías
+Alimentos y bebidas
+ -->
+ 2.11.01 -- Alimentos y bebidas
+Otras ingenierías y tecnologías
+ -->
+ 2.11.02 -- Otras ingenierías y tecnologías
+Ingeniería de producción
+ -->
+ 2.11.03 -- Ingeniería de producción
+Ingeniería industrial
+ -->
+ 2.11.04 -- Ingeniería industrial
+Ciencias médicas, Ciencias de la salud
+ -->
+ 3.00.00 -- Ciencias médicas, Ciencias de la salud
+Medicina básica
+ -->
+ 3.01.00 -- Medicina básica
+Anatomía, Morfología
+ -->
+ 3.01.01 -- Anatomía, Morfología
+Genética humana
+ -->
+ 3.01.02 -- Genética humana
+Inmunología
+ -->
+ 3.01.03 -- Inmunología
+Neurociencias
+ -->
+ 3.01.04 -- Neurociencias
+Farmacología, Farmacia
+ -->
+ 3.01.05 -- Farmacología, Farmacia
+Química medicinal
+ -->
+ 3.01.06 -- Química medicinal
+Toxicología
+ -->
+ 3.01.07 -- Toxicología
+Fisiología
+ -->
+ 3.01.08 -- Fisiología
+Patología
+ -->
+ 3.01.09 -- Patología
+Medicina clínica
+ -->
+ 3.02.00 -- Medicina clínica
+Andrología
+ -->
+ 3.02.01 -- Andrología
+Obstetricia, Ginecología
+ -->
+ 3.02.02 -- Obstetricia, Ginecología
+Pediatría
+ -->
+ 3.02.03 -- Pediatría
+Sistema cardiaco, Sistema cardiovascular
+ -->
+ 3.02.04 -- Sistema cardiaco, Sistema cardiovascular
+Enfermedad vascular periférica
+ -->
+ 3.02.05 -- Enfermedad vascular periférica
+Hematología
+ -->
+ 3.02.06 -- Hematología
+Sistema respiratorio
+ -->
+ 3.02.07 -- Sistema respiratorio
+Cuidado crítico y de emergencia
+ -->
+ 3.02.08 -- Cuidado crítico y de emergencia
+Anestesiología
+ -->
+ 3.02.09 -- Anestesiología
+Ortopedia
+ -->
+ 3.02.10 -- Ortopedia
+Cirugía
+ -->
+ 3.02.11 -- Cirugía
+Radiología, Medicina nuclear, Imágenes médicas
+ -->
+ 3.02.12 -- Radiología, Medicina nuclear, Imágenes médicas
+Trasplante
+ -->
+ 3.02.13 -- Trasplante
+Odontología, Cirugía oral, Medicina oral
+ -->
+ 3.02.14 -- Odontología, Cirugía oral, Medicina oral
+Dermatología, Enfermedades venéreas
+ -->
+ 3.02.15 -- Dermatología, Enfermedades venéreas
+Alergia
+ -->
+ 3.02.16 -- Alergia
+Reumatología
+ -->
+ 3.02.17 -- Reumatología
+Endocrinología, Metabolismo (incluyendo diabetes, hormonas)
+ -->
+ 3.02.18 -- Endocrinología, Metabolismo (incluyendo diabetes, hormonas)
+Gastroenterología, Hepatología
+ -->
+ 3.02.19 -- Gastroenterología, Hepatología
+Urología, Nefrología
+ -->
+ 3.02.20 -- Urología, Nefrología
+Oncología
+ -->
+ 3.02.21 -- Oncología
+Oftalmología
+ -->
+ 3.02.22 -- Oftalmología
+Otorrinolaringología
+ -->
+ 3.02.23 -- Otorrinolaringología
+Psiquiatría
+ -->
+ 3.02.24 -- Psiquiatría
+Neurología clínica
+ -->
+ 3.02.25 -- Neurología clínica
+Geriatría, Gerontología
+ -->
+ 3.02.26 -- Geriatría, Gerontología
+Medicina general, Medicina interna
+ -->
+ 3.02.27 -- Medicina general, Medicina interna
+Otros temas de medicina clínica
+ -->
+ 3.02.28 -- Otros temas de medicina clínica
+Medicina integral, Medicina complementaria
+ -->
+ 3.02.29 -- Medicina integral, Medicina complementaria
+Ciencias de la salud
+ -->
+ 3.03.00 -- Ciencias de la salud
+Ciencias del cuidado de la salud y servicios (administración de hospitales, financiamiento)
+ -->
+ 3.03.01 -- Ciencias del cuidado de la salud y servicios (administración de hospitales, financiamiento)
+Políticas de salud, Servicios de salud
+ -->
+ 3.03.02 -- Políticas de salud, Servicios de salud
+Enfermería
+ -->
+ 3.03.03 -- Enfermería
+Nutrición, Dietética
+ -->
+ 3.03.04 -- Nutrición, Dietética
+Salud pública, Salud ambiental
+ -->
+ 3.03.05 -- Salud pública, Salud ambiental
+Medicina tropical
+ -->
+ 3.03.06 -- Medicina tropical
+Parasitología
+ -->
+ 3.03.07 -- Parasitología
+Enfermedades infecciosas
+ -->
+ 3.03.08 -- Enfermedades infecciosas
+Epidemiología
+ -->
+ 3.03.09 -- Epidemiología
+Salud ocupacional
+ -->
+ 3.03.10 -- Salud ocupacional
+Ciencias del deporte y la aptitud física
+ -->
+ 3.03.11 -- Ciencias del deporte y la aptitud física
+Ciencias socio biomédicas (planificación familiar, salud sexual, efectos políticos y sociales de la investigación biomédica)
+ -->
+ 3.03.12 -- Ciencias socio biomédicas (planificación familiar, salud sexual, efectos políticos y sociales de la investigación biomédica)
+Ética
+ -->
+ 3.03.13 -- Ética
+Abuso de sustancias
+ -->
+ 3.03.14 -- Abuso de sustancias
+Biotecnología médica
+ -->
+ 3.04.00 -- Biotecnología médica
+Biotecnología relacionada con la salud
+ -->
+ 3.04.01 -- Biotecnología relacionada con la salud
+Tecnologías que implican la manipulación de células, tejidos, órganos o todo el organismo
+ -->
+ 3.04.02 -- Tecnologías que implican la manipulación de células, tejidos, órganos o todo el organismo
+Tecnología para la identificación y funcionamiento del ADN, proteínas y enzimas y como influencian la enfermedad)
+ -->
+ 3.04.03 -- Tecnología para la identificación y funcionamiento del ADN, proteínas y enzimas y como influencian la enfermedad)
+Biomateriales
+ -->
+ 3.04.04 -- Biomateriales
+Ética relacionada con la biotecnología médica
+ -->
+ 3.04.05 -- Ética relacionada con la biotecnología médica
+Otras ciencias médicas
+ -->
+ 3.05.00 -- Otras ciencias médicas
+Ciencia forense
+ -->
+ 3.05.01 -- Ciencia forense
+Otras ciencias médicas
+ -->
+ 3.05.02 -- Otras ciencias médicas
+Fonoaudiología
+ -->
+ 3.05.03 -- Fonoaudiología
+Ciencias agrícolas
+ -->
+ 4.00.00 -- Ciencias agrícolas
+Agricultura, Silvicultura, Pesquería
+ -->
+ 4.01.00 -- Agricultura, Silvicultura, Pesquería
+Agricultura
+ -->
+ 4.01.01 -- Agricultura
+Forestal
+ -->
+ 4.01.02 -- Forestal
+Pesquería
+ -->
+ 4.01.03 -- Pesquería
+Ciencia del suelo
+ -->
+ 4.01.04 -- Ciencia del suelo
+Horticultura, Viticultura
+ -->
+ 4.01.05 -- Horticultura, Viticultura
+Agronomía
+ -->
+ 4.01.06 -- Agronomía
+Protección y nutrición de las plantas
+ -->
+ 4.01.07 -- Protección y nutrición de las plantas
+Acuicultura
+ -->
+ 4.01.08 -- Acuicultura
+Ciencia animal, Ciencia de productos lácteos
+ -->
+ 4.02.00 -- Ciencia animal, Ciencia de productos lácteos
+Ciencia animal, Ciencia de productos lácteos
+ -->
+ 4.02.01 -- Ciencia animal, Ciencia de productos lácteos
+Cría
+ -->
+ 4.02.02 -- Cría
+Mascotas
+ -->
+ 4.02.03 -- Mascotas
+Ciencia veterinaria
+ -->
+ 4.03.00 -- Ciencia veterinaria
+Ciencia veterinaria
+ -->
+ 4.03.01 -- Ciencia veterinaria
+Biotecnología agrícola
+ -->
+ 4.04.00 -- Biotecnología agrícola
+Biotecnología agrícola, Biotecnología alimentaria
+ -->
+ 4.04.01 -- Biotecnología agrícola, Biotecnología alimentaria
+Tecnología de modificación genética
+ -->
+ 4.04.02 -- Tecnología de modificación genética
+Ética relacionada con la biotecnología agrícola
+ -->
+ 4.04.03 -- Ética relacionada con la biotecnología agrícola
+Otras ciencias agrícolas
+ -->
+ 4.05.00 -- Otras ciencias agrícolas
+Ciencias sociales
+ -->
+ 5.00.00 -- Ciencias sociales
+Psicología
+ -->
+ 5.01.00 -- Psicología
+Psicología (incluye relaciones hombre-máquina)
+ -->
+ 5.01.01 -- Psicología (incluye relaciones hombre-máquina)
+Psicología (incluye terapias de aprendizaje, habla, visual y otras discapacidades físicas y mentales)
+ -->
+ 5.01.02 -- Psicología (incluye terapias de aprendizaje, habla, visual y otras discapacidades físicas y mentales)
+Economía, Negocios
+ -->
+ 5.02.00 -- Economía, Negocios
+Economía
+ -->
+ 5.02.01 -- Economía
+Econometría
+ -->
+ 5.02.02 -- Econometría
+Relaciones Industriales
+ -->
+ 5.02.03 -- Relaciones Industriales
+Negocios, Administración
+ -->
+ 5.02.04 -- Negocios, Administración
+Ciencias de la educación
+ -->
+ 5.03.00 -- Ciencias de la educación
+Educación general (incluye capacitación, pedagogía)
+ -->
+ 5.03.01 -- Educación general (incluye capacitación, pedagogía)
+Educación especial (para estudiantes dotados y aquellos con dificultades del aprendizaje)
+ -->
+ 5.03.02 -- Educación especial (para estudiantes dotados y aquellos con dificultades del aprendizaje)
+Sociología
+ -->
+ 5.04.00 -- Sociología
+Sociología
+ -->
+ 5.04.01 -- Sociología
+Demografía
+ -->
+ 5.04.02 -- Demografía
+Antropología
+ -->
+ 5.04.03 -- Antropología
+Etnología
+ -->
+ 5.04.04 -- Etnología
+Temas sociales
+ -->
+ 5.04.05 -- Temas sociales
+Derecho
+ -->
+ 5.05.00 -- Derecho
+Derecho
+ -->
+ 5.05.01 -- Derecho
+Derecho penal
+ -->
+ 5.05.02 -- Derecho penal
+Criminología
+ -->
+ 5.05.03 -- Criminología
+Ciencias políticas
+ -->
+ 5.06.00 -- Ciencias políticas
+Ciencia política
+ -->
+ 5.06.01 -- Ciencia política
+Administración pública
+ -->
+ 5.06.02 -- Administración pública
+Teoría organizacional
+ -->
+ 5.06.03 -- Teoría organizacional
+Geografía social, Geografía económica
+ -->
+ 5.07.00 -- Geografía social, Geografía económica
+Ciencias ambientales
+ -->
+ 5.07.01 -- Ciencias ambientales
+Geografía económica y cultural
+ -->
+ 5.07.02 -- Geografía económica y cultural
+Estudios urbanos
+ -->
+ 5.07.03 -- Estudios urbanos
+Planificación del transporte y aspectos sociales del transporte
+ -->
+ 5.07.04 -- Planificación del transporte y aspectos sociales del transporte
+Comunicación, Medios de comunicación
+ -->
+ 5.08.00 -- Comunicación, Medios de comunicación
+Periodismo
+ -->
+ 5.08.01 -- Periodismo
+Ciencias de la Información
+ -->
+ 5.08.02 -- Ciencias de la Información
+Bibliotecología
+ -->
+ 5.08.03 -- Bibliotecología
+Medios de comunicación, Comunicación socio-cultural
+ -->
+ 5.08.04 -- Medios de comunicación, Comunicación socio-cultural
+Otras ciencias sociales
+ -->
+ 5.09.00 -- Otras ciencias sociales
+Interdisciplinariedad
+ -->
+ 5.09.01 -- Interdisciplinariedad
+Otras ciencias sociales
+ -->
+ 5.09.02 -- Otras ciencias sociales
+Humanidades
+ -->
+ 6.00.00 -- Humanidades
+Historia, Arqueología
+ -->
+ 6.01.00 -- Historia, Arqueología
+Historia
+ -->
+ 6.01.01 -- Historia
+Arqueología
+ -->
+ 6.01.02 -- Arqueología
+Lenguas, Literatura
+ -->
+ 6.02.00 -- Lenguas, Literatura
+Estudios generales de idiomas
+ -->
+ 6.02.01 -- Estudios generales de idiomas
+Idiomas específicos
+ -->
+ 6.02.02 -- Idiomas específicos
+Estudios de literatura general
+ -->
+ 6.02.03 -- Estudios de literatura general
+Teoría literaria
+ -->
+ 6.02.04 -- Teoría literaria
+Literaturas específicas
+ -->
+ 6.02.05 -- Literaturas específicas
+Lingüística
+ -->
+ 6.02.06 -- Lingüística
+Filosofía, Ética, Religión
+ -->
+ 6.03.00 -- Filosofía, Ética, Religión
+Filosofía 
+ -->
+ 6.03.01 -- Filosofía 
+Historia y filosofía de la ciencia y la tecnología
+ -->
+ 6.03.02 -- Historia y filosofía de la ciencia y la tecnología
+Ética
+ -->
+ 6.03.04 -- Ética
+Teología
+ -->
+ 6.03.05 -- Teología
+Estudios religiosos
+ -->
+ 6.03.06 -- Estudios religiosos
+Arte
+ -->
+ 6.04.00 -- Arte
+Arte
+ -->
+ 6.04.01 -- Arte
+Historia del arte
+ -->
+ 6.04.02 -- Historia del arte
+Diseño arquitectónico
+ -->
+ 6.04.03 -- Diseño arquitectónico
+Artes de la representación (musicología, ciencias del teatro, dramaturgia)
+ -->
+ 6.04.04 -- Artes de la representación (musicología, ciencias del teatro, dramaturgia)
+Estudio del folklore
+ -->
+ 6.04.05 -- Estudio del folklore
+Estudios en cine, Estudios en radio, Estudios en televisión
+ -->
+ 6.04.06 -- Estudios en cine, Estudios en radio, Estudios en televisión
+Música
+ -->
+ 6.04.07 -- Música
+Arquitectura y urbanismo
+ -->
+ 6.04.08 -- Arquitectura y urbanismo
+Diseño industrial y otros diseños
+ -->
+ 6.04.09 -- Diseño industrial y otros diseños
+Otras humanidades
+ -->
+ 6.05.00 -- Otras humanidades
+Otras humanidades
+ -->
+ 6.05.01 -- Otras humanidades
+⇑
+ Ciencias naturales 
+ -->
+⇑
+ 1.00.00 -- Ciencias naturales 
+URI
+https://purl.org/pe-repo/ocde/ford#1.00.00
+Preferred label (es)
+Ciencias naturales
+Preferred label (en)
+Natural sciences
+⇑
+ Matemáticas 
+ -->
+⇑
+ 1.01.00 -- Matemáticas 
+URI
+https://purl.org/pe-repo/ocde/ford#1.01.00
+Preferred label (es)
+Matemáticas
+Preferred label (en)
+Mathematics
+Broader
+https://purl.org/pe-repo/ocde/ford#1.00.00
+⇑
+ Matemáticas puras 
+ -->
+⇑
+ 1.01.01 -- Matemáticas puras 
+URI
+https://purl.org/pe-repo/ocde/ford#1.01.01
+Preferred label (es)
+Matemáticas puras
+Preferred label (en)
+Pure mathematics
+Broader
+https://purl.org/pe-repo/ocde/ford#1.01.00
+⇑
+ Matemáticas aplicadas 
+ -->
+⇑
+ 1.01.02 -- Matemáticas aplicadas 
+URI
+https://purl.org/pe-repo/ocde/ford#1.01.02
+Preferred label (es)
+Matemáticas aplicadas
+Preferred label (en)
+Applied mathematics
+Broader
+https://purl.org/pe-repo/ocde/ford#1.01.00
+⇑
+ Estadísticas, Probabilidad 
+ -->
+⇑
+ 1.01.03 -- Estadísticas, Probabilidad 
+URI
+https://purl.org/pe-repo/ocde/ford#1.01.03
+Preferred label (es)
+Estadísticas, Probabilidad
+Preferred label (en)
+Statistics and probability
+Broader
+https://purl.org/pe-repo/ocde/ford#1.01.00
+⇑
+ Informática y Ciencias de la Información 
+ -->
+⇑
+ 1.02.00 -- Informática y Ciencias de la Información 
+URI
+https://purl.org/pe-repo/ocde/ford#1.02.00
+Preferred label (es)
+Informática y Ciencias de la Información
+Preferred label (en)
+Computer and information sciences
+Broader
+https://purl.org/pe-repo/ocde/ford#1.00.00
+⇑
+ Ciencias de la computación 
+ -->
+⇑
+ 1.02.01 -- Ciencias de la computación 
+URI
+https://purl.org/pe-repo/ocde/ford#1.02.01
+Preferred label (es)
+Ciencias de la computación
+Preferred label (en)
+Computer sciences
+Broader
+https://purl.org/pe-repo/ocde/ford#1.02.00
+⇑
+ Ciencias de la información 
+ -->
+⇑
+ 1.02.02 -- Ciencias de la información 
+URI
+https://purl.org/pe-repo/ocde/ford#1.02.02
+Preferred label (es)
+Ciencias de la información
+Preferred label (en)
+Information science
+Broader
+https://purl.org/pe-repo/ocde/ford#1.02.00
+⇑
+ Bioinformática 
+ -->
+⇑
+ 1.02.03 -- Bioinformática 
+URI
+https://purl.org/pe-repo/ocde/ford#1.02.03
+Preferred label (es)
+Bioinformática
+Preferred label (en)
+Bioinformatics
+Broader
+https://purl.org/pe-repo/ocde/ford#1.02.00
+⇑
+ Física y Astronomía 
+ -->
+⇑
+ 1.03.00 -- Física y Astronomía 
+URI
+https://purl.org/pe-repo/ocde/ford#1.03.00
+Preferred label (es)
+Física y Astronomía
+Preferred label (en)
+Physical sciences and astronomy
+Broader
+https://purl.org/pe-repo/ocde/ford#1.00.00
+⇑
+ Física atómica, molecular y química 
+ -->
+⇑
+ 1.03.01 -- Física atómica, molecular y química 
+URI
+https://purl.org/pe-repo/ocde/ford#1.03.01
+Preferred label (es)
+Física atómica, molecular y química
+Preferred label (en)
+Atomic, molecular and chemical physics
+Broader
+https://purl.org/pe-repo/ocde/ford#1.03.00
+⇑
+ Física de la materia condensada 
+ -->
+⇑
+ 1.03.02 -- Física de la materia condensada 
+URI
+https://purl.org/pe-repo/ocde/ford#1.03.02
+Preferred label (es)
+Física de la materia condensada
+Preferred label (en)
+Condensed matter physics
+Broader
+https://purl.org/pe-repo/ocde/ford#1.03.00
+⇑
+ Física de partículas, Campos de la Física 
+ -->
+⇑
+ 1.03.03 -- Física de partículas, Campos de la Física 
+URI
+https://purl.org/pe-repo/ocde/ford#1.03.03
+Preferred label (es)
+Física de partículas, Campos de la Física
+Preferred label (en)
+Particles and fields physics
+Broader
+https://purl.org/pe-repo/ocde/ford#1.03.00
+⇑
+ Física nuclear 
+ -->
+⇑
+ 1.03.04 -- Física nuclear 
+URI
+https://purl.org/pe-repo/ocde/ford#1.03.04
+Preferred label (es)
+Física nuclear
+Preferred label (en)
+Nuclear physics
+Broader
+https://purl.org/pe-repo/ocde/ford#1.03.00
+⇑
+ Física de plasmas y fluidos 
+ -->
+⇑
+ 1.03.05 -- Física de plasmas y fluidos 
+URI
+https://purl.org/pe-repo/ocde/ford#1.03.05
+Preferred label (es)
+Física de plasmas y fluidos
+Preferred label (en)
+Fluids and plasma physics
+Broader
+https://purl.org/pe-repo/ocde/ford#1.03.00
+⇑
+ Óptica 
+ -->
+⇑
+ 1.03.06 -- Óptica 
+URI
+https://purl.org/pe-repo/ocde/ford#1.03.06
+Preferred label (es)
+Óptica
+Preferred label (en)
+Optics
+Broader
+https://purl.org/pe-repo/ocde/ford#1.03.00
+⇑
+ Acústica 
+ -->
+⇑
+ 1.03.07 -- Acústica 
+URI
+https://purl.org/pe-repo/ocde/ford#1.03.07
+Preferred label (es)
+Acústica
+Preferred label (en)
+Acoustics
+Broader
+https://purl.org/pe-repo/ocde/ford#1.03.00
+⇑
+ Astronomía 
+ -->
+⇑
+ 1.03.08 -- Astronomía 
+URI
+https://purl.org/pe-repo/ocde/ford#1.03.08
+Preferred label (es)
+Astronomía
+Preferred label (en)
+Astronomy
+Broader
+https://purl.org/pe-repo/ocde/ford#1.03.00
+⇑
+ Química 
+ -->
+⇑
+ 1.04.00 -- Química 
+URI
+https://purl.org/pe-repo/ocde/ford#1.04.00
+Preferred label (es)
+Química
+Preferred label (en)
+Chemical sciences
+Broader
+https://purl.org/pe-repo/ocde/ford#1.00.00
+⇑
+ Química orgánica 
+ -->
+⇑
+ 1.04.01 -- Química orgánica 
+URI
+https://purl.org/pe-repo/ocde/ford#1.04.01
+Preferred label (es)
+Química orgánica
+Preferred label (en)
+Organic chemistry
+Broader
+https://purl.org/pe-repo/ocde/ford#1.04.00
+⇑
+ Química inorgánica, Química nuclear 
+ -->
+⇑
+ 1.04.02 -- Química inorgánica, Química nuclear 
+URI
+https://purl.org/pe-repo/ocde/ford#1.04.02
+Preferred label (es)
+Química inorgánica, Química nuclear
+Preferred label (en)
+Inorganic and nuclear chemistry
+Broader
+https://purl.org/pe-repo/ocde/ford#1.04.00
+⇑
+ Química física 
+ -->
+⇑
+ 1.04.03 -- Química física 
+URI
+https://purl.org/pe-repo/ocde/ford#1.04.03
+Preferred label (es)
+Química física
+Preferred label (en)
+Physical chemistry 
+Broader
+https://purl.org/pe-repo/ocde/ford#1.04.00
+⇑
+ Ciencia de los polímeros 
+ -->
+⇑
+ 1.04.04 -- Ciencia de los polímeros 
+URI
+https://purl.org/pe-repo/ocde/ford#1.04.04
+Preferred label (es)
+Ciencia de los polímeros
+Preferred label (en)
+Polymer science
+Broader
+https://purl.org/pe-repo/ocde/ford#1.04.00
+⇑
+ Electroquímica 
+ -->
+⇑
+ 1.04.05 -- Electroquímica 
+URI
+https://purl.org/pe-repo/ocde/ford#1.04.05
+Preferred label (es)
+Electroquímica
+Preferred label (en)
+Electrochemistry
+Broader
+https://purl.org/pe-repo/ocde/ford#1.04.00
+⇑
+ Química coloidal 
+ -->
+⇑
+ 1.04.06 -- Química coloidal 
+URI
+https://purl.org/pe-repo/ocde/ford#1.04.06
+Preferred label (es)
+Química coloidal
+Preferred label (en)
+Colloid chemistry
+Broader
+https://purl.org/pe-repo/ocde/ford#1.04.00
+⇑
+ Química analítica 
+ -->
+⇑
+ 1.04.07 -- Química analítica 
+URI
+https://purl.org/pe-repo/ocde/ford#1.04.07
+Preferred label (es)
+Química analítica
+Preferred label (en)
+Analytical chemistry
+Broader
+https://purl.org/pe-repo/ocde/ford#1.04.00
+⇑
+ Ciencias de la Tierra, Ciencias ambientales 
+ -->
+⇑
+ 1.05.00 -- Ciencias de la Tierra, Ciencias ambientales 
+URI
+https://purl.org/pe-repo/ocde/ford#1.05.00
+Preferred label (es)
+Ciencias de la Tierra, Ciencias ambientales
+Preferred label (en)
+Earth and related environmental sciences
+Broader
+https://purl.org/pe-repo/ocde/ford#1.00.00
+⇑
+ Geociencias, Multidisciplinar 
+ -->
+⇑
+ 1.05.01 -- Geociencias, Multidisciplinar 
+URI
+https://purl.org/pe-repo/ocde/ford#1.05.01
+Preferred label (es)
+Geociencias, Multidisciplinar
+Preferred label (en)
+Geosciences, multidisciplinary
+Broader
+https://purl.org/pe-repo/ocde/ford#1.05.00
+⇑
+ Mineralogía 
+ -->
+⇑
+ 1.05.02 -- Mineralogía 
+URI
+https://purl.org/pe-repo/ocde/ford#1.05.02
+Preferred label (es)
+Mineralogía
+Preferred label (en)
+Mineralogy
+Broader
+https://purl.org/pe-repo/ocde/ford#1.05.00
+⇑
+ Paleontología 
+ -->
+⇑
+ 1.05.03 -- Paleontología 
+URI
+https://purl.org/pe-repo/ocde/ford#1.05.03
+Preferred label (es)
+Paleontología
+Preferred label (en)
+Palaeontology
+Broader
+https://purl.org/pe-repo/ocde/ford#1.05.00
+⇑
+ Geoquímica, Geofísica 
+ -->
+⇑
+ 1.05.04 -- Geoquímica, Geofísica 
+URI
+https://purl.org/pe-repo/ocde/ford#1.05.04
+Preferred label (es)
+Geoquímica, Geofísica
+Preferred label (en)
+Geochemistry and geophysics
+Broader
+https://purl.org/pe-repo/ocde/ford#1.05.00
+⇑
+ Geografía física 
+ -->
+⇑
+ 1.05.05 -- Geografía física 
+URI
+https://purl.org/pe-repo/ocde/ford#1.05.05
+Preferred label (es)
+Geografía física
+Preferred label (en)
+Physical geography
+Broader
+https://purl.org/pe-repo/ocde/ford#1.05.00
+⇑
+ Geología 
+ -->
+⇑
+ 1.05.06 -- Geología 
+URI
+https://purl.org/pe-repo/ocde/ford#1.05.06
+Preferred label (es)
+Geología
+Preferred label (en)
+Geology
+Broader
+https://purl.org/pe-repo/ocde/ford#1.05.00
+⇑
+ Vulcanología 
+ -->
+⇑
+ 1.05.07 -- Vulcanología 
+URI
+https://purl.org/pe-repo/ocde/ford#1.05.07
+Preferred label (es)
+Vulcanología
+Preferred label (en)
+Volcanology
+Broader
+https://purl.org/pe-repo/ocde/ford#1.05.00
+⇑
+ Ciencias del medio ambiente 
+ -->
+⇑
+ 1.05.08 -- Ciencias del medio ambiente 
+URI
+https://purl.org/pe-repo/ocde/ford#1.05.08
+Preferred label (es)
+Ciencias del medio ambiente
+Preferred label (en)
+Environmental sciences
+Broader
+https://purl.org/pe-repo/ocde/ford#1.05.00
+⇑
+ Meteorología y ciencias atmosféricas 
+ -->
+⇑
+ 1.05.09 -- Meteorología y ciencias atmosféricas 
+URI
+https://purl.org/pe-repo/ocde/ford#1.05.09
+Preferred label (es)
+Meteorología y ciencias atmosféricas
+Preferred label (en)
+Meteorology and atmospheric sciences
+Broader
+https://purl.org/pe-repo/ocde/ford#1.05.00
+⇑
+ Investigación climática 
+ -->
+⇑
+ 1.05.10 -- Investigación climática 
+URI
+https://purl.org/pe-repo/ocde/ford#1.05.10
+Preferred label (es)
+Investigación climática
+Preferred label (en)
+Climatic research
+Broader
+https://purl.org/pe-repo/ocde/ford#1.05.00
+⇑
+ Oceanografía, Hidrología, Recursos hídricos 
+ -->
+⇑
+ 1.05.11 -- Oceanografía, Hidrología, Recursos hídricos 
+URI
+https://purl.org/pe-repo/ocde/ford#1.05.11
+Preferred label (es)
+Oceanografía, Hidrología, Recursos hídricos
+Preferred label (en)
+Oceanography, Hydrology, Water resources
+Broader
+https://purl.org/pe-repo/ocde/ford#1.05.00
+⇑
+ Biología 
+ -->
+⇑
+ 1.06.00 -- Biología 
+URI
+https://purl.org/pe-repo/ocde/ford#1.06.00
+Preferred label (es)
+Biología
+Preferred label (en)
+Biological sciences
+Broader
+https://purl.org/pe-repo/ocde/ford#1.00.00
+⇑
+ Biología celular, Microbiología 
+ -->
+⇑
+ 1.06.01 -- Biología celular, Microbiología 
+URI
+https://purl.org/pe-repo/ocde/ford#1.06.01
+Preferred label (es)
+Biología celular, Microbiología
+Preferred label (en)
+Cell biology, Microbiology
+Broader
+https://purl.org/pe-repo/ocde/ford#1.06.00
+⇑
+ Virología 
+ -->
+⇑
+ 1.06.02 -- Virología 
+URI
+https://purl.org/pe-repo/ocde/ford#1.06.02
+Preferred label (es)
+Virología
+Preferred label (en)
+Virology
+Broader
+https://purl.org/pe-repo/ocde/ford#1.06.00
+⇑
+ Bioquímica, Biología molecular 
+ -->
+⇑
+ 1.06.03 -- Bioquímica, Biología molecular 
+URI
+https://purl.org/pe-repo/ocde/ford#1.06.03
+Preferred label (es)
+Bioquímica, Biología molecular
+Preferred label (en)
+Biochemistry and molecular biology
+Broader
+https://purl.org/pe-repo/ocde/ford#1.06.00
+⇑
+ Métodos de investigación bioquímica 
+ -->
+⇑
+ 1.06.04 -- Métodos de investigación bioquímica 
+URI
+https://purl.org/pe-repo/ocde/ford#1.06.04
+Preferred label (es)
+Métodos de investigación bioquímica
+Preferred label (en)
+Biochemical research methods
+Broader
+https://purl.org/pe-repo/ocde/ford#1.06.00
+⇑
+ Micología 
+ -->
+⇑
+ 1.06.05 -- Micología 
+URI
+https://purl.org/pe-repo/ocde/ford#1.06.05
+Preferred label (es)
+Micología
+Preferred label (en)
+Mycology
+Broader
+https://purl.org/pe-repo/ocde/ford#1.06.00
+⇑
+ Biofísica 
+ -->
+⇑
+ 1.06.06 -- Biofísica 
+URI
+https://purl.org/pe-repo/ocde/ford#1.06.06
+Preferred label (es)
+Biofísica
+Preferred label (en)
+Biophysics
+Broader
+https://purl.org/pe-repo/ocde/ford#1.06.00
+⇑
+ Genética, Herencia 
+ -->
+⇑
+ 1.06.07 -- Genética, Herencia 
+URI
+https://purl.org/pe-repo/ocde/ford#1.06.07
+Preferred label (es)
+Genética, Herencia
+Preferred label (en)
+Genetics and heredity (medical genetics to be 3)
+Broader
+https://purl.org/pe-repo/ocde/ford#1.06.00
+⇑
+ Biología reproductiva 
+ -->
+⇑
+ 1.06.08 -- Biología reproductiva 
+URI
+https://purl.org/pe-repo/ocde/ford#1.06.08
+Preferred label (es)
+Biología reproductiva
+Preferred label (en)
+Reproductive biology (medical aspects to be 3)
+Broader
+https://purl.org/pe-repo/ocde/ford#1.06.00
+⇑
+ Biología del desarrollo 
+ -->
+⇑
+ 1.06.09 -- Biología del desarrollo 
+URI
+https://purl.org/pe-repo/ocde/ford#1.06.09
+Preferred label (es)
+Biología del desarrollo
+Preferred label (en)
+Developmental biology
+Broader
+https://purl.org/pe-repo/ocde/ford#1.06.00
+⇑
+ Ciencias de las plantas, Botánica 
+ -->
+⇑
+ 1.06.10 -- Ciencias de las plantas, Botánica 
+URI
+https://purl.org/pe-repo/ocde/ford#1.06.10
+Preferred label (es)
+Ciencias de las plantas, Botánica
+Preferred label (en)
+Plant sciences, botany
+Broader
+https://purl.org/pe-repo/ocde/ford#1.06.00
+⇑
+ Zoología, Ornitología, Entomología, ciencias biológicas del comportamiento 
+ -->
+⇑
+ 1.06.11 -- Zoología, Ornitología, Entomología, ciencias biológicas del comportamiento 
+URI
+https://purl.org/pe-repo/ocde/ford#1.06.11
+Preferred label (es)
+Zoología, Ornitología, Entomología, ciencias biológicas del comportamiento
+Preferred label (en)
+Zoology, Ornithology, Entomology, Behavioural sciences biology
+Broader
+https://purl.org/pe-repo/ocde/ford#1.06.00
+⇑
+ Biología marina, Biología de agua dulce, Limnología 
+ -->
+⇑
+ 1.06.12 -- Biología marina, Biología de agua dulce, Limnología 
+URI
+https://purl.org/pe-repo/ocde/ford#1.06.12
+Preferred label (es)
+Biología marina, Biología de agua dulce, Limnología
+Preferred label (en)
+Marine biology, freshwater biology, limnology
+Broader
+https://purl.org/pe-repo/ocde/ford#1.06.00
+⇑
+ Ecología 
+ -->
+⇑
+ 1.06.13 -- Ecología 
+URI
+https://purl.org/pe-repo/ocde/ford#1.06.13
+Preferred label (es)
+Ecología
+Preferred label (en)
+Ecology
+Broader
+https://purl.org/pe-repo/ocde/ford#1.06.00
+⇑
+ Conservación de la Biodiversidad 
+ -->
+⇑
+ 1.06.14 -- Conservación de la Biodiversidad 
+URI
+https://purl.org/pe-repo/ocde/ford#1.06.14
+Preferred label (es)
+Conservación de la Biodiversidad
+Preferred label (en)
+Biodiversity conservation
+Broader
+https://purl.org/pe-repo/ocde/ford#1.06.00
+⇑
+ Biología (teórica, matemática, térmica, criobiología, ritmo biológico), Biología evolutiva 
+ -->
+⇑
+ 1.06.15 -- Biología (teórica, matemática, térmica, criobiología, ritmo biológico), Biología evolutiva 
+URI
+https://purl.org/pe-repo/ocde/ford#1.06.15
+Preferred label (es)
+Biología (teórica, matemática, térmica, criobiología, ritmo biológico), Biología evolutiva
+Preferred label (en)
+Biology (theoretical, mathematical, thermal, cryobiology, biological rhythm), Evolutionary biology
+Broader
+https://purl.org/pe-repo/ocde/ford#1.06.00
+⇑
+ Otros temas de Biología 
+ -->
+⇑
+ 1.06.16 -- Otros temas de Biología 
+URI
+https://purl.org/pe-repo/ocde/ford#1.06.16
+Preferred label (es)
+Otros temas de Biología
+Preferred label (en)
+Other biological topics
+Broader
+https://purl.org/pe-repo/ocde/ford#1.06.00
+⇑
+ Otras ciencias naturales 
+ -->
+⇑
+ 1.07.00 -- Otras ciencias naturales 
+URI
+https://purl.org/pe-repo/ocde/ford#1.07.00
+Preferred label (es)
+Otras ciencias naturales
+Preferred label (en)
+Other natural sciences
+Broader
+https://purl.org/pe-repo/ocde/ford#1.00.00
+⇑
+ Ingeniería, Tecnología 
+ -->
+⇑
+ 2.00.00 -- Ingeniería, Tecnología 
+URI
+https://purl.org/pe-repo/ocde/ford#2.00.00
+Preferred label (es)
+Ingeniería, Tecnología
+Preferred label (en)
+Engineering and technology
+⇑
+ Ingeniería civil 
+ -->
+⇑
+ 2.01.00 -- Ingeniería civil 
+URI
+https://purl.org/pe-repo/ocde/ford#2.01.00
+Preferred label (es)
+Ingeniería civil
+Preferred label (en)
+Civil engineering
+Broader
+https://purl.org/pe-repo/ocde/ford#2.00.00
+⇑
+ Ingeniería civil 
+ -->
+⇑
+ 2.01.01 -- Ingeniería civil 
+URI
+https://purl.org/pe-repo/ocde/ford#2.01.01
+Preferred label (es)
+Ingeniería civil
+Preferred label (en)
+Civil engineering
+Broader
+https://purl.org/pe-repo/ocde/ford#2.01.00
+⇑
+ Ingeniería arquitectónica 
+ -->
+⇑
+ 2.01.02 -- Ingeniería arquitectónica 
+URI
+https://purl.org/pe-repo/ocde/ford#2.01.02
+Preferred label (es)
+Ingeniería arquitectónica
+Preferred label (en)
+Architecture engineering
+Broader
+https://purl.org/pe-repo/ocde/ford#2.01.00
+⇑
+ Ingeniería de la construcción 
+ -->
+⇑
+ 2.01.03 -- Ingeniería de la construcción 
+URI
+https://purl.org/pe-repo/ocde/ford#2.01.03
+Preferred label (es)
+Ingeniería de la construcción
+Preferred label (en)
+Construction engineering
+Broader
+https://purl.org/pe-repo/ocde/ford#2.01.00
+⇑
+ Ingeniería estructural y municipal 
+ -->
+⇑
+ 2.01.04 -- Ingeniería estructural y municipal 
+URI
+https://purl.org/pe-repo/ocde/ford#2.01.04
+Preferred label (es)
+Ingeniería estructural y municipal
+Preferred label (en)
+Municipal and structural engineering
+Broader
+https://purl.org/pe-repo/ocde/ford#2.01.00
+⇑
+ Ingeniería del transporte 
+ -->
+⇑
+ 2.01.05 -- Ingeniería del transporte 
+URI
+https://purl.org/pe-repo/ocde/ford#2.01.05
+Preferred label (es)
+Ingeniería del transporte
+Preferred label (en)
+Transport engineering
+Broader
+https://purl.org/pe-repo/ocde/ford#2.01.00
+⇑
+ Ingeniería eléctrica, Ingeniería electrónica 
+ -->
+⇑
+ 2.02.00 -- Ingeniería eléctrica, Ingeniería electrónica 
+URI
+https://purl.org/pe-repo/ocde/ford#2.02.00
+Preferred label (es)
+Ingeniería eléctrica, Ingeniería electrónica
+Preferred label (en)
+Electrical eng, electronic eng
+Broader
+https://purl.org/pe-repo/ocde/ford#2.00.00
+⇑
+ Ingeniería eléctrica, Ingeniería electrónica 
+ -->
+⇑
+ 2.02.01 -- Ingeniería eléctrica, Ingeniería electrónica 
+URI
+https://purl.org/pe-repo/ocde/ford#2.02.01
+Preferred label (es)
+Ingeniería eléctrica, Ingeniería electrónica
+Preferred label (en)
+Electrical and electronic engineering
+Broader
+https://purl.org/pe-repo/ocde/ford#2.02.00
+⇑
+ Robótica, Control automático 
+ -->
+⇑
+ 2.02.02 -- Robótica, Control automático 
+URI
+https://purl.org/pe-repo/ocde/ford#2.02.02
+Preferred label (es)
+Robótica, Control automático
+Preferred label (en)
+Robotics and automatic control
+Broader
+https://purl.org/pe-repo/ocde/ford#2.02.00
+⇑
+ Sistemas de automatización, Sistemas de control 
+ -->
+⇑
+ 2.02.03 -- Sistemas de automatización, Sistemas de control 
+URI
+https://purl.org/pe-repo/ocde/ford#2.02.03
+Preferred label (es)
+Sistemas de automatización, Sistemas de control
+Preferred label (en)
+Automation and control systems
+Broader
+https://purl.org/pe-repo/ocde/ford#2.02.00
+⇑
+ Ingeniería de sistemas y comunicaciones 
+ -->
+⇑
+ 2.02.04 -- Ingeniería de sistemas y comunicaciones 
+URI
+https://purl.org/pe-repo/ocde/ford#2.02.04
+Preferred label (es)
+Ingeniería de sistemas y comunicaciones
+Preferred label (en)
+Communication engineering and systems
+Broader
+https://purl.org/pe-repo/ocde/ford#2.02.00
+⇑
+ Telecomunicaciones 
+ -->
+⇑
+ 2.02.05 -- Telecomunicaciones 
+URI
+https://purl.org/pe-repo/ocde/ford#2.02.05
+Preferred label (es)
+Telecomunicaciones
+Preferred label (en)
+Telecommunications
+Broader
+https://purl.org/pe-repo/ocde/ford#2.02.00
+⇑
+ Hardware, Arquitectura de computadoras 
+ -->
+⇑
+ 2.02.06 -- Hardware, Arquitectura de computadoras 
+URI
+https://purl.org/pe-repo/ocde/ford#2.02.06
+Preferred label (es)
+Hardware, Arquitectura de computadoras
+Preferred label (en)
+Computer hardware and architecture
+Broader
+https://purl.org/pe-repo/ocde/ford#2.02.00
+⇑
+ Ingeniería mecánica 
+ -->
+⇑
+ 2.03.00 -- Ingeniería mecánica 
+URI
+https://purl.org/pe-repo/ocde/ford#2.03.00
+Preferred label (es)
+Ingeniería mecánica
+Preferred label (en)
+Mechanical engineering
+Broader
+https://purl.org/pe-repo/ocde/ford#2.00.00
+⇑
+ Ingeniería mecánica 
+ -->
+⇑
+ 2.03.01 -- Ingeniería mecánica 
+URI
+https://purl.org/pe-repo/ocde/ford#2.03.01
+Preferred label (es)
+Ingeniería mecánica
+Preferred label (en)
+Mechanical engineering
+Broader
+https://purl.org/pe-repo/ocde/ford#2.03.00
+⇑
+ Mecánica aplicada 
+ -->
+⇑
+ 2.03.02 -- Mecánica aplicada 
+URI
+https://purl.org/pe-repo/ocde/ford#2.03.02
+Preferred label (es)
+Mecánica aplicada
+Preferred label (en)
+Applied mechanics
+Broader
+https://purl.org/pe-repo/ocde/ford#2.03.00
+⇑
+ Termodinámica 
+ -->
+⇑
+ 2.03.03 -- Termodinámica 
+URI
+https://purl.org/pe-repo/ocde/ford#2.03.03
+Preferred label (es)
+Termodinámica
+Preferred label (en)
+Thermodynamics
+Broader
+https://purl.org/pe-repo/ocde/ford#2.03.00
+⇑
+ Ingeniería aeroespacial 
+ -->
+⇑
+ 2.03.04 -- Ingeniería aeroespacial 
+URI
+https://purl.org/pe-repo/ocde/ford#2.03.04
+Preferred label (es)
+Ingeniería aeroespacial
+Preferred label (en)
+Aerospace engineering
+Broader
+https://purl.org/pe-repo/ocde/ford#2.03.00
+⇑
+ Ingeniería relacionada con la energía nuclear 
+ -->
+⇑
+ 2.03.05 -- Ingeniería relacionada con la energía nuclear 
+URI
+https://purl.org/pe-repo/ocde/ford#2.03.05
+Preferred label (es)
+Ingeniería relacionada con la energía nuclear
+Preferred label (en)
+Nuclear related engineering
+Broader
+https://purl.org/pe-repo/ocde/ford#2.03.00
+⇑
+ Ingeniería de audio, Análisis de confiabilidad 
+ -->
+⇑
+ 2.03.06 -- Ingeniería de audio, Análisis de confiabilidad 
+URI
+https://purl.org/pe-repo/ocde/ford#2.03.06
+Preferred label (es)
+Ingeniería de audio, Análisis de confiabilidad
+Preferred label (en)
+Audio engineering, reliability analysis
+Broader
+https://purl.org/pe-repo/ocde/ford#2.03.00
+⇑
+ Ingeniería química 
+ -->
+⇑
+ 2.04.00 -- Ingeniería química 
+URI
+https://purl.org/pe-repo/ocde/ford#2.04.00
+Preferred label (es)
+Ingeniería química
+Preferred label (en)
+Chemical engineering
+Broader
+https://purl.org/pe-repo/ocde/ford#2.00.00
+⇑
+ Ingeniería química 
+ -->
+⇑
+ 2.04.01 -- Ingeniería química 
+URI
+https://purl.org/pe-repo/ocde/ford#2.04.01
+Preferred label (es)
+Ingeniería química
+Preferred label (en)
+Chemical engineering
+Broader
+https://purl.org/pe-repo/ocde/ford#2.04.00
+⇑
+ Ingeniería de procesos 
+ -->
+⇑
+ 2.04.02 -- Ingeniería de procesos 
+URI
+https://purl.org/pe-repo/ocde/ford#2.04.02
+Preferred label (es)
+Ingeniería de procesos
+Preferred label (en)
+Chemical process engineering
+Broader
+https://purl.org/pe-repo/ocde/ford#2.04.00
+⇑
+ Ingeniería de materiales 
+ -->
+⇑
+ 2.05.00 -- Ingeniería de materiales 
+URI
+https://purl.org/pe-repo/ocde/ford#2.05.00
+Preferred label (es)
+Ingeniería de materiales
+Preferred label (en)
+Materials engineering
+Broader
+https://purl.org/pe-repo/ocde/ford#2.00.00
+⇑
+ Ingeniería de materiales 
+ -->
+⇑
+ 2.05.01 -- Ingeniería de materiales 
+URI
+https://purl.org/pe-repo/ocde/ford#2.05.01
+Preferred label (es)
+Ingeniería de materiales
+Preferred label (en)
+Materials engineering
+Broader
+https://purl.org/pe-repo/ocde/ford#2.05.00
+⇑
+ Cerámica 
+ -->
+⇑
+ 2.05.02 -- Cerámica 
+URI
+https://purl.org/pe-repo/ocde/ford#2.05.02
+Preferred label (es)
+Cerámica
+Preferred label (en)
+Ceramics
+Broader
+https://purl.org/pe-repo/ocde/ford#2.05.00
+⇑
+ Recubrimiento, Películas 
+ -->
+⇑
+ 2.05.03 -- Recubrimiento, Películas 
+URI
+https://purl.org/pe-repo/ocde/ford#2.05.03
+Preferred label (es)
+Recubrimiento, Películas
+Preferred label (en)
+Coating and films
+Broader
+https://purl.org/pe-repo/ocde/ford#2.05.00
+⇑
+ Compuestos 
+ -->
+⇑
+ 2.05.04 -- Compuestos 
+URI
+https://purl.org/pe-repo/ocde/ford#2.05.04
+Preferred label (es)
+Compuestos
+Preferred label (en)
+Composites
+Broader
+https://purl.org/pe-repo/ocde/ford#2.05.00
+⇑
+ Papel, Madera 
+ -->
+⇑
+ 2.05.05 -- Papel, Madera 
+URI
+https://purl.org/pe-repo/ocde/ford#2.05.05
+Preferred label (es)
+Papel, Madera
+Preferred label (en)
+Paper and wood
+Broader
+https://purl.org/pe-repo/ocde/ford#2.05.00
+⇑
+ Textiles 
+ -->
+⇑
+ 2.05.06 -- Textiles 
+URI
+https://purl.org/pe-repo/ocde/ford#2.05.06
+Preferred label (es)
+Textiles
+Preferred label (en)
+Textiles
+Broader
+https://purl.org/pe-repo/ocde/ford#2.05.00
+⇑
+ Incluidos colorantes sintéticos, Colores, Fibras 
+ -->
+⇑
+ 2.05.07 -- Incluidos colorantes sintéticos, Colores, Fibras 
+URI
+https://purl.org/pe-repo/ocde/ford#2.05.07
+Preferred label (es)
+Incluidos colorantes sintéticos, Colores, Fibras
+Preferred label (en)
+Including synthetic dyes, colours, fibres
+Broader
+https://purl.org/pe-repo/ocde/ford#2.05.00
+⇑
+ Ingeniería médica 
+ -->
+⇑
+ 2.06.00 -- Ingeniería médica 
+URI
+https://purl.org/pe-repo/ocde/ford#2.06.00
+Preferred label (es)
+Ingeniería médica
+Preferred label (en)
+Medical engineering
+Broader
+https://purl.org/pe-repo/ocde/ford#2.00.00
+⇑
+ Ingeniería médica 
+ -->
+⇑
+ 2.06.01 -- Ingeniería médica 
+URI
+https://purl.org/pe-repo/ocde/ford#2.06.01
+Preferred label (es)
+Ingeniería médica
+Preferred label (en)
+Medical engineering
+Broader
+https://purl.org/pe-repo/ocde/ford#2.06.00
+⇑
+ Tecnología médica de laboratorio (análisis de muestras, tecnologías para el diagnóstico) 
+ -->
+⇑
+ 2.06.02 -- Tecnología médica de laboratorio (análisis de muestras, tecnologías para el diagnóstico) 
+URI
+https://purl.org/pe-repo/ocde/ford#2.06.02
+Preferred label (es)
+Tecnología médica de laboratorio (análisis de muestras, tecnologías para el diagnóstico)
+Preferred label (en)
+Medical laboratory technology
+Broader
+https://purl.org/pe-repo/ocde/ford#2.06.00
+⇑
+ Ingeniería ambiental 
+ -->
+⇑
+ 2.07.00 -- Ingeniería ambiental 
+URI
+https://purl.org/pe-repo/ocde/ford#2.07.00
+Preferred label (es)
+Ingeniería ambiental
+Preferred label (en)
+Environmental engineering
+Broader
+https://purl.org/pe-repo/ocde/ford#2.00.00
+⇑
+ Ingeniería ambiental y geológica 
+ -->
+⇑
+ 2.07.01 -- Ingeniería ambiental y geológica 
+URI
+https://purl.org/pe-repo/ocde/ford#2.07.01
+Preferred label (es)
+Ingeniería ambiental y geológica
+Preferred label (en)
+Environmental and geological engineering
+Broader
+https://purl.org/pe-repo/ocde/ford#2.07.00
+⇑
+ Geotecnia 
+ -->
+⇑
+ 2.07.02 -- Geotecnia 
+URI
+https://purl.org/pe-repo/ocde/ford#2.07.02
+Preferred label (es)
+Geotecnia
+Preferred label (en)
+Geotechnics
+Broader
+https://purl.org/pe-repo/ocde/ford#2.07.00
+⇑
+ Ingeniería del Petróleo, (combustibles, aceites), Energía, Combustibles 
+ -->
+⇑
+ 2.07.03 -- Ingeniería del Petróleo, (combustibles, aceites), Energía, Combustibles 
+URI
+https://purl.org/pe-repo/ocde/ford#2.07.03
+Preferred label (es)
+Ingeniería del Petróleo, (combustibles, aceites), Energía, Combustibles
+Preferred label (en)
+Petroleum Engineering, (fuel, oils), Energy and fuels
+Broader
+https://purl.org/pe-repo/ocde/ford#2.07.00
+⇑
+ Sensores remotos 
+ -->
+⇑
+ 2.07.04 -- Sensores remotos 
+URI
+https://purl.org/pe-repo/ocde/ford#2.07.04
+Preferred label (es)
+Sensores remotos
+Preferred label (en)
+Remote sensing
+Broader
+https://purl.org/pe-repo/ocde/ford#2.07.00
+⇑
+ Minería, Procesamiento de minerales 
+ -->
+⇑
+ 2.07.05 -- Minería, Procesamiento de minerales 
+URI
+https://purl.org/pe-repo/ocde/ford#2.07.05
+Preferred label (es)
+Minería, Procesamiento de minerales
+Preferred label (en)
+Mining and Mineral Processing
+Broader
+https://purl.org/pe-repo/ocde/ford#2.07.00
+⇑
+ Ingeniería marina, naves 
+ -->
+⇑
+ 2.07.06 -- Ingeniería marina, naves 
+URI
+https://purl.org/pe-repo/ocde/ford#2.07.06
+Preferred label (es)
+Ingeniería marina, naves
+Preferred label (en)
+Marine engineering, sea vessels
+Broader
+https://purl.org/pe-repo/ocde/ford#2.07.00
+⇑
+ Ingeniería oceanográfica 
+ -->
+⇑
+ 2.07.07 -- Ingeniería oceanográfica 
+URI
+https://purl.org/pe-repo/ocde/ford#2.07.07
+Preferred label (es)
+Ingeniería oceanográfica
+Preferred label (en)
+Ocean Engineering
+Broader
+https://purl.org/pe-repo/ocde/ford#2.07.00
+⇑
+ Biotecnología ambiental 
+ -->
+⇑
+ 2.08.00 -- Biotecnología ambiental 
+URI
+https://purl.org/pe-repo/ocde/ford#2.08.00
+Preferred label (es)
+Biotecnología ambiental
+Preferred label (en)
+Environmental biotechnology
+Broader
+https://purl.org/pe-repo/ocde/ford#2.00.00
+⇑
+ Biotecnología ambiental 
+ -->
+⇑
+ 2.08.01 -- Biotecnología ambiental 
+URI
+https://purl.org/pe-repo/ocde/ford#2.08.01
+Preferred label (es)
+Biotecnología ambiental
+Preferred label (en)
+Environmental biotechnology
+Broader
+https://purl.org/pe-repo/ocde/ford#2.08.00
+⇑
+ Biorremediación, Biotecnologías de diagnóstico en la gestión ambiental 
+ -->
+⇑
+ 2.08.02 -- Biorremediación, Biotecnologías de diagnóstico en la gestión ambiental 
+URI
+https://purl.org/pe-repo/ocde/ford#2.08.02
+Preferred label (es)
+Biorremediación, Biotecnologías de diagnóstico en la gestión ambiental
+Preferred label (en)
+Bioremediation, diagnostic biotechnologies in environmental management
+Broader
+https://purl.org/pe-repo/ocde/ford#2.08.00
+⇑
+ Ética relacionada con la biotecnología ambiental 
+ -->
+⇑
+ 2.08.03 -- Ética relacionada con la biotecnología ambiental 
+URI
+https://purl.org/pe-repo/ocde/ford#2.08.03
+Preferred label (es)
+Ética relacionada con la biotecnología ambiental
+Preferred label (en)
+Environmental biotechnology related ethics
+Broader
+https://purl.org/pe-repo/ocde/ford#2.08.00
+⇑
+ Biotecnología industrial 
+ -->
+⇑
+ 2.09.00 -- Biotecnología industrial 
+URI
+https://purl.org/pe-repo/ocde/ford#2.09.00
+Preferred label (es)
+Biotecnología industrial
+Preferred label (en)
+Industrial biotechnology
+Broader
+https://purl.org/pe-repo/ocde/ford#2.00.00
+⇑
+ Biotecnología industrial 
+ -->
+⇑
+ 2.09.01 -- Biotecnología industrial 
+URI
+https://purl.org/pe-repo/ocde/ford#2.09.01
+Preferred label (es)
+Biotecnología industrial
+Preferred label (en)
+Industrial biotechnology
+Broader
+https://purl.org/pe-repo/ocde/ford#2.09.00
+⇑
+ Tecnologías de bioprocesamiento, Biocatálisis, Fermentación 
+ -->
+⇑
+ 2.09.02 -- Tecnologías de bioprocesamiento, Biocatálisis, Fermentación 
+URI
+https://purl.org/pe-repo/ocde/ford#2.09.02
+Preferred label (es)
+Tecnologías de bioprocesamiento, Biocatálisis, Fermentación
+Preferred label (en)
+Bioprocessing technologies biocatalysis, fermentation
+Broader
+https://purl.org/pe-repo/ocde/ford#2.09.00
+⇑
+ Bioproductos (productos que se manufacturan usando biotecnología), biomateriales, bioplásticos, biocombustibles, materiales nuevos bioderivados, químicos finos bioderivados 
+ -->
+⇑
+ 2.09.03 -- Bioproductos (productos que se manufacturan usando biotecnología), biomateriales, bioplásticos, biocombustibles, materiales nuevos bioderivados, químicos finos bioderivados 
+URI
+https://purl.org/pe-repo/ocde/ford#2.09.03
+Preferred label (es)
+Bioproductos (productos que se manufacturan usando biotecnología), biomateriales, bioplásticos, biocombustibles, materiales nuevos bioderivados, químicos finos bioderivados
+Preferred label (en)
+Bioproducts, biomaterials, bioplastics, biofuels, bioderived bulk and fine chemicals, bio-derived novel materials
+Broader
+https://purl.org/pe-repo/ocde/ford#2.09.00
+⇑
+ Nano-tecnología 
+ -->
+⇑
+ 2.10.00 -- Nano-tecnología 
+URI
+https://purl.org/pe-repo/ocde/ford#2.10.00
+Preferred label (es)
+Nano-tecnología
+Preferred label (en)
+Nano-technology
+Broader
+https://purl.org/pe-repo/ocde/ford#2.00.00
+⇑
+ Nano-materiales 
+ -->
+⇑
+ 2.10.01 -- Nano-materiales 
+URI
+https://purl.org/pe-repo/ocde/ford#2.10.01
+Preferred label (es)
+Nano-materiales
+Preferred label (en)
+Nano-materials
+Broader
+https://purl.org/pe-repo/ocde/ford#2.10.00
+⇑
+ Nano-procesos 
+ -->
+⇑
+ 2.10.02 -- Nano-procesos 
+URI
+https://purl.org/pe-repo/ocde/ford#2.10.02
+Preferred label (es)
+Nano-procesos
+Preferred label (en)
+Nano-processes
+Broader
+https://purl.org/pe-repo/ocde/ford#2.10.00
+⇑
+ Otras ingenierías, Otras tecnologías 
+ -->
+⇑
+ 2.11.00 -- Otras ingenierías, Otras tecnologías 
+URI
+https://purl.org/pe-repo/ocde/ford#2.11.00
+Preferred label (es)
+Otras ingenierías, Otras tecnologías
+Preferred label (en)
+Other engineering and technologies
+Broader
+https://purl.org/pe-repo/ocde/ford#2.00.00
+⇑
+ Alimentos y bebidas 
+ -->
+⇑
+ 2.11.01 -- Alimentos y bebidas 
+URI
+https://purl.org/pe-repo/ocde/ford#2.11.01
+Preferred label (es)
+Alimentos y bebidas
+Preferred label (en)
+Food and beverages
+Broader
+https://purl.org/pe-repo/ocde/ford#2.11.00
+⇑
+ Otras ingenierías y tecnologías 
+ -->
+⇑
+ 2.11.02 -- Otras ingenierías y tecnologías 
+URI
+https://purl.org/pe-repo/ocde/ford#2.11.02
+Preferred label (es)
+Otras ingenierías y tecnologías
+Preferred label (en)
+Other engineering and technologies
+Broader
+https://purl.org/pe-repo/ocde/ford#2.11.00
+⇑
+ Ingeniería de producción 
+ -->
+⇑
+ 2.11.03 -- Ingeniería de producción 
+URI
+https://purl.org/pe-repo/ocde/ford#2.11.03
+Preferred label (es)
+Ingeniería de producción
+Broader
+https://purl.org/pe-repo/ocde/ford#2.11.00
+⇑
+ Ingeniería industrial 
+ -->
+⇑
+ 2.11.04 -- Ingeniería industrial 
+URI
+https://purl.org/pe-repo/ocde/ford#2.11.04
+Preferred label (es)
+Ingeniería industrial
+Broader
+https://purl.org/pe-repo/ocde/ford#2.11.00
+⇑
+ Ciencias médicas, Ciencias de la salud 
+ -->
+⇑
+ 3.00.00 -- Ciencias médicas, Ciencias de la salud 
+URI
+https://purl.org/pe-repo/ocde/ford#3.00.00
+Preferred label (es)
+Ciencias médicas, Ciencias de la salud
+Preferred label (en)
+Medical and Health sciences
+⇑
+ Medicina básica 
+ -->
+⇑
+ 3.01.00 -- Medicina básica 
+URI
+https://purl.org/pe-repo/ocde/ford#3.01.00
+Preferred label (es)
+Medicina básica
+Preferred label (en)
+Basic medical research
+Broader
+https://purl.org/pe-repo/ocde/ford#3.00.00
+⇑
+ Anatomía, Morfología 
+ -->
+⇑
+ 3.01.01 -- Anatomía, Morfología 
+URI
+https://purl.org/pe-repo/ocde/ford#3.01.01
+Preferred label (es)
+Anatomía, Morfología
+Preferred label (en)
+Anatomy and morphology
+Broader
+https://purl.org/pe-repo/ocde/ford#3.01.00
+⇑
+ Genética humana 
+ -->
+⇑
+ 3.01.02 -- Genética humana 
+URI
+https://purl.org/pe-repo/ocde/ford#3.01.02
+Preferred label (es)
+Genética humana
+Preferred label (en)
+Human genetics
+Broader
+https://purl.org/pe-repo/ocde/ford#3.01.00
+⇑
+ Inmunología 
+ -->
+⇑
+ 3.01.03 -- Inmunología 
+URI
+https://purl.org/pe-repo/ocde/ford#3.01.03
+Preferred label (es)
+Inmunología
+Preferred label (en)
+Immunology
+Broader
+https://purl.org/pe-repo/ocde/ford#3.01.00
+⇑
+ Neurociencias 
+ -->
+⇑
+ 3.01.04 -- Neurociencias 
+URI
+https://purl.org/pe-repo/ocde/ford#3.01.04
+Preferred label (es)
+Neurociencias
+Preferred label (en)
+Neurosciences
+Broader
+https://purl.org/pe-repo/ocde/ford#3.01.00
+⇑
+ Farmacología, Farmacia 
+ -->
+⇑
+ 3.01.05 -- Farmacología, Farmacia 
+URI
+https://purl.org/pe-repo/ocde/ford#3.01.05
+Preferred label (es)
+Farmacología, Farmacia
+Preferred label (en)
+Pharmacology and pharmacy
+Broader
+https://purl.org/pe-repo/ocde/ford#3.01.00
+⇑
+ Química medicinal 
+ -->
+⇑
+ 3.01.06 -- Química medicinal 
+URI
+https://purl.org/pe-repo/ocde/ford#3.01.06
+Preferred label (es)
+Química medicinal
+Preferred label (en)
+Medicinal chemistry
+Broader
+https://purl.org/pe-repo/ocde/ford#3.01.00
+⇑
+ Toxicología 
+ -->
+⇑
+ 3.01.07 -- Toxicología 
+URI
+https://purl.org/pe-repo/ocde/ford#3.01.07
+Preferred label (es)
+Toxicología
+Preferred label (en)
+Toxicology
+Broader
+https://purl.org/pe-repo/ocde/ford#3.01.00
+⇑
+ Fisiología 
+ -->
+⇑
+ 3.01.08 -- Fisiología 
+URI
+https://purl.org/pe-repo/ocde/ford#3.01.08
+Preferred label (es)
+Fisiología
+Preferred label (en)
+Physiology
+Broader
+https://purl.org/pe-repo/ocde/ford#3.01.00
+⇑
+ Patología 
+ -->
+⇑
+ 3.01.09 -- Patología 
+URI
+https://purl.org/pe-repo/ocde/ford#3.01.09
+Preferred label (es)
+Patología
+Preferred label (en)
+Pathology
+Broader
+https://purl.org/pe-repo/ocde/ford#3.01.00
+⇑
+ Medicina clínica 
+ -->
+⇑
+ 3.02.00 -- Medicina clínica 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.00
+Preferred label (es)
+Medicina clínica
+Preferred label (en)
+Clinical medicine
+Broader
+https://purl.org/pe-repo/ocde/ford#3.00.00
+⇑
+ Andrología 
+ -->
+⇑
+ 3.02.01 -- Andrología 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.01
+Preferred label (es)
+Andrología
+Preferred label (en)
+Andrology
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Obstetricia, Ginecología 
+ -->
+⇑
+ 3.02.02 -- Obstetricia, Ginecología 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.02
+Preferred label (es)
+Obstetricia, Ginecología
+Preferred label (en)
+Obstetrics and gynaecology
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Pediatría 
+ -->
+⇑
+ 3.02.03 -- Pediatría 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.03
+Preferred label (es)
+Pediatría
+Preferred label (en)
+Paediatrics
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Sistema cardiaco, Sistema cardiovascular 
+ -->
+⇑
+ 3.02.04 -- Sistema cardiaco, Sistema cardiovascular 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.04
+Preferred label (es)
+Sistema cardiaco, Sistema cardiovascular
+Preferred label (en)
+Cardiac and Cardiovascular systems
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Enfermedad vascular periférica 
+ -->
+⇑
+ 3.02.05 -- Enfermedad vascular periférica 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.05
+Preferred label (es)
+Enfermedad vascular periférica
+Preferred label (en)
+Peripheral vascular disease
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Hematología 
+ -->
+⇑
+ 3.02.06 -- Hematología 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.06
+Preferred label (es)
+Hematología
+Preferred label (en)
+Hematology
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Sistema respiratorio 
+ -->
+⇑
+ 3.02.07 -- Sistema respiratorio 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.07
+Preferred label (es)
+Sistema respiratorio
+Preferred label (en)
+Respiratory systems
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Cuidado crítico y de emergencia 
+ -->
+⇑
+ 3.02.08 -- Cuidado crítico y de emergencia 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.08
+Preferred label (es)
+Cuidado crítico y de emergencia
+Preferred label (en)
+Critical care medicine and Emergency medicine
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Anestesiología 
+ -->
+⇑
+ 3.02.09 -- Anestesiología 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.09
+Preferred label (es)
+Anestesiología
+Preferred label (en)
+Anaesthesiology
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Ortopedia 
+ -->
+⇑
+ 3.02.10 -- Ortopedia 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.10
+Preferred label (es)
+Ortopedia
+Preferred label (en)
+Orthopaedics
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Cirugía 
+ -->
+⇑
+ 3.02.11 -- Cirugía 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.11
+Preferred label (es)
+Cirugía
+Preferred label (en)
+Surgery
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Radiología, Medicina nuclear, Imágenes médicas 
+ -->
+⇑
+ 3.02.12 -- Radiología, Medicina nuclear, Imágenes médicas 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.12
+Preferred label (es)
+Radiología, Medicina nuclear, Imágenes médicas
+Preferred label (en)
+Radiology, nuclear medicine and medical imaging
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Trasplante 
+ -->
+⇑
+ 3.02.13 -- Trasplante 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.13
+Preferred label (es)
+Trasplante
+Preferred label (en)
+Transplantation
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Odontología, Cirugía oral, Medicina oral 
+ -->
+⇑
+ 3.02.14 -- Odontología, Cirugía oral, Medicina oral 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.14
+Preferred label (es)
+Odontología, Cirugía oral, Medicina oral
+Preferred label (en)
+Dentistry, oral surgery and medicine
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Dermatología, Enfermedades venéreas 
+ -->
+⇑
+ 3.02.15 -- Dermatología, Enfermedades venéreas 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.15
+Preferred label (es)
+Dermatología, Enfermedades venéreas
+Preferred label (en)
+Dermatology and venereal diseases
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Alergia 
+ -->
+⇑
+ 3.02.16 -- Alergia 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.16
+Preferred label (es)
+Alergia
+Preferred label (en)
+Allergy
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Reumatología 
+ -->
+⇑
+ 3.02.17 -- Reumatología 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.17
+Preferred label (es)
+Reumatología
+Preferred label (en)
+Rheumatology
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Endocrinología, Metabolismo (incluyendo diabetes, hormonas) 
+ -->
+⇑
+ 3.02.18 -- Endocrinología, Metabolismo (incluyendo diabetes, hormonas) 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.18
+Preferred label (es)
+Endocrinología, Metabolismo (incluyendo diabetes, hormonas)
+Preferred label (en)
+Endocrinology and metabolism (including diabetes,hormones)
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Gastroenterología, Hepatología 
+ -->
+⇑
+ 3.02.19 -- Gastroenterología, Hepatología 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.19
+Preferred label (es)
+Gastroenterología, Hepatología
+Preferred label (en)
+Gastroenterology and hepatology
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Urología, Nefrología 
+ -->
+⇑
+ 3.02.20 -- Urología, Nefrología 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.20
+Preferred label (es)
+Urología, Nefrología
+Preferred label (en)
+Urology and nephrology
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Oncología 
+ -->
+⇑
+ 3.02.21 -- Oncología 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.21
+Preferred label (es)
+Oncología
+Preferred label (en)
+Oncology
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Oftalmología 
+ -->
+⇑
+ 3.02.22 -- Oftalmología 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.22
+Preferred label (es)
+Oftalmología
+Preferred label (en)
+Ophthalmology
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Otorrinolaringología 
+ -->
+⇑
+ 3.02.23 -- Otorrinolaringología 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.23
+Preferred label (es)
+Otorrinolaringología
+Preferred label (en)
+Otorhinolaryngology
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Psiquiatría 
+ -->
+⇑
+ 3.02.24 -- Psiquiatría 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.24
+Preferred label (es)
+Psiquiatría
+Preferred label (en)
+Psychiatry
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Neurología clínica 
+ -->
+⇑
+ 3.02.25 -- Neurología clínica 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.25
+Preferred label (es)
+Neurología clínica
+Preferred label (en)
+Clinical neurology
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Geriatría, Gerontología 
+ -->
+⇑
+ 3.02.26 -- Geriatría, Gerontología 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.26
+Preferred label (es)
+Geriatría, Gerontología
+Preferred label (en)
+Geriatrics and gerontology
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Medicina general, Medicina interna 
+ -->
+⇑
+ 3.02.27 -- Medicina general, Medicina interna 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.27
+Preferred label (es)
+Medicina general, Medicina interna
+Preferred label (en)
+General and internal medicine
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Otros temas de medicina clínica 
+ -->
+⇑
+ 3.02.28 -- Otros temas de medicina clínica 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.28
+Preferred label (es)
+Otros temas de medicina clínica
+Preferred label (en)
+Other clinical medicine subjects
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Medicina integral, Medicina complementaria 
+ -->
+⇑
+ 3.02.29 -- Medicina integral, Medicina complementaria 
+URI
+https://purl.org/pe-repo/ocde/ford#3.02.29
+Preferred label (es)
+Medicina integral, Medicina complementaria
+Preferred label (en)
+Integrative and complementary medicine
+Broader
+https://purl.org/pe-repo/ocde/ford#3.02.00
+⇑
+ Ciencias de la salud 
+ -->
+⇑
+ 3.03.00 -- Ciencias de la salud 
+URI
+https://purl.org/pe-repo/ocde/ford#3.03.00
+Preferred label (es)
+Ciencias de la salud
+Preferred label (en)
+Health sciences
+Broader
+https://purl.org/pe-repo/ocde/ford#3.00.00
+⇑
+ Ciencias del cuidado de la salud y servicios (administración de hospitales, financiamiento) 
+ -->
+⇑
+ 3.03.01 -- Ciencias del cuidado de la salud y servicios (administración de hospitales, financiamiento) 
+URI
+https://purl.org/pe-repo/ocde/ford#3.03.01
+Preferred label (es)
+Ciencias del cuidado de la salud y servicios (administración de hospitales, financiamiento)
+Preferred label (en)
+Health care sciences and services
+Broader
+https://purl.org/pe-repo/ocde/ford#3.03.00
+⇑
+ Políticas de salud, Servicios de salud 
+ -->
+⇑
+ 3.03.02 -- Políticas de salud, Servicios de salud 
+URI
+https://purl.org/pe-repo/ocde/ford#3.03.02
+Preferred label (es)
+Políticas de salud, Servicios de salud
+Preferred label (en)
+Health policy and services
+Broader
+https://purl.org/pe-repo/ocde/ford#3.03.00
+⇑
+ Enfermería 
+ -->
+⇑
+ 3.03.03 -- Enfermería 
+URI
+https://purl.org/pe-repo/ocde/ford#3.03.03
+Preferred label (es)
+Enfermería
+Preferred label (en)
+Nursing
+Broader
+https://purl.org/pe-repo/ocde/ford#3.03.00
+⇑
+ Nutrición, Dietética 
+ -->
+⇑
+ 3.03.04 -- Nutrición, Dietética 
+URI
+https://purl.org/pe-repo/ocde/ford#3.03.04
+Preferred label (es)
+Nutrición, Dietética
+Preferred label (en)
+Nutrition, Dietetics
+Broader
+https://purl.org/pe-repo/ocde/ford#3.03.00
+⇑
+ Salud pública, Salud ambiental 
+ -->
+⇑
+ 3.03.05 -- Salud pública, Salud ambiental 
+URI
+https://purl.org/pe-repo/ocde/ford#3.03.05
+Preferred label (es)
+Salud pública, Salud ambiental
+Preferred label (en)
+Public and environmental health
+Broader
+https://purl.org/pe-repo/ocde/ford#3.03.00
+⇑
+ Medicina tropical 
+ -->
+⇑
+ 3.03.06 -- Medicina tropical 
+URI
+https://purl.org/pe-repo/ocde/ford#3.03.06
+Preferred label (es)
+Medicina tropical
+Preferred label (en)
+Tropical medicine
+Broader
+https://purl.org/pe-repo/ocde/ford#3.03.00
+⇑
+ Parasitología 
+ -->
+⇑
+ 3.03.07 -- Parasitología 
+URI
+https://purl.org/pe-repo/ocde/ford#3.03.07
+Preferred label (es)
+Parasitología
+Preferred label (en)
+Parasitology
+Broader
+https://purl.org/pe-repo/ocde/ford#3.03.00
+⇑
+ Enfermedades infecciosas 
+ -->
+⇑
+ 3.03.08 -- Enfermedades infecciosas 
+URI
+https://purl.org/pe-repo/ocde/ford#3.03.08
+Preferred label (es)
+Enfermedades infecciosas
+Preferred label (en)
+Infectious diseases
+Broader
+https://purl.org/pe-repo/ocde/ford#3.03.00
+⇑
+ Epidemiología 
+ -->
+⇑
+ 3.03.09 -- Epidemiología 
+URI
+https://purl.org/pe-repo/ocde/ford#3.03.09
+Preferred label (es)
+Epidemiología
+Preferred label (en)
+Epidemiology
+Broader
+https://purl.org/pe-repo/ocde/ford#3.03.00
+⇑
+ Salud ocupacional 
+ -->
+⇑
+ 3.03.10 -- Salud ocupacional 
+URI
+https://purl.org/pe-repo/ocde/ford#3.03.10
+Preferred label (es)
+Salud ocupacional
+Preferred label (en)
+Occupational health
+Broader
+https://purl.org/pe-repo/ocde/ford#3.03.00
+⇑
+ Ciencias del deporte y la aptitud física 
+ -->
+⇑
+ 3.03.11 -- Ciencias del deporte y la aptitud física 
+URI
+https://purl.org/pe-repo/ocde/ford#3.03.11
+Preferred label (es)
+Ciencias del deporte y la aptitud física
+Preferred label (en)
+Sport and fitness sciences
+Broader
+https://purl.org/pe-repo/ocde/ford#3.03.00
+⇑
+ Ciencias socio biomédicas (planificación familiar, salud sexual, efectos políticos y sociales de la investigación biomédica) 
+ -->
+⇑
+ 3.03.12 -- Ciencias socio biomédicas (planificación familiar, salud sexual, efectos políticos y sociales de la investigación biomédica) 
+URI
+https://purl.org/pe-repo/ocde/ford#3.03.12
+Preferred label (es)
+Ciencias socio biomédicas (planificación familiar, salud sexual, efectos políticos y sociales de la investigación biomédica)
+Preferred label (en)
+Social biomedical sciences
+Broader
+https://purl.org/pe-repo/ocde/ford#3.03.00
+⇑
+ Ética 
+ -->
+⇑
+ 3.03.13 -- Ética 
+URI
+https://purl.org/pe-repo/ocde/ford#3.03.13
+Preferred label (es)
+Ética
+Preferred label (en)
+Medical ethics
+Broader
+https://purl.org/pe-repo/ocde/ford#3.03.00
+⇑
+ Abuso de sustancias 
+ -->
+⇑
+ 3.03.14 -- Abuso de sustancias 
+URI
+https://purl.org/pe-repo/ocde/ford#3.03.14
+Preferred label (es)
+Abuso de sustancias
+Preferred label (en)
+Substance abuse
+Broader
+https://purl.org/pe-repo/ocde/ford#3.03.00
+⇑
+ Biotecnología médica 
+ -->
+⇑
+ 3.04.00 -- Biotecnología médica 
+URI
+https://purl.org/pe-repo/ocde/ford#3.04.00
+Preferred label (es)
+Biotecnología médica
+Preferred label (en)
+Medical biotechnology
+Broader
+https://purl.org/pe-repo/ocde/ford#3.00.00
+⇑
+ Biotecnología relacionada con la salud 
+ -->
+⇑
+ 3.04.01 -- Biotecnología relacionada con la salud 
+URI
+https://purl.org/pe-repo/ocde/ford#3.04.01
+Preferred label (es)
+Biotecnología relacionada con la salud
+Preferred label (en)
+Health-related biotechnology
+Broader
+https://purl.org/pe-repo/ocde/ford#3.04.00
+⇑
+ Tecnologías que implican la manipulación de células, tejidos, órganos o todo el organismo 
+ -->
+⇑
+ 3.04.02 -- Tecnologías que implican la manipulación de células, tejidos, órganos o todo el organismo 
+URI
+https://purl.org/pe-repo/ocde/ford#3.04.02
+Preferred label (es)
+Tecnologías que implican la manipulación de células, tejidos, órganos o todo el organismo
+Preferred label (en)
+Technologies involving the manipulation of cells, tissues, organs or the whole organism
+Broader
+https://purl.org/pe-repo/ocde/ford#3.04.00
+⇑
+ Tecnología para la identificación y funcionamiento del ADN, proteínas y enzimas y como influencian la enfermedad) 
+ -->
+⇑
+ 3.04.03 -- Tecnología para la identificación y funcionamiento del ADN, proteínas y enzimas y como influencian la enfermedad) 
+URI
+https://purl.org/pe-repo/ocde/ford#3.04.03
+Preferred label (es)
+Tecnología para la identificación y funcionamiento del ADN, proteínas y enzimas y como influencian la enfermedad)
+Preferred label (en)
+Technologies involving identifying the functioning of DNA
+Broader
+https://purl.org/pe-repo/ocde/ford#3.04.00
+⇑
+ Biomateriales 
+ -->
+⇑
+ 3.04.04 -- Biomateriales 
+URI
+https://purl.org/pe-repo/ocde/ford#3.04.04
+Preferred label (es)
+Biomateriales
+Preferred label (en)
+Biomaterials
+Broader
+https://purl.org/pe-repo/ocde/ford#3.04.00
+⇑
+ Ética relacionada con la biotecnología médica 
+ -->
+⇑
+ 3.04.05 -- Ética relacionada con la biotecnología médica 
+URI
+https://purl.org/pe-repo/ocde/ford#3.04.05
+Preferred label (es)
+Ética relacionada con la biotecnología médica
+Preferred label (en)
+Medical biotechnology related ethics
+Broader
+https://purl.org/pe-repo/ocde/ford#3.04.00
+⇑
+ Otras ciencias médicas 
+ -->
+⇑
+ 3.05.00 -- Otras ciencias médicas 
+URI
+https://purl.org/pe-repo/ocde/ford#3.05.00
+Preferred label (es)
+Otras ciencias médicas
+Preferred label (en)
+Other medical sciences
+Broader
+https://purl.org/pe-repo/ocde/ford#3.00.00
+⇑
+ Ciencia forense 
+ -->
+⇑
+ 3.05.01 -- Ciencia forense 
+URI
+https://purl.org/pe-repo/ocde/ford#3.05.01
+Preferred label (es)
+Ciencia forense
+Preferred label (en)
+Forensic science
+Broader
+https://purl.org/pe-repo/ocde/ford#3.05.00
+⇑
+ Otras ciencias médicas 
+ -->
+⇑
+ 3.05.02 -- Otras ciencias médicas 
+URI
+https://purl.org/pe-repo/ocde/ford#3.05.02
+Preferred label (es)
+Otras ciencias médicas
+Preferred label (en)
+Other medical sciences
+Broader
+https://purl.org/pe-repo/ocde/ford#3.05.00
+⇑
+ Fonoaudiología 
+ -->
+⇑
+ 3.05.03 -- Fonoaudiología 
+URI
+https://purl.org/pe-repo/ocde/ford#3.05.03
+Preferred label (es)
+Fonoaudiología
+Broader
+https://purl.org/pe-repo/ocde/ford#3.05.00
+⇑
+ Ciencias agrícolas 
+ -->
+⇑
+ 4.00.00 -- Ciencias agrícolas 
+URI
+https://purl.org/pe-repo/ocde/ford#4.00.00
+Preferred label (es)
+Ciencias agrícolas
+Preferred label (en)
+Agricultural sciences
+⇑
+ Agricultura, Silvicultura, Pesquería 
+ -->
+⇑
+ 4.01.00 -- Agricultura, Silvicultura, Pesquería 
+URI
+https://purl.org/pe-repo/ocde/ford#4.01.00
+Preferred label (es)
+Agricultura, Silvicultura, Pesquería
+Preferred label (en)
+Agriculture, forestry, fisheries
+Broader
+https://purl.org/pe-repo/ocde/ford#4.00.00
+⇑
+ Agricultura 
+ -->
+⇑
+ 4.01.01 -- Agricultura 
+URI
+https://purl.org/pe-repo/ocde/ford#4.01.01
+Preferred label (es)
+Agricultura
+Preferred label (en)
+Agriculture
+Broader
+https://purl.org/pe-repo/ocde/ford#4.01.00
+⇑
+ Forestal 
+ -->
+⇑
+ 4.01.02 -- Forestal 
+URI
+https://purl.org/pe-repo/ocde/ford#4.01.02
+Preferred label (es)
+Forestal
+Preferred label (en)
+Forestry
+Broader
+https://purl.org/pe-repo/ocde/ford#4.01.00
+⇑
+ Pesquería 
+ -->
+⇑
+ 4.01.03 -- Pesquería 
+URI
+https://purl.org/pe-repo/ocde/ford#4.01.03
+Preferred label (es)
+Pesquería
+Preferred label (en)
+Fishery
+Broader
+https://purl.org/pe-repo/ocde/ford#4.01.00
+⇑
+ Ciencia del suelo 
+ -->
+⇑
+ 4.01.04 -- Ciencia del suelo 
+URI
+https://purl.org/pe-repo/ocde/ford#4.01.04
+Preferred label (es)
+Ciencia del suelo
+Preferred label (en)
+Soil science
+Broader
+https://purl.org/pe-repo/ocde/ford#4.01.00
+⇑
+ Horticultura, Viticultura 
+ -->
+⇑
+ 4.01.05 -- Horticultura, Viticultura 
+URI
+https://purl.org/pe-repo/ocde/ford#4.01.05
+Preferred label (es)
+Horticultura, Viticultura
+Preferred label (en)
+Horticulture, viticulture
+Broader
+https://purl.org/pe-repo/ocde/ford#4.01.00
+⇑
+ Agronomía 
+ -->
+⇑
+ 4.01.06 -- Agronomía 
+URI
+https://purl.org/pe-repo/ocde/ford#4.01.06
+Preferred label (es)
+Agronomía
+Preferred label (en)
+Agronomy
+Broader
+https://purl.org/pe-repo/ocde/ford#4.01.00
+⇑
+ Protección y nutrición de las plantas 
+ -->
+⇑
+ 4.01.07 -- Protección y nutrición de las plantas 
+URI
+https://purl.org/pe-repo/ocde/ford#4.01.07
+Preferred label (es)
+Protección y nutrición de las plantas
+Preferred label (en)
+Plant breeding and plant protection
+Broader
+https://purl.org/pe-repo/ocde/ford#4.01.00
+⇑
+ Acuicultura 
+ -->
+⇑
+ 4.01.08 -- Acuicultura 
+URI
+https://purl.org/pe-repo/ocde/ford#4.01.08
+Preferred label (es)
+Acuicultura
+Preferred label (en)
+Aquaculture
+Broader
+https://purl.org/pe-repo/ocde/ford#4.01.00
+⇑
+ Ciencia animal, Ciencia de productos lácteos 
+ -->
+⇑
+ 4.02.00 -- Ciencia animal, Ciencia de productos lácteos 
+URI
+https://purl.org/pe-repo/ocde/ford#4.02.00
+Preferred label (es)
+Ciencia animal, Ciencia de productos lácteos
+Preferred label (en)
+Animal and dairy science
+Broader
+https://purl.org/pe-repo/ocde/ford#4.00.00
+⇑
+ Ciencia animal, Ciencia de productos lácteos 
+ -->
+⇑
+ 4.02.01 -- Ciencia animal, Ciencia de productos lácteos 
+URI
+https://purl.org/pe-repo/ocde/ford#4.02.01
+Preferred label (es)
+Ciencia animal, Ciencia de productos lácteos
+Preferred label (en)
+Animal and dairy science
+Broader
+https://purl.org/pe-repo/ocde/ford#4.02.00
+⇑
+ Cría 
+ -->
+⇑
+ 4.02.02 -- Cría 
+URI
+https://purl.org/pe-repo/ocde/ford#4.02.02
+Preferred label (es)
+Cría
+Preferred label (en)
+Husbandry
+Broader
+https://purl.org/pe-repo/ocde/ford#4.02.00
+⇑
+ Mascotas 
+ -->
+⇑
+ 4.02.03 -- Mascotas 
+URI
+https://purl.org/pe-repo/ocde/ford#4.02.03
+Preferred label (es)
+Mascotas
+Preferred label (en)
+Pets
+Broader
+https://purl.org/pe-repo/ocde/ford#4.02.00
+⇑
+ Ciencia veterinaria 
+ -->
+⇑
+ 4.03.00 -- Ciencia veterinaria 
+URI
+https://purl.org/pe-repo/ocde/ford#4.03.00
+Preferred label (es)
+Ciencia veterinaria
+Preferred label (en)
+Veterinary science
+Broader
+https://purl.org/pe-repo/ocde/ford#4.00.00
+⇑
+ Ciencia veterinaria 
+ -->
+⇑
+ 4.03.01 -- Ciencia veterinaria 
+URI
+https://purl.org/pe-repo/ocde/ford#4.03.01
+Preferred label (es)
+Ciencia veterinaria
+Preferred label (en)
+Veterinary science
+Broader
+https://purl.org/pe-repo/ocde/ford#4.03.00
+⇑
+ Biotecnología agrícola 
+ -->
+⇑
+ 4.04.00 -- Biotecnología agrícola 
+URI
+https://purl.org/pe-repo/ocde/ford#4.04.00
+Preferred label (es)
+Biotecnología agrícola
+Preferred label (en)
+Agricultural biotechnology
+Broader
+https://purl.org/pe-repo/ocde/ford#4.00.00
+⇑
+ Biotecnología agrícola, Biotecnología alimentaria 
+ -->
+⇑
+ 4.04.01 -- Biotecnología agrícola, Biotecnología alimentaria 
+URI
+https://purl.org/pe-repo/ocde/ford#4.04.01
+Preferred label (es)
+Biotecnología agrícola, Biotecnología alimentaria
+Preferred label (en)
+Agricultural biotechnology and food biotechnology
+Broader
+https://purl.org/pe-repo/ocde/ford#4.04.00
+⇑
+ Tecnología de modificación genética 
+ -->
+⇑
+ 4.04.02 -- Tecnología de modificación genética 
+URI
+https://purl.org/pe-repo/ocde/ford#4.04.02
+Preferred label (es)
+Tecnología de modificación genética
+Preferred label (en)
+GM technology
+Broader
+https://purl.org/pe-repo/ocde/ford#4.04.00
+⇑
+ Ética relacionada con la biotecnología agrícola 
+ -->
+⇑
+ 4.04.03 -- Ética relacionada con la biotecnología agrícola 
+URI
+https://purl.org/pe-repo/ocde/ford#4.04.03
+Preferred label (es)
+Ética relacionada con la biotecnología agrícola
+Preferred label (en)
+Agricultural biotechnology related ethics
+Broader
+https://purl.org/pe-repo/ocde/ford#4.04.00
+⇑
+ Otras ciencias agrícolas 
+ -->
+⇑
+ 4.05.00 -- Otras ciencias agrícolas 
+URI
+https://purl.org/pe-repo/ocde/ford#4.05.00
+Preferred label (es)
+Otras ciencias agrícolas
+Preferred label (en)
+Other agricultural science
+Broader
+https://purl.org/pe-repo/ocde/ford#4.00.00
+⇑
+ Ciencias sociales 
+ -->
+⇑
+ 5.00.00 -- Ciencias sociales 
+URI
+https://purl.org/pe-repo/ocde/ford#5.00.00
+Preferred label (es)
+Ciencias sociales
+Preferred label (en)
+Social sciences
+⇑
+ Psicología 
+ -->
+⇑
+ 5.01.00 -- Psicología 
+URI
+https://purl.org/pe-repo/ocde/ford#5.01.00
+Preferred label (es)
+Psicología
+Preferred label (en)
+Psychology
+Broader
+https://purl.org/pe-repo/ocde/ford#5.00.00
+⇑
+ Psicología (incluye relaciones hombre-máquina) 
+ -->
+⇑
+ 5.01.01 -- Psicología (incluye relaciones hombre-máquina) 
+URI
+https://purl.org/pe-repo/ocde/ford#5.01.01
+Preferred label (es)
+Psicología (incluye relaciones hombre-máquina)
+Preferred label (en)
+Psychology
+Broader
+https://purl.org/pe-repo/ocde/ford#5.01.00
+⇑
+ Psicología (incluye terapias de aprendizaje, habla, visual y otras discapacidades físicas y mentales) 
+ -->
+⇑
+ 5.01.02 -- Psicología (incluye terapias de aprendizaje, habla, visual y otras discapacidades físicas y mentales) 
+URI
+https://purl.org/pe-repo/ocde/ford#5.01.02
+Preferred label (es)
+Psicología (incluye terapias de aprendizaje, habla, visual y otras discapacidades físicas y mentales)
+Preferred label (en)
+Psychology, special
+Broader
+https://purl.org/pe-repo/ocde/ford#5.01.00
+⇑
+ Economía, Negocios 
+ -->
+⇑
+ 5.02.00 -- Economía, Negocios 
+URI
+https://purl.org/pe-repo/ocde/ford#5.02.00
+Preferred label (es)
+Economía, Negocios
+Preferred label (en)
+Economics and business
+Broader
+https://purl.org/pe-repo/ocde/ford#5.00.00
+⇑
+ Economía 
+ -->
+⇑
+ 5.02.01 -- Economía 
+URI
+https://purl.org/pe-repo/ocde/ford#5.02.01
+Preferred label (es)
+Economía
+Preferred label (en)
+Economics
+Broader
+https://purl.org/pe-repo/ocde/ford#5.02.00
+⇑
+ Econometría 
+ -->
+⇑
+ 5.02.02 -- Econometría 
+URI
+https://purl.org/pe-repo/ocde/ford#5.02.02
+Preferred label (es)
+Econometría
+Preferred label (en)
+Econometrics
+Broader
+https://purl.org/pe-repo/ocde/ford#5.02.00
+⇑
+ Relaciones Industriales 
+ -->
+⇑
+ 5.02.03 -- Relaciones Industriales 
+URI
+https://purl.org/pe-repo/ocde/ford#5.02.03
+Preferred label (es)
+Relaciones Industriales
+Preferred label (en)
+Industrial relations
+Broader
+https://purl.org/pe-repo/ocde/ford#5.02.00
+⇑
+ Negocios, Administración 
+ -->
+⇑
+ 5.02.04 -- Negocios, Administración 
+URI
+https://purl.org/pe-repo/ocde/ford#5.02.04
+Preferred label (es)
+Negocios, Administración
+Preferred label (en)
+Business and Management
+Broader
+https://purl.org/pe-repo/ocde/ford#5.02.00
+⇑
+ Ciencias de la educación 
+ -->
+⇑
+ 5.03.00 -- Ciencias de la educación 
+URI
+https://purl.org/pe-repo/ocde/ford#5.03.00
+Preferred label (es)
+Ciencias de la educación
+Preferred label (en)
+Educational sciences
+Broader
+https://purl.org/pe-repo/ocde/ford#5.00.00
+⇑
+ Educación general (incluye capacitación, pedagogía) 
+ -->
+⇑
+ 5.03.01 -- Educación general (incluye capacitación, pedagogía) 
+URI
+https://purl.org/pe-repo/ocde/ford#5.03.01
+Preferred label (es)
+Educación general (incluye capacitación, pedagogía)
+Preferred label (en)
+Education, general; including training, pedagogy, didactics
+Broader
+https://purl.org/pe-repo/ocde/ford#5.03.00
+⇑
+ Educación especial (para estudiantes dotados y aquellos con dificultades del aprendizaje) 
+ -->
+⇑
+ 5.03.02 -- Educación especial (para estudiantes dotados y aquellos con dificultades del aprendizaje) 
+URI
+https://purl.org/pe-repo/ocde/ford#5.03.02
+Preferred label (es)
+Educación especial (para estudiantes dotados y aquellos con dificultades del aprendizaje)
+Preferred label (en)
+Education, special
+Broader
+https://purl.org/pe-repo/ocde/ford#5.03.00
+⇑
+ Sociología 
+ -->
+⇑
+ 5.04.00 -- Sociología 
+URI
+https://purl.org/pe-repo/ocde/ford#5.04.00
+Preferred label (es)
+Sociología
+Preferred label (en)
+Sociology
+Broader
+https://purl.org/pe-repo/ocde/ford#5.00.00
+⇑
+ Sociología 
+ -->
+⇑
+ 5.04.01 -- Sociología 
+URI
+https://purl.org/pe-repo/ocde/ford#5.04.01
+Preferred label (es)
+Sociología
+Preferred label (en)
+Sociology
+Broader
+https://purl.org/pe-repo/ocde/ford#5.04.00
+⇑
+ Demografía 
+ -->
+⇑
+ 5.04.02 -- Demografía 
+URI
+https://purl.org/pe-repo/ocde/ford#5.04.02
+Preferred label (es)
+Demografía
+Preferred label (en)
+Demography
+Broader
+https://purl.org/pe-repo/ocde/ford#5.04.00
+⇑
+ Antropología 
+ -->
+⇑
+ 5.04.03 -- Antropología 
+URI
+https://purl.org/pe-repo/ocde/ford#5.04.03
+Preferred label (es)
+Antropología
+Preferred label (en)
+Anthropology
+Broader
+https://purl.org/pe-repo/ocde/ford#5.04.00
+⇑
+ Etnología 
+ -->
+⇑
+ 5.04.04 -- Etnología 
+URI
+https://purl.org/pe-repo/ocde/ford#5.04.04
+Preferred label (es)
+Etnología
+Preferred label (en)
+Ethnology
+Broader
+https://purl.org/pe-repo/ocde/ford#5.04.00
+⇑
+ Temas sociales 
+ -->
+⇑
+ 5.04.05 -- Temas sociales 
+URI
+https://purl.org/pe-repo/ocde/ford#5.04.05
+Preferred label (es)
+Temas sociales
+Preferred label (en)
+Social topics
+Broader
+https://purl.org/pe-repo/ocde/ford#5.04.00
+⇑
+ Derecho 
+ -->
+⇑
+ 5.05.00 -- Derecho 
+URI
+https://purl.org/pe-repo/ocde/ford#5.05.00
+Preferred label (es)
+Derecho
+Preferred label (en)
+Law
+Broader
+https://purl.org/pe-repo/ocde/ford#5.00.00
+⇑
+ Derecho 
+ -->
+⇑
+ 5.05.01 -- Derecho 
+URI
+https://purl.org/pe-repo/ocde/ford#5.05.01
+Preferred label (es)
+Derecho
+Preferred label (en)
+Law
+Broader
+https://purl.org/pe-repo/ocde/ford#5.05.00
+⇑
+ Derecho penal 
+ -->
+⇑
+ 5.05.02 -- Derecho penal 
+URI
+https://purl.org/pe-repo/ocde/ford#5.05.02
+Preferred label (es)
+Derecho penal
+Preferred label (en)
+Penology
+Broader
+https://purl.org/pe-repo/ocde/ford#5.05.00
+⇑
+ Criminología 
+ -->
+⇑
+ 5.05.03 -- Criminología 
+URI
+https://purl.org/pe-repo/ocde/ford#5.05.03
+Preferred label (es)
+Criminología
+Preferred label (en)
+Criminology
+Broader
+https://purl.org/pe-repo/ocde/ford#5.05.00
+⇑
+ Ciencias políticas 
+ -->
+⇑
+ 5.06.00 -- Ciencias políticas 
+URI
+https://purl.org/pe-repo/ocde/ford#5.06.00
+Preferred label (es)
+Ciencias políticas
+Preferred label (en)
+Political science
+Broader
+https://purl.org/pe-repo/ocde/ford#5.00.00
+⇑
+ Ciencia política 
+ -->
+⇑
+ 5.06.01 -- Ciencia política 
+URI
+https://purl.org/pe-repo/ocde/ford#5.06.01
+Preferred label (es)
+Ciencia política
+Preferred label (en)
+Political science
+Broader
+https://purl.org/pe-repo/ocde/ford#5.06.00
+⇑
+ Administración pública 
+ -->
+⇑
+ 5.06.02 -- Administración pública 
+URI
+https://purl.org/pe-repo/ocde/ford#5.06.02
+Preferred label (es)
+Administración pública
+Preferred label (en)
+Public administration
+Broader
+https://purl.org/pe-repo/ocde/ford#5.06.00
+⇑
+ Teoría organizacional 
+ -->
+⇑
+ 5.06.03 -- Teoría organizacional 
+URI
+https://purl.org/pe-repo/ocde/ford#5.06.03
+Preferred label (es)
+Teoría organizacional
+Preferred label (en)
+Organisation theory
+Broader
+https://purl.org/pe-repo/ocde/ford#5.06.00
+⇑
+ Geografía social, Geografía económica 
+ -->
+⇑
+ 5.07.00 -- Geografía social, Geografía económica 
+URI
+https://purl.org/pe-repo/ocde/ford#5.07.00
+Preferred label (es)
+Geografía social, Geografía económica
+Preferred label (en)
+Social and economic geography
+Broader
+https://purl.org/pe-repo/ocde/ford#5.00.00
+⇑
+ Ciencias ambientales 
+ -->
+⇑
+ 5.07.01 -- Ciencias ambientales 
+URI
+https://purl.org/pe-repo/ocde/ford#5.07.01
+Preferred label (es)
+Ciencias ambientales
+Preferred label (en)
+Environmental sciences
+Broader
+https://purl.org/pe-repo/ocde/ford#5.07.00
+⇑
+ Geografía económica y cultural 
+ -->
+⇑
+ 5.07.02 -- Geografía económica y cultural 
+URI
+https://purl.org/pe-repo/ocde/ford#5.07.02
+Preferred label (es)
+Geografía económica y cultural
+Preferred label (en)
+Cultural and economic geography
+Broader
+https://purl.org/pe-repo/ocde/ford#5.07.00
+⇑
+ Estudios urbanos 
+ -->
+⇑
+ 5.07.03 -- Estudios urbanos 
+URI
+https://purl.org/pe-repo/ocde/ford#5.07.03
+Preferred label (es)
+Estudios urbanos
+Preferred label (en)
+Urban studies
+Broader
+https://purl.org/pe-repo/ocde/ford#5.07.00
+⇑
+ Planificación del transporte y aspectos sociales del transporte 
+ -->
+⇑
+ 5.07.04 -- Planificación del transporte y aspectos sociales del transporte 
+URI
+https://purl.org/pe-repo/ocde/ford#5.07.04
+Preferred label (es)
+Planificación del transporte y aspectos sociales del transporte
+Preferred label (en)
+Transport planning and social aspects of transport
+Broader
+https://purl.org/pe-repo/ocde/ford#5.07.00
+⇑
+ Comunicación, Medios de comunicación 
+ -->
+⇑
+ 5.08.00 -- Comunicación, Medios de comunicación 
+URI
+https://purl.org/pe-repo/ocde/ford#5.08.00
+Preferred label (es)
+Comunicación, Medios de comunicación
+Preferred label (en)
+Media and communication
+Broader
+https://purl.org/pe-repo/ocde/ford#5.00.00
+⇑
+ Periodismo 
+ -->
+⇑
+ 5.08.01 -- Periodismo 
+URI
+https://purl.org/pe-repo/ocde/ford#5.08.01
+Preferred label (es)
+Periodismo
+Preferred label (en)
+Journalism
+Broader
+https://purl.org/pe-repo/ocde/ford#5.08.00
+⇑
+ Ciencias de la Información 
+ -->
+⇑
+ 5.08.02 -- Ciencias de la Información 
+URI
+https://purl.org/pe-repo/ocde/ford#5.08.02
+Preferred label (es)
+Ciencias de la Información
+Preferred label (en)
+Information science
+Broader
+https://purl.org/pe-repo/ocde/ford#5.08.00
+⇑
+ Bibliotecología 
+ -->
+⇑
+ 5.08.03 -- Bibliotecología 
+URI
+https://purl.org/pe-repo/ocde/ford#5.08.03
+Preferred label (es)
+Bibliotecología
+Preferred label (en)
+Library science
+Broader
+https://purl.org/pe-repo/ocde/ford#5.08.00
+⇑
+ Medios de comunicación, Comunicación socio-cultural 
+ -->
+⇑
+ 5.08.04 -- Medios de comunicación, Comunicación socio-cultural 
+URI
+https://purl.org/pe-repo/ocde/ford#5.08.04
+Preferred label (es)
+Medios de comunicación, Comunicación socio-cultural
+Preferred label (en)
+Media and socio-cultural communication
+Broader
+https://purl.org/pe-repo/ocde/ford#5.08.00
+⇑
+ Otras ciencias sociales 
+ -->
+⇑
+ 5.09.00 -- Otras ciencias sociales 
+URI
+https://purl.org/pe-repo/ocde/ford#5.09.00
+Preferred label (es)
+Otras ciencias sociales
+Preferred label (en)
+Other social sciences
+Broader
+https://purl.org/pe-repo/ocde/ford#5.00.00
+⇑
+ Interdisciplinariedad 
+ -->
+⇑
+ 5.09.01 -- Interdisciplinariedad 
+URI
+https://purl.org/pe-repo/ocde/ford#5.09.01
+Preferred label (es)
+Interdisciplinariedad
+Preferred label (en)
+Social sciences, interdisciplinary
+Broader
+https://purl.org/pe-repo/ocde/ford#5.09.00
+⇑
+ Otras ciencias sociales 
+ -->
+⇑
+ 5.09.02 -- Otras ciencias sociales 
+URI
+https://purl.org/pe-repo/ocde/ford#5.09.02
+Preferred label (es)
+Otras ciencias sociales
+Preferred label (en)
+Other social sciences
+Broader
+https://purl.org/pe-repo/ocde/ford#5.09.00
+⇑
+ Humanidades 
+ -->
+⇑
+ 6.00.00 -- Humanidades 
+URI
+https://purl.org/pe-repo/ocde/ford#6.00.00
+Preferred label (es)
+Humanidades
+Preferred label (en)
+Humanities
+⇑
+ Historia, Arqueología 
+ -->
+⇑
+ 6.01.00 -- Historia, Arqueología 
+URI
+https://purl.org/pe-repo/ocde/ford#6.01.00
+Preferred label (es)
+Historia, Arqueología
+Preferred label (en)
+History and archaeology
+Broader
+https://purl.org/pe-repo/ocde/ford#6.00.00
+⇑
+ Historia 
+ -->
+⇑
+ 6.01.01 -- Historia 
+URI
+https://purl.org/pe-repo/ocde/ford#6.01.01
+Preferred label (es)
+Historia
+Preferred label (en)
+History
+Broader
+https://purl.org/pe-repo/ocde/ford#6.01.00
+⇑
+ Arqueología 
+ -->
+⇑
+ 6.01.02 -- Arqueología 
+URI
+https://purl.org/pe-repo/ocde/ford#6.01.02
+Preferred label (es)
+Arqueología
+Preferred label (en)
+Archaeology
+Broader
+https://purl.org/pe-repo/ocde/ford#6.01.00
+⇑
+ Lenguas, Literatura 
+ -->
+⇑
+ 6.02.00 -- Lenguas, Literatura 
+URI
+https://purl.org/pe-repo/ocde/ford#6.02.00
+Preferred label (es)
+Lenguas, Literatura
+Preferred label (en)
+Languages and literature
+Broader
+https://purl.org/pe-repo/ocde/ford#6.00.00
+⇑
+ Estudios generales de idiomas 
+ -->
+⇑
+ 6.02.01 -- Estudios generales de idiomas 
+URI
+https://purl.org/pe-repo/ocde/ford#6.02.01
+Preferred label (es)
+Estudios generales de idiomas
+Preferred label (en)
+General language studies
+Broader
+https://purl.org/pe-repo/ocde/ford#6.02.00
+⇑
+ Idiomas específicos 
+ -->
+⇑
+ 6.02.02 -- Idiomas específicos 
+URI
+https://purl.org/pe-repo/ocde/ford#6.02.02
+Preferred label (es)
+Idiomas específicos
+Preferred label (en)
+Specific languages
+Broader
+https://purl.org/pe-repo/ocde/ford#6.02.00
+⇑
+ Estudios de literatura general 
+ -->
+⇑
+ 6.02.03 -- Estudios de literatura general 
+URI
+https://purl.org/pe-repo/ocde/ford#6.02.03
+Preferred label (es)
+Estudios de literatura general
+Preferred label (en)
+General literature studies
+Broader
+https://purl.org/pe-repo/ocde/ford#6.02.00
+⇑
+ Teoría literaria 
+ -->
+⇑
+ 6.02.04 -- Teoría literaria 
+URI
+https://purl.org/pe-repo/ocde/ford#6.02.04
+Preferred label (es)
+Teoría literaria
+Preferred label (en)
+Literary theory
+Broader
+https://purl.org/pe-repo/ocde/ford#6.02.00
+⇑
+ Literaturas específicas 
+ -->
+⇑
+ 6.02.05 -- Literaturas específicas 
+URI
+https://purl.org/pe-repo/ocde/ford#6.02.05
+Preferred label (es)
+Literaturas específicas
+Preferred label (en)
+Specific literatures
+Broader
+https://purl.org/pe-repo/ocde/ford#6.02.00
+⇑
+ Lingüística 
+ -->
+⇑
+ 6.02.06 -- Lingüística 
+URI
+https://purl.org/pe-repo/ocde/ford#6.02.06
+Preferred label (es)
+Lingüística
+Preferred label (en)
+Linguistics
+Broader
+https://purl.org/pe-repo/ocde/ford#6.02.00
+⇑
+ Filosofía, Ética, Religión 
+ -->
+⇑
+ 6.03.00 -- Filosofía, Ética, Religión 
+URI
+https://purl.org/pe-repo/ocde/ford#6.03.00
+Preferred label (es)
+Filosofía, Ética, Religión
+Preferred label (en)
+Philosophy, ethics and religion
+Broader
+https://purl.org/pe-repo/ocde/ford#6.00.00
+⇑
+ Filosofía  
+ -->
+⇑
+ 6.03.01 -- Filosofía  
+URI
+https://purl.org/pe-repo/ocde/ford#6.03.01
+Preferred label (es)
+Filosofía 
+Preferred label (en)
+Philosophy
+Broader
+https://purl.org/pe-repo/ocde/ford#6.03.00
+⇑
+ Historia y filosofía de la ciencia y la tecnología 
+ -->
+⇑
+ 6.03.02 -- Historia y filosofía de la ciencia y la tecnología 
+URI
+https://purl.org/pe-repo/ocde/ford#6.03.02
+Preferred label (es)
+Historia y filosofía de la ciencia y la tecnología
+Preferred label (en)
+History and philosophy of science and technology
+Broader
+https://purl.org/pe-repo/ocde/ford#6.03.00
+⇑
+ Ética 
+ -->
+⇑
+ 6.03.04 -- Ética 
+URI
+https://purl.org/pe-repo/ocde/ford#6.03.04
+Preferred label (es)
+Ética
+Preferred label (en)
+Ethics
+Broader
+https://purl.org/pe-repo/ocde/ford#6.03.00
+⇑
+ Teología 
+ -->
+⇑
+ 6.03.05 -- Teología 
+URI
+https://purl.org/pe-repo/ocde/ford#6.03.05
+Preferred label (es)
+Teología
+Preferred label (en)
+Theology
+Broader
+https://purl.org/pe-repo/ocde/ford#6.03.00
+⇑
+ Estudios religiosos 
+ -->
+⇑
+ 6.03.06 -- Estudios religiosos 
+URI
+https://purl.org/pe-repo/ocde/ford#6.03.06
+Preferred label (es)
+Estudios religiosos
+Preferred label (en)
+Religious studies
+Broader
+https://purl.org/pe-repo/ocde/ford#6.03.00
+⇑
+ Arte 
+ -->
+⇑
+ 6.04.00 -- Arte 
+URI
+https://purl.org/pe-repo/ocde/ford#6.04.00
+Preferred label (es)
+Arte
+Preferred label (en)
+Art
+Broader
+https://purl.org/pe-repo/ocde/ford#6.00.00
+⇑
+ Arte 
+ -->
+⇑
+ 6.04.01 -- Arte 
+URI
+https://purl.org/pe-repo/ocde/ford#6.04.01
+Preferred label (es)
+Arte
+Preferred label (en)
+Arts
+Broader
+https://purl.org/pe-repo/ocde/ford#6.04.00
+⇑
+ Historia del arte 
+ -->
+⇑
+ 6.04.02 -- Historia del arte 
+URI
+https://purl.org/pe-repo/ocde/ford#6.04.02
+Preferred label (es)
+Historia del arte
+Preferred label (en)
+Art history
+Broader
+https://purl.org/pe-repo/ocde/ford#6.04.00
+⇑
+ Diseño arquitectónico 
+ -->
+⇑
+ 6.04.03 -- Diseño arquitectónico 
+URI
+https://purl.org/pe-repo/ocde/ford#6.04.03
+Preferred label (es)
+Diseño arquitectónico
+Preferred label (en)
+Architectural design
+Broader
+https://purl.org/pe-repo/ocde/ford#6.04.00
+⇑
+ Artes de la representación (musicología, ciencias del teatro, dramaturgia) 
+ -->
+⇑
+ 6.04.04 -- Artes de la representación (musicología, ciencias del teatro, dramaturgia) 
+URI
+https://purl.org/pe-repo/ocde/ford#6.04.04
+Preferred label (es)
+Artes de la representación (musicología, ciencias del teatro, dramaturgia)
+Preferred label (en)
+Performing arts studies
+Broader
+https://purl.org/pe-repo/ocde/ford#6.04.00
+⇑
+ Estudio del folklore 
+ -->
+⇑
+ 6.04.05 -- Estudio del folklore 
+URI
+https://purl.org/pe-repo/ocde/ford#6.04.05
+Preferred label (es)
+Estudio del folklore
+Preferred label (en)
+Folklore studies
+Broader
+https://purl.org/pe-repo/ocde/ford#6.04.00
+⇑
+ Estudios en cine, Estudios en radio, Estudios en televisión 
+ -->
+⇑
+ 6.04.06 -- Estudios en cine, Estudios en radio, Estudios en televisión 
+URI
+https://purl.org/pe-repo/ocde/ford#6.04.06
+Preferred label (es)
+Estudios en cine, Estudios en radio, Estudios en televisión
+Preferred label (en)
+Studies on Film, Radio and Television
+Broader
+https://purl.org/pe-repo/ocde/ford#6.04.00
+⇑
+ Música 
+ -->
+⇑
+ 6.04.07 -- Música 
+URI
+https://purl.org/pe-repo/ocde/ford#6.04.07
+Preferred label (es)
+Música
+Preferred label (en)
+Music
+Broader
+https://purl.org/pe-repo/ocde/ford#6.04.00
+⇑
+ Arquitectura y urbanismo 
+ -->
+⇑
+ 6.04.08 -- Arquitectura y urbanismo 
+URI
+https://purl.org/pe-repo/ocde/ford#6.04.08
+Preferred label (es)
+Arquitectura y urbanismo
+Broader
+https://purl.org/pe-repo/ocde/ford#6.04.00
+⇑
+ Diseño industrial y otros diseños 
+ -->
+⇑
+ 6.04.09 -- Diseño industrial y otros diseños 
+URI
+https://purl.org/pe-repo/ocde/ford#6.04.09
+Preferred label (es)
+Diseño industrial y otros diseños
+Broader
+https://purl.org/pe-repo/ocde/ford#6.04.00
+⇑
+ Otras humanidades 
+ -->
+⇑
+ 6.05.00 -- Otras humanidades 
+URI
+https://purl.org/pe-repo/ocde/ford#6.05.00
+Preferred label (es)
+Otras humanidades
+Preferred label (en)
+Other Humanities
+Broader
+https://purl.org/pe-repo/ocde/ford#6.00.00
+⇑
+ Otras humanidades 
+ -->
+⇑
+ 6.05.01 -- Otras humanidades 
+URI
+https://purl.org/pe-repo/ocde/ford#6.05.01
+Preferred label (es)
+Otras humanidades
+Broader
+https://purl.org/pe-repo/ocde/ford#6.05.00
