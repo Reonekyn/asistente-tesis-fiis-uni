@@ -1,0 +1,56 @@
+{
+  "id": "20.500.14076/17023",
+  "uuid": "743b8a98-52c3-47c7-999e-736c0eea5bb7",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/17023",
+  "titulo": "Aplicación del Balanced Scorecard para mejorar la gestión empresarial en un negocio de entretenimiento",
+  "autores": [
+    "Durand Salazar, Irvin Saúl"
+  ],
+  "anio": 2018,
+  "asesor": {
+    "nombre": "Quinteros Chávez, Silvio",
+    "orcid": null
+  },
+  "jurados": [
+    "Lau Carrillo, Carmen Ivonne",
+    "Morillo Rojas, Daniel"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Balanced Scorecard",
+    "Gestión empresarial",
+    "Productividad"
+  ],
+  "resumen": "La presente investigación ha desarrollado la metodología Balanced Scorecard como una herramienta de control de gestión para mejorar la estrategia empresarial a través de objetivos definidos y comunicados a todos los miembros de la empresa para que exista una relación entre los resultados con la estrategia.\r\nEl estudio se realizó en la empresa Happyland Perú S.A., la cual tiene como negocio brindar el servicio de entretenimiento familiar, durante el primer semestre del 2018; para ello, como metodología de investigación se empleó el método descriptivo - correlacional ya que se pretende explicar las características de la gestión e identificar la relación que existe entre la metodología Balanced Scorecard con la gestión empresarial; así mismo, el diseño de investigación consistió en utilizar las técnicas de observación directa y revisión de documentos.\r\nLa implementación del Balanced Scorecard se logró gracias a una inversión de 200 mil soles durante el primer semestre del 2018n además fue indispensable el tiempo de los participantes durante las reuniones; esta implementación dio por resultado un crecimiento de 43% de la utilidad operacional debido a un incremento en ventas de 10% y optimizaciones de los gastos en 8%.",
+  "abstract_en": "This research has developed the Balanced Scorecard methodology as a management control tool to improve business strategy through defined objectives and communicated to all members of the company so that there is a relationship between the results and the strategy.\r\nThe study was conducted in the company Happyland Perú S.A., which has as a business to provide the family entertainment service, during the first semester of 2018; For this purpose, as a research methodology, the descriptive - correlational method was used, it is already intended to explain the characteristics of the management and to identify the relationship that exists between the Balanced Scorecard methodology and business management; Likewise, the research design consisted of using the techniques of direct observation and document review.\r\nThe implementation of the Balanced Scorecard was achieved thanks to an investment of 200 thousand soles during the first semester of 2018. In addition, the time of the participants during the meetings was indispensable; This implementation resulted in a 43% increase in operating income due to an increase in sales of 10% and optimizations of expenses by 8%.",
+  "linea_investigacion": {
+    "linea": "Emprendimiento e innovación, producción, competitividad y desarrollo empresarial",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Balanced Scorecard como herramienta de gestión estratégica empresarial.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Balanced Scorecard",
+  "sector_empresa": "Servicios",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "durand_si.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/9ce44522-4244-46bd-a91e-f642ac704b48/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2019-04-11",
+  "archivo_json": "tesis/2018_Durand_Salazar_17023.json"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "20.500.14076/18714",
+  "uuid": "58a1e7d0-92a1-4710-8dbe-8498f5bc2e4f",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/18714",
+  "titulo": "Aplicación de una metodología para la calidad de servicio al cliente en una empresa de distribución de energía eléctrica",
+  "autores": [
+    "Lazo Barzola, Luis Manuel"
+  ],
+  "anio": 2019,
+  "asesor": {
+    "nombre": "Hiromoto Hiromoto, Felipe Tsutomu",
+    "orcid": null
+  },
+  "jurados": [
+    "Krajnik Stulin, Franco Luciano",
+    "Carranza Milla, Emerson Flormiro"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Satisfacción del cliente",
+    "Guía del PMBOK",
+    "Calidad de servicio al cliente"
+  ],
+  "resumen": "En la presente tesis se aplica una metodología para medir la satisfacción del cliente, para luego ser mejorado a través de un proyecto en base a la calidad de servicio al cliente ofrecido. Para ello, las mediciones obtenidas inicialmente serán evaluadas con la calidad de servicio ofrecido; debido a que, en los últimos años, el buen contacto/conocimiento del cliente es fundamental, sobre todo cuando tiene características monopólicas (Sector Eléctrico).\r\nExiste en el sector energético de américa latina una metodología enfocada en la satisfacción del cliente conocido como CIER (en base a buenas prácticas de benchmarking y calidad de servicio). Para nuestra investigación, es importante realizar una medición inicial debido a que no se tiene histórico referente desde el 2012.\r\nDesarrollado la situación inicial, es conveniente evaluar la calidad de servicio ofrecido por la empresa (en base a históricos y datos estadísticos), para ello, se realiza un análisis profundo relacionado con las variables indicadas en la medición.\r\nFinalmente, desarrollado la medición inicial y evaluada con la calidad de servicio ofrecido, se realiza un proyecto para mejorar la satisfacción del cliente enfocado en las variables críticas, a partir de la aplicación de las buenas prácticas en gestión de proyectos (Guía del PMBOK).",
+  "abstract_en": "In the present thesis a methodology is applied the client's satisfaction, to be later improved through a project based on the quality of the customer service offered. To do this, the measurements obtained initially will be evaluated with the quality of service offered; because in recent years, good contact / knowledge of the customer is essential, especially when it has monopolistic characteristics (Electricity Sector).\r\nThere is a methodology in the Latin American energy sector focused on customer satisfaction known as CIER (based on good practices of comparative evaluation and quality of service). For our research, it is important to perform an initial measurement because there is no historical reference since 2012.\r\nDeveloped the initial situation, it is convenient to evaluate the quality of service offered by the company (based on historical and statistical data), for it, a deep analysis is made related to the variables indicated in the measurement.\r\nFinally, developed the initial measurement and evaluated the quality of service offered, a plan is formulated to improve customer satisfaction focused on the critical variables, from the application of good practices in project management (PMBOK Guide).",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Metodología de mejora de calidad de servicio al cliente.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Calidad de servicio",
+  "sector_empresa": "Energía",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "lazo_bl.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/47c88b21-1067-43fa-9dad-2c9afca93509/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2019-10-22",
+  "archivo_json": "tesis/2019_Lazo_Barzola_18714.json"
+}

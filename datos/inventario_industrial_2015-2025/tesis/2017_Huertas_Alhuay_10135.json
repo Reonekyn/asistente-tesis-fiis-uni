@@ -1,0 +1,51 @@
+{
+  "id": "20.500.14076/10135",
+  "uuid": "cb60ea71-197a-4780-8a5d-6e2100a57633",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/10135",
+  "titulo": "Lean Six Sigma Logistics para la mejora de la productividad del servicio de almacenamiento de un operador logístico",
+  "autores": [
+    "Huertas Alhuay, Carlos Iván",
+    "Tello Lumbre, Daniela"
+  ],
+  "anio": 2017,
+  "asesor": {
+    "nombre": "Valdivia Camacho, Gloria Esther",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Lean Six Sigma Logistics",
+    "Productividad",
+    "Simulación"
+  ],
+  "resumen": "La presente tesis tiene como objetivo determinar el impacto de la aplicación de Lean Six Sigma Logistics – LSS Logistics, en la mejora de la productividad del servicio de almacenamiento de un operador logístico. Dicho impacto en productividad es desagregado en la reducción de tiempos de operación, mejora de la calidad y reducción de costos operativos. \r\nSe desarrolla el ciclo de mejora continua DMAIC que comprende las etapas definir, medir, analizar, mejorar y controlar. Cada etapa del DMAIC agrupa técnicas tales como el Value Stream Mapping – VSM, Diagrama de Pareto, Análisis de Capacidad, Análisis de Muda, Diagrama de Ishikawa, simulación de procesos, entre otros. Estas técnicas son aplicadas en la presente tesis con la finalidad de encontrar las causas raíces que merman la productividad y desarrollar propuestas de mejora. \r\nComo consecuencia de la implementación simulada de LSS Logistics en el servicio de almacenamiento, se logra una reducción de más del 50% del tiempo de operación de picking, así como 30% del tiempo de operación de acomodo. Esta reducción de tiempos impacta directamente en la productividad al también reducir costos manteniendo el nivel de calidad. Asimismo, se concluye que la implementación de LSS Logistics resulta rentable para el operador logístico.",
+  "abstract_en": "The main objective of the thesis is to determine the impact of Lean Six Sigma Logistics – LSS Logistics application in improving the productivity of warehousing service in a logistic operator. That impact is disaggregated in the reduction of operating time, quality improvement and reduction of operating costs. \r\nContinuous improvement cycle – DMAIC is developed, it comprises the phases: define, measure, analyze, improve and control. Each phase of DMAIC group techniques as Value Stream Mapping – VSM, Pareto chart, Capacity analysis, Muda analysis, Ishikawa diagram, simulation of processes and others. These techniques are applied in the thesis in order to find root causes that deplete productivity and develop proposals for improvement. \r\nAs a consequence of simulated implementation of LSS Logistics in the warehousing service, a reduction of the operating time is achieved, in the case of picking more than 50% and in the case of accommodation about 30%. This reduction of time directly impacts to productivity, due to the reduction of costs maintaining the same level of quality. In addition, it has been proven that LSS Logistics implementation if profitable for the logistics operator.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Aplica Lean Six Sigma Logistics para mejorar productividad del almacenamiento.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Lean Six Sigma",
+  "sector_empresa": "Logística y transporte",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "huertas_ac.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/df25452e-2d26-4e96-a557-42fb0456dfae/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2018-04-09",
+  "archivo_json": "tesis/2017_Huertas_Alhuay_10135.json"
+}

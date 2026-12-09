@@ -1,0 +1,55 @@
+{
+  "id": "20.500.14076/19887",
+  "uuid": "a16f9cad-dfc9-43f1-8a7e-5694c37f5bd1",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/19887",
+  "titulo": "Aplicación de Lean Manufacturing para aumentar la productividad en una empresa que fabrica tuberías de poliéster",
+  "autores": [
+    "Haytara Mayhua, Sergio Nicolás"
+  ],
+  "anio": 2019,
+  "asesor": {
+    "nombre": "Egúzquiza Figueroa, María Enerina",
+    "orcid": null
+  },
+  "jurados": [
+    "Parra Osorio, Hernan Julio"
+  ],
+  "tipo_trabajo": "Trabajo de suficiencia profesional",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Lean Manufacturing",
+    "Análisis FODA",
+    "Productividad"
+  ],
+  "resumen": "El presente trabajo se enfoca en la implementación de Lean Manufacturing para aumentar la productividad en una empresa que fabrica tuberías de poliéster a través de la reducción de desperdicios que se generan dentro del sistema de producción, siendo el índice de productividad inicial de 5.6 unidades por turno, lo cual estaba muy por debajo de la capacidad de planta establecida por la empresa.\r\nLa implementación del Lean Manufacturing se desarrolló con la aplicación de herramientas como las 5Ss, SMED, trabajo estandarizado y desarrollo de personal polivalente, mediante las cuales se obtuvo una planta de producción más ordenada y limpia, además se eliminaron y redujeron actividades que no agregaban valor al proceso, todo esto logró aumentar el índice de productividad a 7.9 unidades por turno, representando un incremento del 41% respecto al estado inicial de la planta de producción.",
+  "abstract_en": "The present work focuses on the implementation of Lean Manufacturing to increase productivity in a company that manufactures polyester pipes through the reduction of waste generated within the production system, the initial productivity index was 5.6 units per shift , which was well below the plant capacity established by the company.\r\nThe implementation of Lean Manufacturing was developed with the application of tools such as 5Ss, SMED, standardized work and development of versatile personnel, through which a more orderly and clean production plant was obtained, and also, activities that not added value to the process were eliminated and reduced, all this managed to increase the productivity index to 7.9 units per shift, representing an increase of 41% compared to the initial state of the production plant",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Lean Manufacturing para aumentar productividad reduciendo desperdicios.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Lean Manufacturing",
+  "sector_empresa": "Manufactura",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "haytara_ms.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/0daf62bc-c669-4eb2-a21f-cabb028856dc/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2021-02-25",
+  "archivo_json": "tesis/2019_Haytara_Mayhua_19887.json"
+}

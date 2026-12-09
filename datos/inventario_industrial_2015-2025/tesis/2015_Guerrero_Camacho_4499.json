@@ -1,0 +1,49 @@
+{
+  "id": "20.500.14076/4499",
+  "uuid": "03bd7fa5-ad7a-4b69-b790-dfa7bcfb58f1",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/4499",
+  "titulo": "Alineamiento operativo de la tecnología de la información a la estrategia del negocio de un banco peruano",
+  "autores": [
+    "Guerrero Camacho, Erick Jhordano"
+  ],
+  "anio": 2015,
+  "asesor": {
+    "nombre": "Hiromoto Hiromoto, Felipe Tsutomu",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Tecnología de la información",
+    "Estrategías de negocios"
+  ],
+  "resumen": "El incremento de las necesidades de las planas directivas y gerenciales para abordar la complejidad que pone el mercado para sobresalir y destacar en un entorno competitivo es cada vez mayor. Los cambios en el entorno, la vulnerabilidad de los modelos de negocio y la efectividad de las estrategias corporativas y funcionales de la empresa son variables que representan la necesidad de un nuevo enfoque de negocio basado en modelos de gestión flexibles y que generen impactos sostenibles.\r\nEs por ello que la presente tesis, en primer lugar, propone una metodología para la construcción de un Modelo Operativo eficiente y sostenible y, en segundo lugar, aplica la metodología en una unidad organizacional de un banco peruano. Esta metodología, que, a diferencia de los modelos de mejora de procesos, es integral porque abarca diversas perspectivas de la organización: el modelo de gobierno, los procesos, las personas y la tecnología. La metodología consta de 8 fases: Entendimiento organizacional, GAP de adecuación a la gestión por procesos, Acotación de la estrategia de implementación, Alineamiento preliminar de la cobertura estratégica, Diseño y construcción de la infraestructura de procesos, diseño y construcción de la infraestructura organizacional, diseño y construcción de la infraestructura tecnológica y diseño y construcción del sistema de monitoreo y control. Los resultados de mejora promedio obtenidos de la aplicación del Modelo Operativo en la Gerencia de Tecnología del banco es del 36%. Por otro lado, el ROI de la implementación del Modelo Operativo es de 5.8. Los resultados de flujo financiero y económico arrojan un VAN de S/. 1,280,680.00, y una TIR de 67%.",
+  "abstract_en": null,
+  "linea_investigacion": {
+    "linea": "Sistemas de información",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Alinea la tecnología de información con la estrategia del negocio bancario.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Alineamiento TI-negocio",
+  "sector_empresa": "Banca y finanzas",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "guerrero_ce.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/2da9c845-5c1e-4de9-ac73-3cfb2603021e/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-09-04",
+  "archivo_json": "tesis/2015_Guerrero_Camacho_4499.json"
+}

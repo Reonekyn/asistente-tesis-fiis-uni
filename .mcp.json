@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "paper-search": {
+      "command": "uv",
+      "args": ["run", "--quiet", "--with", "paper-search-mcp", "--with", "mcp<2", "python", "herramientas/paper-search-noscihub.py"],
+      "env": {
+        "PAPER_SEARCH_MCP_UNPAYWALL_EMAIL": "${PAPER_SEARCH_MCP_UNPAYWALL_EMAIL}"
+      }
+    }
+  }
+}

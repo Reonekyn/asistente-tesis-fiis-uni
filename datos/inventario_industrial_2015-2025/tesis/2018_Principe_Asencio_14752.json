@@ -1,0 +1,57 @@
+{
+  "id": "20.500.14076/14752",
+  "uuid": "c837ef93-524c-44aa-aaca-efd1a3811fc5",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/14752",
+  "titulo": "Mejora de los procesos de compras y contrataciones de una empresa petrolera para incrementar su eficiencia",
+  "autores": [
+    "Príncipe Asencio, Vanessa July",
+    "Vidal Díaz, Angie Scarlett"
+  ],
+  "anio": 2018,
+  "asesor": {
+    "nombre": "Llancce Mondragón, Luisa",
+    "orcid": null
+  },
+  "jurados": [
+    "Flores Bashi, Carlos Antonio",
+    "Mondragón Hernández, Margarita Delicia"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Procesos de compras",
+    "Procesos de adquisición",
+    "Contrataciones"
+  ],
+  "resumen": "La presente investigación tiene como objetivo mejorar el proceso de compras y contrataciones de una empresa petrolera con el fin de contribuir a una mayor eficiencia en el manejo de los recursos como tiempo y costos. Para ello con el fin de tener una mejor perspectiva del estudio se da a conocer las actividades que realiza la compañía, la cual se desempeña en el rubro de refinación, comercialización, distribución de petróleo y derivados. Asimismo, el área de compras y contrataciones se encuentra organizado estructuralmente dentro de la Gerencia de Logística de la empresa y; se encarga de atender los requerimientos de bienes y servicios solicitados por las otras unidades de la empresa. Además, estos requerimientos se atienden por tres procesos: proceso de Ampliación, Adjudicación Directa y Licitación. En este sentido, el motivo por el cual el estudio se enfoca en el proceso de compras es porque se evidencia poca eficiencia en la atención de estos requerimientos de compras, ello es debido a las demoras en atenderlos y a la falta de un sistema de control que permita identificar trazabilidad de los procesos. Por tanto, con el fin de entender mejor la problemática, primero se identifican las causas de las demoras atención de los requerimientos mediante el análisis de los procesos y la toma de tiempos de ciclo de cada proceso, donde se logra reconocer que estos tiempos superan establecidos en la normativa de compras de la empresa. Luego se hace el análisis de los costos de cada proceso para determinar el impacto económico. Posteriormente, se desarrolla el marco teórico como fundamento para la mejora del proceso. Con todo lo anterior, ya se tiene el panorama analítico completo de la situación de los procesos, así como sus tiempos y costos; con lo cual se procede a identificar las actividades que presentan tiempos y costos altos, asimismo no generan ningún valor agregado para la eficiencia de la empresa. En base a este análisis se plantea los flujogramas simplificados de los procesos mejorados, como metodología de solución y un sistema de control más completo el cual permita determinar la trazabilidad de los procesos. Seguidamente se determina el impacto operacional y económico según el tiempo optimizado, la simplificación de actividades y los ahorros que se obtengan. Finalmente, la tesis concluye que con la mejora del proceso de compras y contrataciones se reduce tiempos y costos, desarrollando procesos más eficientes; que permitan brindar un servicio de calidad al usuario interno y externo, en base a criterios ingenieriles.",
+  "abstract_en": "The objective of this research is to improve the purchasing and contracting process of an oil company in order to contribute to greater efficiency in the management of resources such as time and costs. This begins with the description of the company's activities, whose main business is the refining, marketing, distribution of oil and derivatives. The purchasing and contracting area is made up of three processes: Expansion Process, Direct Adjudication and Bidding. In this sense, the study focuses on the purchasing processes due to delays in the management of procurement requirements, there is also a basic control system, so one is looking for a way to identify the traceability of the processes. In order to better understand the processes, the average time of the actual execution of the processes that exceed the times established in the purchasing regulations of the company is identified and then the analysis of costs is made. Subsequently, the theoretical framework is developed as a basis for improving the process. With all the above, we already have the complete analytical panorama of the situation of the processes, as well as their times and costs; with which we proceed to identify the activities that present high times and based on this analysis, the simplified flowcharts of the improved processes are proposed, as a solution methodology and a more complete control system which allows to determine the traceability of the processes. Then the operational and economic impact is determined according to the optimized time, the simplification of activities and the savings obtained. Finally, the thesis concludes that with the improvement of the purchasing and contracting process, time and costs are reduced, developing more efficient processes; that allow providing a quality service to the internal and external user, based on engineering criteria.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Mejora de procesos de compras y contrataciones para mayor eficiencia.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión de compras",
+  "sector_empresa": "Hidrocarburos",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "principe_av.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/769b8bf8-d416-49ea-aff7-af9c1a74afb6/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2018-10-30",
+  "archivo_json": "tesis/2018_Principe_Asencio_14752.json"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "20.500.14076/10370",
+  "uuid": "823db876-1628-4bb1-b9d8-631dc8ac9c36",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/10370",
+  "titulo": "Aplicación del modelo Iberoamericano de calidad para el reconocimiento de la excelencia en la gestión de una empresa del sector construcción",
+  "autores": [
+    "Giraldo Mejía, Wilfredo Ambrosio"
+  ],
+  "anio": 2017,
+  "asesor": {
+    "nombre": "Villanueva Herrera, José Alberto",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Trabajo de suficiencia profesional",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Gestión de calidad",
+    "Estrategia de gestión"
+  ],
+  "resumen": "El presente Informe de Suficiencia titulado “Aplicación del Modelo Iberoamericano de Calidad para el Reconocimiento de la Excelencia en la Gestión de una Empresa del Sector Construcción”; se presenta para optar el título profesional de Ingeniero Industrial que otorga la Universidad Nacional de Ingeniería. Se elaboró en base a la experiencia adquirida, de haber participado en procesos de evaluación de la gestión de calidad en diversas empresas de Latinoamérica y en la aplicación de los criterios de evaluación del Modelo Iberoamericano en una empresa del sector construcción, que le permitió obtener el reconocimiento de Excelencia en la Gestión.  \r\nEl objetivo del informe es evidenciar como la aplicación del Modelo Iberoamericano de Excelencia contribuye al fortaleciendo de la gestión de calidad en toda la organización, para el reconocimiento de su excelencia. Para ello, se describe la evolución de las diversas herramientas y modelos de gestión de calidad que se aplican en las organizaciones, así como la evaluación descriptiva del estudio de caso de una empresa del sector de construcción en Uruguay, que postuló y fue evaluada según el proceso del Premio Iberoamericano de Calidad. \r\nLa evaluación de la empresa realizada a través de su informe de autoevaluación y durante la visita de campo evidenció que la aplicación de los principios de gestión de calidad, siguiendo el Modelo Iberoamericano, contribuyen a alcanzar un mayor nivel de calidad en su gestión, que los posicionó como uno de los mejores en Iberoamérica, resultando merecedor del Premio Iberoamericano de la Excelencia en la Gestión.  \r\nPalabras clave: Gestión de calidad, Modelo Iberoamericano de la Excelencia en la Gestión, Evaluación de la calidad, Sector construcción.",
+  "abstract_en": null,
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Aplica el modelo Iberoamericano de excelencia en gestión de calidad.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Sistema de gestión de calidad",
+  "sector_empresa": "Construcción",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "giraldo_ma.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/d7d7fd17-75e9-4ef1-b9dc-ae0236859f37/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2018-04-16",
+  "archivo_json": "tesis/2017_Giraldo_Mejia_10370.json"
+}

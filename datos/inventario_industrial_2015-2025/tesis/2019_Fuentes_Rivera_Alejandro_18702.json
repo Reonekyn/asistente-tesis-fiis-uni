@@ -1,0 +1,56 @@
+{
+  "id": "20.500.14076/18702",
+  "uuid": "5173256b-891c-4c4e-8c76-4ece353988bc",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/18702",
+  "titulo": "Aplicación de un sistema de información de repuestos para mejorar la gestión del tracking de importados en una empresa automotriz",
+  "autores": [
+    "Fuentes Rivera Alejandro, Miryam Monica"
+  ],
+  "anio": 2019,
+  "asesor": {
+    "nombre": "Egúzquiza Figueroa, María Enerina",
+    "orcid": "https://orcid.org/0009-0000-9322-8327"
+  },
+  "jurados": [
+    "Acuña Pinaud, Leoncio Luis",
+    "Morillo Rojas, Daniel"
+  ],
+  "tipo_trabajo": "Trabajo de suficiencia profesional",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Sistemas de información para la gestión",
+    "Sistema de información de repuestos",
+    "Gestión en el tracking"
+  ],
+  "resumen": "En el presente trabajo se ha realizado el análisis de los procesos de requerimiento de pedidos, seguimiento, control en la importación, recepción y la disponibilidad de los pedidos en el stock. A fin de evaluar, diagnosticar, implementar y aplicar un Sistema de Información de Repuestos (SIR), que permita mejorar la gestión en el tracking de importados, mejorar los procesos operativos involucrados en la gestión y el impacto positivo en el nivel de servicio. \r\nEl primer capítulo denominado introducción abarca las generalidades, formulación del problema, objetivos e hipótesis. El segundo desarrolla el fundamento teórico que comprende antecedentes bibliográficos, bases teóricas, que es la explicación de los temas desarrollados en el presente trabajo, además de definición de términos. \r\nEl tercer capítulo aborda el diagnóstico funcional y estratégico de la empresa y su respectivo análisis. \r\nEn el cuarto capítulo se desarrolla la identificación del problema y propuesta de solución, considerando dos alternativas. El quinto capítulo aborda el análisis beneficio – costo, tanto el análisis cualitativo y cuantitativo. \r\nFinalmente se desarrolla las respectivas conclusiones y recomendaciones.",
+  "abstract_en": "In this work was do analysis about processes request of orders, monitoring, import control, reception and availability the order in stock. With the objective evaluate, diagnostic, implement and apply one System of parts information, that improve management of import tracking, operative processes and positive impact of service level. \r\nThe first chapter is about generally, problem formulation, objectives and hypothesis. The second is about theory fundaments that explain topics applied in this work, terms and definition. \r\nThe third chapter explained the functional diagnosis and strategic of the company and analysis. \r\nIn the fourth chapter is about problem identification, solution proposal and the fifth chapter explain about finances analysis, quantitative and qualitative. \r\nFinally it's explain conclusions and recommends.",
+  "linea_investigacion": {
+    "linea": "Sistemas de información",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Sistema de información de repuestos para el tracking de importaciones.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Sistema de información",
+  "sector_empresa": "Retail / Comercio",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "fuentes_am.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/b29ac901-c599-4c09-9e33-17d85dddc097/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2019-10-18",
+  "archivo_json": "tesis/2019_Fuentes_Rivera_Alejandro_18702.json"
+}

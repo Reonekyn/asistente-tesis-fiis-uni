@@ -1,0 +1,50 @@
+{
+  "id": "20.500.14076/5637",
+  "uuid": "30394539-1fcb-4f0e-98a8-d5b14c7b3da7",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/5637",
+  "titulo": "Implementación de metodología 5S's en línea de producción para una empresa que fabrica envases multipliego de papel y láminas de film",
+  "autores": [
+    "Cristóbal Simeón, Hennry Modesto"
+  ],
+  "anio": 2015,
+  "asesor": {
+    "nombre": "Lau Carrillo, Carmen Ivonne",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Informe de suficiencia",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Gestión de la producción",
+    "Costo de producción",
+    "Productividad"
+  ],
+  "resumen": "El presente informe de suficiencia muestra la implementación de la metodología 5 S's en una línea de producción de una empresa de elaboración de sacos multipliegos de papel y láminas de film con el objetivo de optimizar su productividad.\r\nLa problemática de la empresa es la baja productividad, ello ocasionado por tiempos de cambio de formato sobre los estándares y limpiezas programadas de duración extensa debido a la acumulación de lubricantes, adhesivos y polvillo de papel.\r\nComo solución se decidió implantar la metodología 5 S's en una línea de producción y con el objetivo a mediano plazo de replicarla en toda la planta. Como consecuencia de la implementación se logró que la producción mensual se incremente de 1.76 millones a 1.95 millones; con lo cual se generó un margen adicional aproximado de$ 28,500 por mes.",
+  "abstract_en": null,
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Implementación de 5S para mejorar la productividad de una línea de producción.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Metodología 5S",
+  "sector_empresa": "Manufactura",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "cristobal_sh.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/e9c0dedd-62bb-409b-81d7-f75b9206bab9/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-10-31",
+  "archivo_json": "tesis/2015_Cristobal_Simeon_5637.json"
+}

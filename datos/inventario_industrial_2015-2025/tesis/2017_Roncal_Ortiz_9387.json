@@ -1,0 +1,50 @@
+{
+  "id": "20.500.14076/9387",
+  "uuid": "be3988eb-506a-4073-be95-54a40c2e17a8",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/9387",
+  "titulo": "Modelo de valoración de carteras morosas de créditos bajo modelos de crecimientos poblacionales",
+  "autores": [
+    "Roncal Ortiz, José Luis"
+  ],
+  "anio": 2017,
+  "asesor": {
+    "nombre": "Valdivia Cárdenas, Daniel",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Carteras morosas NPL",
+    "Sistema financiero",
+    "Créditos"
+  ],
+  "resumen": "La presente Tesis propone una metodología nueva para la valoración de carteras morosas NPL. Así se trata de responder a la pregunta: ¿Cuánto cuesta o cuanto podemos pagar por un crédito que no se pagó oportunamente, que conocemos el género, el lugar donde reside y la edad del cliente que es una persona natural?  \r\nPara responder a esta pregunta, se ha analizado el concepto de la mora para comprenderla como tal, se ha revisado como es que las empresas financieras tratan estos temas, es decir que hacen y que herramientas emplean en su afán por contener la mora, que día a día crece y no se puede contener o disminuir. El impacto de las moras en el sistema financiero obliga a revisar la oferta y demanda por estos activos improductivos. \r\nResponder a esta pregunta, también nos obliga a analizar una cartera y no al cliente, ya que es imposible hacerlo porque cada cartera contiene miles de clientes; a tener un conocimiento claro de que variables la caracterizan; y buscar que modelos de valorización son usados hoy en día, para proyectar los recaudos. \r\nDado las imperfecciones y debilidades de los modelos actuales, esta Tesis demuestra que es perfectamente aplicable modelos de crecimientos poblacionales para la valoración de carteras NPL. Para poder aplicar esta teoría, se realizó un paralelismo entre la aplicación de estas en crecimientos de bosques, cardúmenes o engorde de animales vs las carteras morosas NPL. Esto solo fue posible, a la recolección cuidadosa del comportamiento de pago de más de 42 mil clientes durante más de 8 años de carteras NPL similares, que debidamente procesadas, nos permitió encontrar para segmentos de cartera diferenciados funciones matemáticas que explican las curvas del comportamiento de pago.  \r\nFinalmente, nuestro resultado, fue haber encontrado familias de funciones no lineales, que sumadas explican con toda la rigurosidad matemática, el comportamiento probable de pago, que ajustado al expertise del valuador, permite estimar el valor de una cartera NPL. \r\nCon satisfacción, puedo concluir que este modelo de valoración basado en modelos de crecimiento poblacional es perfectamente válido, sólido y comprobable con las técnicas financieras.",
+  "abstract_en": "This thesis proposes a new methodology for the estimation of not performing loan portfolio NPL. This is to answer the question: ¿How much would cost or how much we can pay by a credit that was not paid in a timely? Do we know the gender, the place where the customer lives and the age of the customer who is a natural\r\nperson?\r\nTo answer this question, the concept of default has been analyzed it as such, it has been reviewed how financial companies deal with these issues that is, what they do an what tools they use in theirs efforts to contain the default, Which grow day by day and cannot contained or decrease. The impact of the default in the financial system requires or forces to review the supply and demand for these unproductive assets.\r\nAnswer at that question also forces us to analyze a portfolio rather than a customer, since it is impossible to do so because each portfolio contains thousands of customers; to have a clear knowledge of which variables characterize it; and look for which model of valuation are used today, to project the collections.\r\nGiven the imperfections and weaknesses of the current models, this thesis demonstrates that it is perfectly applicable models of population growth for the valuation of NPL portfolios. In order to apply this theory, a parallel was made between the application of these in the growth of forests, shoals, or fattening of the animals vs not performing loans NPL. This only was possible, to the careful collection of the payment behavior of more than 42 thousand customers for more\r\nthan 8 years of similar NPL portfolios, which properly processed; allowing us to\r\nfinded mathematics functions that explain this behavior curve of payments for different segments of the NPL portfolio.\r\nFinally, our outcome was to have found families of non-linear curves, which coupled explain with all the mathematical rigor, the probable behavior of payment, which adjusted to valuer´s expertise, allow us to estimate the value of an NPL portfolio.\r\nWith satisfaction, I can conclude that this model of vatuation based on population growth models is perfectly valid, solid and verifiable with financial techniques.",
+  "linea_investigacion": {
+    "linea": "Emprendimiento e innovación, producción, competitividad y desarrollo empresarial",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Modelo financiero de valoración de carteras crediticias morosas.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Valoración financiera",
+  "sector_empresa": "Banca y finanzas",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "roncal_oj.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/27327a10-ced6-464b-958b-6c785ccd05c4/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2018-03-14",
+  "archivo_json": "tesis/2017_Roncal_Ortiz_9387.json"
+}

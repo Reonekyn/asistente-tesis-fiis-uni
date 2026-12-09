@@ -1,0 +1,51 @@
+{
+  "id": "20.500.14076/9390",
+  "uuid": "55061a6b-3dac-4d38-bff9-c9aee78fe1ab",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/9390",
+  "titulo": "Diseño de un sistema de administración de inventarios y su influencia en la reducción de costos en una empresa comercializadora farmacéutica veterinaria ubicada en Lima",
+  "autores": [
+    "Condorhuamán Chávez, Katherine Natalia",
+    "Zalasar Sánchez, Héctor Ali"
+  ],
+  "anio": 2017,
+  "asesor": {
+    "nombre": "Falconi Vásquez, Rodolfo Elías",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Administración",
+    "Inventarios",
+    "Planeamiento"
+  ],
+  "resumen": "La presenta tesis está enfocada en la empresa farmacéutica Agrovet Market ubicada en Lima, que cuenta con más de 20 años de antigüedad.  \r\nLa empresa presenta costos elevados como consecuencia del uso ineficiente de sus recursos. El trabajo del día a día no permite un análisis estructurado de sus inventarios, por tanto, su gestión inexacta genera aumentos en tiempos y costos. \r\nCon un diseño poco adecuado para satisfacer los objetivos actuales, se opta por proponer un diseño a la medida, el cual consiste en la optimización de las tres etapas: planeamiento, compras y almacén; mejorando procedimientos, estrategias y adoptando modelos de control personalizados a la problemática de la empresa, los cuales impactan en los tiempos y costos incurridos. \r\nFinalmente se desarrolla un diseño optimizado por etapas el cual en un periodo de 1 año permite obtener un VAN de S/. 1, 218,441 y un TIR 17.7%.",
+  "abstract_en": "Agrovet Market is the target for the present thesis whom is a pharmaceutical company from Lima-Perú with has more than 20 years old. \r\nAt present, company´s costs are high because use to resources are inefficient. Day to day, the common activities not allow to develop a new structures and analytic systems for the inventories in consequence it increases time and cost. \r\nAgrovet Market has a design don't helps achieve business objectives. The thesis proposes a custom design which consist of optimize the three-stage design: planning, purchasing and warehouse; improving procedures, strategies and custom control models which have a significant impact on time and cost \r\nFinally, the results obtained using the three-stage design during one year were NPV of S/. 1, 218,441 and an IRR 17.7%",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Sistema de administración de inventarios para reducir costos.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión de inventarios",
+  "sector_empresa": "Farmacéutica",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "condorhuaman_ck.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/0551a2ac-6086-47b8-ab1f-c482757eab22/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2018-03-15",
+  "archivo_json": "tesis/2017_Condorhuaman_Chavez_9390.json"
+}

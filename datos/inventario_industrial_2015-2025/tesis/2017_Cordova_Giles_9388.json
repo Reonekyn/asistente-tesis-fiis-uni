@@ -1,0 +1,51 @@
+{
+  "id": "20.500.14076/9388",
+  "uuid": "9254fa5b-2b77-47de-91ca-90d1212154b3",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/9388",
+  "titulo": "Soluciones Lean para reducir los costos logísticos en una empresa distribuidora de materiales de construcción y productos de ferretería",
+  "autores": [
+    "Córdova Giles, Mayra Alejandra",
+    "Galarza López, Yessira Pilar"
+  ],
+  "anio": 2017,
+  "asesor": {
+    "nombre": "Sotelo Villena, Juan Carlos",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Procesos logísticos",
+    "Gestión de compra",
+    "Gestión de almacenes"
+  ],
+  "resumen": "La presente tesis se enfoca en el análisis de los procesos logísticos de una empresa distribuidora de materiales de construcción para identificar oportunidades de mejora que permitan reducir los costos logísticos de la empresa en estudio. \r\nEn la gestión de compras, se identificó que existe una inadecuada planificación de compras que genera altos niveles de inventarios para algunos productos de baja rotación. Para ello se formula una estrategia de abastecimiento basada en pronósticos de demanda y planificación de compras.\r\nEn gestión de almacenes, se identificó que existe un inadecuado aprovechamiento del espacio físico e inadecuada manipulación de materiales. Para ello, se plantea la redistribución del layout del almacén y se hace uso de la metodología 5’S la cual plantea la necesidad de eliminar y estandarizar procesos. \r\nEn gestión de distribución, se identificaron altos costos generados por errores en la preparación y entrega de pedidos. Para ello, se plantea implementación de un tablero Kanban como herramienta de gestión visual para mejorar el seguimiento a las órdenes de pedido y reducir las devoluciones por errores en los despachos.\r\nFinalmente se hace un análisis financiero cuyo resultado indica que la implementación de estas mejoras es altamente viable porque genera un TIR de 54.57% y permite reducir los costos de la empresa en S/ 34,372.00 al finalizar el periodo de evaluación.",
+  "abstract_en": "The present thesis focuses on the analysis of the logistic processes of a Building Materials Distribution Company to identify opportunities for improvement that allow to reduce the logistic costs of the company under study.\r\nIn procurement management, it was identified that there is inadequate procurement planning that generates high inventory levels for some low turnover products. For this, a supply strategy based on demand forecasting and procurement planning is formulated.\r\nIn warehouse management, it was identified that there is an inadequate use of physical space and inadequate material handling. To do so, we propose the redistribution of the warehouse layout and use of the 5'S methodology, which raises the need to eliminate waste, have a correct order, apply cleaning principles and standardize processes.\r\nIn distribution management, high costs were identified due to errors in the preparation and delivery of orders. To this end, a Kanban board implementation is proposed as a visual management tool to improve the tracking of order orders and reduce returns for errors in dispatches.\r\nFinally, a financial analysis is carried out, which indicates that the implementation of these improvements is highly feasible because it generates a TIR of 54.57% and allows to reduce the costs of the company in S / 34,372.00 at the end of the evaluation period.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Soluciones Lean en compras y almacenes para reducir costos logísticos.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión logística",
+  "sector_empresa": "Retail / Comercio",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "cordova_gm.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/09c072f2-59cc-4984-bb46-58637a8cf5a8/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2018-03-14",
+  "archivo_json": "tesis/2017_Cordova_Giles_9388.json"
+}

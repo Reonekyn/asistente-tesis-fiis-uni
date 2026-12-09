@@ -1,0 +1,63 @@
+{
+  "id": "20.500.14076/28641",
+  "uuid": "9d1bb763-022a-428e-aceb-ba17b7af3d41",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/28641",
+  "titulo": "Diseño de un sistema de costeo por procesos para mejorar el control de costos en la planta de beneficio de una empresa minera aurífera ubicada en una región del Perú",
+  "autores": [
+    "Angulo Vera, Roger David"
+  ],
+  "anio": 2025,
+  "asesor": {
+    "nombre": "Falconi Vásquez, Rodolfo Elías",
+    "orcid": "https://orcid.org/0000-0003-2355-8958"
+  },
+  "jurados": [
+    "Caicedo Bustamante, Víctor Antonio",
+    "Oria Chavarría, William"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Contabilidad de costos",
+    "Control de costos",
+    "Minerales",
+    "Empresas mineras",
+    "Industria minera",
+    "Gestión empresarial"
+  ],
+  "resumen": "La presente investigación plantea el diseño de un sistema de costeo por procesos como herramienta para la mejora del control de costos en la planta de beneficio de una empresa minera ubicada en una región del Perú. \r\nEl estudio se realizó en una empresa minera aurífera a cielo abierto ubicada en una región del país, para ello se analizará el proceso de producción de la barra doré y de esta manera obtener datos de los distintos procesos con los que cuenta la planta de beneficio y poder finalmente diseñar el sistema de costeo por procesos teniendo en cuenta los diversos recursos que están involucrados en cada proceso. \r\nCon el diseño de un sistema de costeo por proceso, se espera obtener un mejor seguimiento de los costos en la planta de beneficio de una empresa minera, contar con un modelo para la determinación de costos unitarios según procesos en la planta e información para la toma de decisiones.",
+  "abstract_en": "This research proposes the design of a process costing system as a tool to improve cost control in the benefit plant of a mining company located in a region of Peru. \r\nThe study was carried out in an open pit gold mining company located in a region of the country, to do this, the doré bar production process will be analyzed and in this way obtain data on the different processes that the processing plant has and finally be able to design the process costing system taking into account the various resources that are involved in each process. \r\nWith the design of a process costing system, it is expected to obtain better monitoring of costs in the benefit plant of a mining company, to have a model for determining unit costs according to processes in the plant and information for decision making.",
+  "linea_investigacion": {
+    "linea": "Emprendimiento e innovación, producción, competitividad y desarrollo empresarial",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Sistema de costeo por procesos para control de costos.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Sistema de costeo",
+  "sector_empresa": "Minería",
+  "acceso": "abierto",
+  "pdf": {
+    "nombre": "angulo_vr.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/b3ce62f1-f6db-4567-bc36-2d523fbb32cc/content",
+    "descargable_sin_login": true
+  },
+  "otros_archivos": [
+    "angulo_vr(acta).pdf",
+    "informe_de_similitud.pdf",
+    "carta_de_autorización.pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2025-11-05",
+  "archivo_json": "tesis/2025_Angulo_Vera_28641.json"
+}

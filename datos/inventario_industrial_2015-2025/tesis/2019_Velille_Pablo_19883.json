@@ -1,0 +1,55 @@
+{
+  "id": "20.500.14076/19883",
+  "uuid": "5ff1c7ba-f750-4e81-bc8a-a12683d28098",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/19883",
+  "titulo": "Diseño de un modelo de compras corporativas para mejorar el proceso de adquisiciones de una empresa constructora",
+  "autores": [
+    "Velille Pablo, Wilmer"
+  ],
+  "anio": 2019,
+  "asesor": {
+    "nombre": "Valencia Napán, Adolfo Eleazar",
+    "orcid": null
+  },
+  "jurados": [
+    "Villanueva Herrera, José Alberto"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Proceso de adquisiciones",
+    "Proceso de abastecimiento y de compras",
+    "Modelo de compras corporativas"
+  ],
+  "resumen": "La presente tesis propone un diseño de un modelo de compras corporativas para las categorías de materiales estratégicos de producción estándar utilizados en la operación de los proyectos que ejecuta la empresa COSAPI, con el objetivo de mejorar el proceso de adquisiciones, específicamente reducir el tiempo de atención de requerimientos, costos e incrementar el nivel de satisfacción de los clientes internos.\r\nEl estudio inicia describiendo el proceso de abastecimiento y de compras. Luego se diagraman las actividades realizadas (Bizagi Modeler); posteriormente se identifica las causas en las áreas involucradas en el proceso de abastecimiento: Cliente interno, compras, proveedor, almacén y transporte, que tienen relación con el problema principal. Luego a través de un puntaje de criticidad de las causas se concluye en priorizar el estudio de las causas relacionadas al área de compras.\r\nSeguidamente se identificaron las categorías de materiales estratégicos analizando su recurrencia de compra y valor monetario durante el 2018 realizando el diagrama de Pareto, luego las principales categorías se ubicaron en la matriz de Kraljic, decidiendo la aplicación de las compras corporativas a las siguientes categorías: equipos de protección personal, madera, ferretería industrial y materiales de oficina.\r\nEn base a estas cuatro categorías de materiales es que se realizó la propuesta de diseñar un modelo de compras corporativas, y para determinar la mejor alternativa se tuvieron en cuenta los siguientes factores: operatividad, ahorro, sistematización del proceso y tiempos. Se estima que la implementación de la propuesta de compras corporativas en estas cuatro categorías se obtendría un ahorro de S/ 477,699.38 al año y reduciría el tiempo del proceso de compras de éstas cuatro categorías de ocho a dos días.\r\nEl resultado de la propuesta de mejora lograría eliminar muchos procesos y subprocesos donde los compradores consumen bastante tiempo. Por otro lado, disminuiría la burocracia que actualmente existe; asimismo se obtendrían grandes ahorros después de la adjudicación y firma de los contratos de compra con proveedores y el nivel de satisfacción de los clientes internos aumentaría.",
+  "abstract_en": "This thesis proposes a design of a model for corporate purchasing for the categories of strategic materials used in standard production of projects operation executed by the company COSAPI, with the aim of improving the procurement process, specifically reducing time of attention to requirements, reducing costs and increasing the level of satisfaction of internal customers.\r\nThe study begins by describing the supplying and purchasing process. Then the activities carried out are diagrammed (Bizagi Modeler); Afterwards, the causes are identified in the areas involved in the supply process: internal customer, purchases, supplier, warehouse and transport, which are related to the main problem. Then, through a criticality score of the causes, the thesis concludes that it is needed to prioritize the study of causes related to the purchasing area.\r\nAfter that, the categories of strategic materials are identified by analyzing their purchase recurrence and economic value during 2018 through the application of the Pareto diagram, then the main categories were located in the Kraljic matrix, deciding the application of corporate purchases to the following categories: personal protective equipment, wood, industrial hardware \r\nfor construction, office supplies.\r\nBased on these four categories of materials came the proposal to design a corporate purchasing model, and to determine the best alternative the following factors were taken into account: operability, savings, systematization of the process and times. The implementation of this proposal in these four categories would obtain savings of about S/ 477,699.38 a year and would \r\nreduce the time of the purchasing process of these four categories from eight to two days.\r\nThe result of the improvement proposal would eliminate many processes and subprocesses where buyers consume unnecessary time. On the other hand, the existing bureaucracy would be diminished; Likewise, great savings would be obtained after the awarding and signing of purchase contracts with suppliers, and the internal customers´ levels of satisfaction would increase.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Modelo de compras corporativas para mejorar adquisiciones.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión de compras",
+  "sector_empresa": "Construcción",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "velille_pw.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/0243df5f-65c8-40d9-84a4-5af8075b42cf/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2021-02-25",
+  "archivo_json": "tesis/2019_Velille_Pablo_19883.json"
+}

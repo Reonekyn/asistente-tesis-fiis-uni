@@ -1,0 +1,50 @@
+{
+  "id": "20.500.14076/10138",
+  "uuid": "08cbecac-be56-4ac5-83ea-e4faf78c7c9d",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/10138",
+  "titulo": "Diseño de un sistema de costos con enfoque de procesos para la mejora de la rentabilidad en una empresa avícola en el Perú",
+  "autores": [
+    "Villarroel Castro, Arturo Alejandro"
+  ],
+  "anio": 2017,
+  "asesor": {
+    "nombre": "Miranda Torres, César Aurelio",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Sistemas de costos",
+    "Enfoques de procesos",
+    "Producción avícola"
+  ],
+  "resumen": "En nuestro contexto actual de mundo globalizado y marcado por las empresas corporativas que compiten por la mayor participación de mercado a nivel mundial, la competitividad es el factor determinante para la subsistencia de estas empresas siendo referente principal la retroalimentación de la información que la empresa logre canalizar para la toma de decisiones a tiempo. \r\nLas empresas, sean corporativas o no, se encuentran en constante lucha por innovar productos y abaratar costos, problemas que se han vuelto punto de quiebre para la subsistencia en el medio y que un sistema de costos cimenta los pilares soportar dichos embates a través de estrategias bien organizadas. \r\nEn la presente tesis se presenta un sistema de costos que permitirá mantener un control de una forma más precisa de los costos de producción, así como la mejora en la eficiencia de los procesos dentro de los parámetros de gestión que se puedan dar a nivel administrativo y de producción, siendo el manejo eficiente de ambos el éxito del desarrollo de este sistema de costos. Sin embargo, este no es un manual de implementación de costos más si solo una ayuda para un mejor criterio de análisis. \r\nEs necesario resaltar que cada empresa tiene su propia estructura de gestión y sus limitaciones funcionales y estratégicas que establecen diseños personalizados para una aplicación propia que esta tesis no pretende solucionar pero que ha logrado para con su empresa.",
+  "abstract_en": "In our current globalized world context and marked by corporate companies whose compete for the market leadership over the world, competitiveness is the major factor for the subsistence of companies being the feedback information the principal reference for taking a decision on time. \r\nAll companies are looking for innovated products and reduction of costs, both are the breaking point for the subsistence in their corporate environment and a cost system cement pillars to support this struggle through well set up strategies. \r\nIn this thesis is showed up a cost system that will get the accurate control of costs therefore encourage process efficiency with in the management parameters of administration and production, being the efficient management of this both departments the success of development of this cost system. However, this is not a costs implementation manual but it is a support in order to get a better analysis judgment. \r\nIt's necessary to emphasize that each company has its own management structure and its functional and strategic limitations those define customized design for its appropriate application that this thesis do not pretend to solve, however, it was a solution for this company.",
+  "linea_investigacion": {
+    "linea": "Emprendimiento e innovación, producción, competitividad y desarrollo empresarial",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Sistema de costos por procesos para mejorar la rentabilidad.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión de costos",
+  "sector_empresa": "Agroindustria",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "villarroel_ca.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/d4786dee-5a15-4719-a723-f015a7e253d3/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2018-04-09",
+  "archivo_json": "tesis/2017_Villarroel_Castro_10138.json"
+}

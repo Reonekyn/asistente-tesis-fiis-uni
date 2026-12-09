@@ -1,0 +1,55 @@
+{
+  "id": "20.500.14076/14750",
+  "uuid": "af0e4dac-2a8e-426c-82d3-b9ce4f91e4bd",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/14750",
+  "titulo": "Aplicación de balance de línea para mejorar la productividad en una empresa láctea",
+  "autores": [
+    "Salazar Huamán, Miguel Ángel"
+  ],
+  "anio": 2018,
+  "asesor": {
+    "nombre": "Arce Solís, Teófila Irene",
+    "orcid": null
+  },
+  "jurados": [
+    "Egúzquiza Figueroa, María Enerina",
+    "Morillo Rojas, Daniel"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Empresa láctea",
+    "Línea de producción"
+  ],
+  "resumen": "El presente trabajo de Investigación es realizado en una empresa dedicada a la producción de derivados lácteos, el cual cuenta con aproximadamente 27 años de experiencia en la actualidad; esta empresa trabaja con una variedad de quesos crema, queso fresco, quesos gourmets, manjares y salsas; en cuanto a sus ventas y acogida de sus productos. Uno de sus pilares es su demanda y acogida debido al reconocimiento de sus productos; sin embargo, es necesario el desarrollo u optimización de la productividad en sus procesos de producción, que contribuyan a la reducción en los niveles de costo en el área de producción.\r\nEn la presente investigación se plasman teorías y definiciones de producción, fases de producción, funciones de producción, relaciones entre las cantidades producidas con los recursos utilizados, conocimientos de diseño de trabajo, así como el manejo y la cuantificación de los costos incurridos en un proceso de producción.\r\nComo protocolo de la investigación se plantea la formulación del problema principal, avocada a la mejora de productividad para la reducción en los niveles de costos de producción, los problemas específicos, la justificación del problema, las hipótesis, así como la metodología empleada.\r\nSe determina la Alternativa de Solución para la mejora, de productividad mediante el balance de líneas, basada en factores que se ajustan a la realidad y a la Situación Actual de la Empresa.\r\nEl objetivo primordial de la mejora mediante el balance de líneas es la optimización de los mismos, el incremento de la producción, reducción de costos y en la satisfacción del cliente. Esta mejora debe de ser continúa dado que busca el perfeccionamiento de la empresa y la realización de sus procesos. Además de lograr ordenar y optimizar los procesos internos para que de esta manera se logre trabajar eficiente y eficazmente, eliminando los tiempos improductivos y elevando la capacidad de producción. De esta manera la empresa será capaz de incrementar su nivel de competitividad y establecerse como líder en su sector, siendo idóneo al mejorar incesantemente su desempeño.\r\nEl Análisis Costo - Beneficio (B/C) sigue un análisis cualitativo y cuantitativo en los elementos que involucran al proceso de producción para la demanda de productos, cuantificando cada uno de los valores de las variables de producción, y a su vez cuantificando la mejora de la productividad. Las propuestas de mejora presentadas logran un incremento en la producción, generando un ingreso de S/. 1,126,521 mensual por los productos demandados generándose mediante la mejora un ahorro de S/. 16,562.17 mensual, y un ahorro anual de S/. 198,746.05 por conceptos de mano de obra e indirectos de fabricación; asimismo se evidencia la mejora en el análisis económico de la propuesta, mediante la evaluación costo - beneficio, la cual involucra ahorros e incrementos de la productividad.",
+  "abstract_en": "This research work is carried out in a company dedicated to the production of dairy products, which has approximately 27 years of experience to date; this company works with a variety of cream cheeses, fresh cheese, gourmet cheeses, cheeses and sauces; in terms of their sales and reception of their products. One of its pillars is its demand and acceptance due to the recognition of its products; However, it is necessary to develop and optimize productivity in their production processes, which contributes to the reduction in cost levels in the production area.\r\nIn this research, theories and definitions of production, production phases, production functions, relationships between the quantities produced and the resources used, knowledge of work design, as well as the management and quantification of costs incurred in a process of production.\r\nAs a research protocol the formulation of the main problem is proposed, aimed at the improvement of productivity for the reduction in the levels of production costs, the specific problems, the justification of the problem, the hypothesis, as well as the methodology used.\r\nThe Solution Alternative is determined for improvement, to improve productivity through the balance of lines, based on factors that adjust to reality and the Current Situation of the Company.\r\nThe primary objective of the improvement through the balance of lines is the optimization of the same in increase of the production, reduction of costs and in the satisfaction of the client. This improvement must be continuous since it seeks the improvement of the company and the realization of its processes. In addition to achieving order and optimize internal processes so that in this way you can work efficiently and effectively, eliminating unproductive times and increasing production capacity. With this, the company will be able to increase its level of competitiveness and establish itself as a leader in its sector, being able to improve its performance incessantly.\r\nThe Cost - Benefit Analysis (B / C) follows a qualitative and quantitative analysis of the elements that involve the production process for product demands, quantifying each of the values of the production variables, and quantifying the improvement of the productivity. The improvement proposals presented achieve an increase in production, generating an income of S /. 1,126,521 monthly for the products demanded, generating an improvement of S /. 16,562.17 monthly, and an annual saving of S /. 198,746.05 for labor and indirect manufacturing concepts; Likewise, there is evidence of improvement in the economic analysis of the proposal, through the cost - benefit evaluation, which involves savings and increases in productivity.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Balance de línea para mejorar la productividad productiva.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Balance de línea",
+  "sector_empresa": "Alimentos y bebidas",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "salazar_hm.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/980a2d18-4e8c-4541-a60f-3b2a8bb32306/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2018-10-30",
+  "archivo_json": "tesis/2018_Salazar_Huaman_14750.json"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "20.500.14076/22983",
+  "uuid": "d7e494fd-77b7-438d-bfc8-6f65843ba0d8",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/22983",
+  "titulo": "Mejora del proceso de planificación y seguimiento de la compra en una tienda por departamentos para incrementar la eficiencia del stock",
+  "autores": [
+    "Esteves Cubas, Martin Alexander"
+  ],
+  "anio": 2022,
+  "asesor": {
+    "nombre": "Flores Bashi, Carlos Antonio",
+    "orcid": "https://orcid.org/0000-0002-9304-885X"
+  },
+  "jurados": [
+    "Canelo Sotelo, César Aldo",
+    "Llancce Mondragón, Luisa"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Planificación de compra",
+    "Proceso de compra",
+    "Mejora de procesos",
+    "Control de stocks"
+  ],
+  "resumen": "La presente tesis tiene como objetivo mejorar el proceso de Planificación y Seguimiento de Compra en una tienda por departamentos para incrementar la eficiencia del stock, esto es, asegurar que las variaciones en los niveles de stock mantengan o incrementen el retorno promedio de la inversión. Para ello, se caracterizan los subprocesos que lo componen, identificando las actividades principales que influyen en la eficiencia del stock. Con estas características identificadas se mejoran los subprocesos incorporando: Método de cálculo de opciones del surtido de compra, método de cálculo de unidades por opción, método para determinar descuentos, todo ello con el soporte de una reportería automatizada. Finalmente, la mejora del proceso logró un margen de contribución superior al 50%, mejorando el promedio de 41%, además se recomienda llevar una documentación de las acciones semanales que se tomen para poder supervisar el correcto uso del proceso mejorado.",
+  "abstract_en": "The objective of this thesis is to improve the Planning and Monitoring process of Purchases in a department store to increase stock efficiency, that is, to ensure that variations in stock levels maintain or increase the average return on investment. For this, the sub-processes that compose it are characterized, identifying the main activities that influence the stock efficiency. \r\nWith these characteristics identified, the sub-processes are improved by incorporating: Method of calculating options for the purchase assortment, method of calculating units per option, method for determining discounts, all with the support of an automated reporting.  Finally, the process improvement achieved a contribution margin higher than 50%, improving  the average of 41%, it is also recommended to keep a documentation of the weekly actions that are taken in order to supervise the correct use of the improved process.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Mejora del proceso de planificación de compras y control de stock.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión de compras",
+  "sector_empresa": "Retail / Comercio",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "esteves_cm.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/e608e1f7-26ee-4f6e-bee5-3642a41d5e8e/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": [
+    "esteves_cm(acta).pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2022-12-22",
+  "archivo_json": "tesis/2022_Esteves_Cubas_22983.json"
+}

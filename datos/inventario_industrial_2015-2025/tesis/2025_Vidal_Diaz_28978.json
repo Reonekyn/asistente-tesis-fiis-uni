@@ -1,0 +1,63 @@
+{
+  "id": "20.500.14076/28978",
+  "uuid": "9994c67d-13d7-4b77-9daa-b4ee2973055d",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/28978",
+  "titulo": "Mejora del proceso comercial del producto \"Cambio de plan\" en una empresa de telecomunicaciones para incrementar las ventas",
+  "autores": [
+    "Vidal Díaz, Carla Nicole"
+  ],
+  "anio": 2025,
+  "asesor": {
+    "nombre": "Sánchez Espinoza, Javier Concepción",
+    "orcid": "https://orcid.org/0000-0002-5546-6356"
+  },
+  "jurados": [
+    "Bravo Quispe, Aldo Antonio",
+    "Huamaní Huamaní, Gloría Teresita"
+  ],
+  "tipo_trabajo": "Trabajo de suficiencia profesional",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Análisis de datos",
+    "Telecomunicaciones",
+    "Administración de empresas",
+    "Mejora de procesos",
+    "Proceso comercial",
+    "Segmentación de clientes"
+  ],
+  "resumen": "El presente trabajo describe la experiencia profesional desarrollada en Telefónica del Perú, centrada en la gestión comercial del producto \"Cambio de Plan\", y en la ejecución de un proyecto de mejora implementado entre los años 2022 y 2023. El objetivo principal fue optimizar el desempeño comercial del producto mediante el uso de herramientas de análisis de datos, segmentación de clientes y modernización de los canales de venta. Para ello, se aplicaron metodologías como el ciclo PHVA, el mapeo del customer journey, pruebas en los canales digitales y el análisis de indicadores clave de desempeño (KPIs). El desarrollo del proyecto permitió rediseñar el proceso comercial, mejorar los flujos digitales, definir campañas segmentadas y optimizar la  atención del cliente en los principales  canales  de  contacto. Como resultado, se logró reducir el tiempo promedio de abordaje de venta en un 44% en canales remotos, incrementar la tasa de conversión digital y, con ello, aumentar las ventas del producto en un 89%. Estas mejoras contribuyeron además a una mayor eficiencia operativa y una mejor experiencia para el cliente. El trabajo evidencia cómo la aplicación de herramientas estratégicas de mejora de procesos y de análisis de datos puede generar un impacto tangible y sostenible en la gestión comercial de productos en el sector telecomunicaciones.",
+  "abstract_en": "This paper describes the professional experience developed at Telefónica del Perú, focused on the commercial management of the product “Cambio de Plan” and the implementation of an improvement project carried out between 2022 and 2023. The main objective was to optimize the commercial performance of the product using data analysis tools, customer segmentation, and the modernization of sales channels. To achieve this, methodologies such as the PDCA cycle, customer journey mapping, testing in digital channels, and the analysis of key performance indicators (KPIs) were applied. The project led to the redesign of the commercial process, enhancement of digital flows, definition of segmented campaigns, and optimization of customer service across key contact channels. As a result, the average sales time in remote channels was  reduced by  44%, the digital  conversion rate  increased,  and  product  sales increased by 89%. These improvements also contributed to greater operational efficiency and better customer experience. The study demonstrates how the application of strategic process improvement and analysis tools can generate a tangible and sustainable impact on product management in the telecommunications sector.",
+  "linea_investigacion": {
+    "linea": "Desarrollo de mercados, productos y marcas",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Mejora del proceso comercial y segmentación para incrementar ventas.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Mejora de procesos",
+  "sector_empresa": "Telecomunicaciones",
+  "acceso": "abierto",
+  "pdf": {
+    "nombre": "vidal_d.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/67cfb2a7-a5b2-4033-9346-2d825c757d01/content",
+    "descargable_sin_login": true
+  },
+  "otros_archivos": [
+    "vidal_dc(acta).pdf",
+    "informe_de_similitud.pdf",
+    "carta_de_autorización.pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2026-02-27",
+  "archivo_json": "tesis/2025_Vidal_Diaz_28978.json"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "20.500.14076/22326",
+  "uuid": "cb55ff08-8ed5-45a1-89b9-f41ddd3ba7ac",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/22326",
+  "titulo": "Influencia de los factores de la teoría del comportamiento planeado en el comportamiento emprendedor en Perú",
+  "autores": [
+    "Serida Nishimura, Jaime Félix"
+  ],
+  "anio": 2021,
+  "asesor": {
+    "nombre": "Caicedo Bustamante, Víctor Antonio",
+    "orcid": "https://orcid.org/0000-0001-5587-0212"
+  },
+  "jurados": [
+    "Flores Bashi, Carlos Antonio",
+    "Morillo Rojas, Daniel"
+  ],
+  "tipo_trabajo": "Trabajo de suficiencia profesional",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Teoría del comportamiento planeado",
+    "Comportamiento emprendedor",
+    "Emprendimiento naciente",
+    "Global Entrepreneurship Monitor"
+  ],
+  "resumen": "La actividad emprendedora es un factor importante del crecimiento económico. En efecto, a lo largo de la historia moderna, los emprendedores han creado grandes innovaciones, que han permitido el crecimiento de la economía y la generación de empleo en el mundo.\r\nLa importancia de la actividad emprendedora ha motivado la utilización de diversos enfoques para el estudio del emprendimiento. Una línea de investigación prometedora y creciente está orientada a la identificación de los factores que hacen que las personas se conviertan en emprendedores.\r\nEste estudio, en consecuencia, analiza los factores que llevan a las personas a crear nuevos negocios en el Perú. La investigación se basa en la literatura de la psicología social, específicamente en la teoría del comportamiento planeado, que postula que tres factores determinan el comportamiento de las personas: actitud hacia el comportamiento, normas subjetivas y control del comportamiento percibido.\r\nPara determinar el efecto de los tres factores antes mencionados en el comportamiento emprendedor, este estudio compara los comportamientos de emprendedores y no emprendedores y los factores que los impulsan, utilizando información proveniente del proyecto de investigación Global Entrepreneurship Monitor de Perú del año 2018.\r\nLos resultados del estudio confirman que los tres factores influyen en el comportamiento emprendedor. El estudio incluye recomendaciones para las personas, empresas y quienes se encargan de formular políticas de estado. Finalmente, se ofrecen direcciones para futuras investigaciones.",
+  "abstract_en": "Entrepreneurial activity is an important factor of economic growth. Indeed, throughout modern history, entrepreneurs have created great innovations, which have allowed the growth of the economy and the generation of employment in the world.\r\nThe importance of the entrepreneurial activity has motivated the use of various approaches for the study of entrepreneurship. A promising and growing line of research is oriented towards the identification of the factors that make people become entrepreneurs.\r\nThis study, consequently, analyzes the factors that lead individuals to create new businesses in Peru. The research draws on the literature of social psychology, specifically on the theory of planned behavior, which posits that three factors determine people’s behavior: attitude towards behavior, subjective norms, and perceived behavioral control.\r\nTo determine the effect of the three aforementioned factors on entrepreneurial behavior, this study compares the behaviors of entrepreneurs and non- entrepreneurs and the factors that drive them, using information from the 2018 Global Entrepreneurship Monitor research project of Peru.\r\nThe results of the study confirm that all three factors influence entrepreneurial behavior. The study includes recommendations for individuals, business organizations and policy makers. Finally, directions for future research are provided.",
+  "linea_investigacion": {
+    "linea": "Emprendimiento e innovación, producción, competitividad y desarrollo empresarial",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Factores del comportamiento emprendedor en Perú.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Emprendimiento",
+  "sector_empresa": "No especificado",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "serida_nj.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/4d3ed199-1eca-48be-adc5-6ea6f1073b2f/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": [
+    "serida_nj(acta).pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2022-07-01",
+  "archivo_json": "tesis/2021_Serida_Nishimura_22326.json"
+}

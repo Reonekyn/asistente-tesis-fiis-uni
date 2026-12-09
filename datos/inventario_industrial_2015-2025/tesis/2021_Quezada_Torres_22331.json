@@ -1,0 +1,61 @@
+{
+  "id": "20.500.14076/22331",
+  "uuid": "279c2d45-9c00-4982-991e-78a306d9c3b7",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/22331",
+  "titulo": "Implementación de un programa de aseguramiento de ingresos en el negocio B2B en una empresa de telecomunicaciones",
+  "autores": [
+    "Quezada Torres, Carlos Fabricio"
+  ],
+  "anio": 2021,
+  "asesor": {
+    "nombre": "Sánchez Espinoza, Javier Concepción",
+    "orcid": "https://orcid.org/0000-0002-5546-6356"
+  },
+  "jurados": [
+    "Rojas Mendoza, Doris Fanny",
+    "Velarde Carpio, Manuel Helarf"
+  ],
+  "tipo_trabajo": "Trabajo de suficiencia profesional",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Empresas de telecomunicaciones",
+    "Marketing",
+    "Ventas",
+    "Implantación",
+    "Postventa",
+    "Negocio B2B"
+  ],
+  "resumen": "Este trabajo tiene por objetivo explicar detalladamente el desarrollo de la implementación de un programa de Aseguramiento de Ingresos en el segmento de grandes clientes (B2B), en una empresa del sector de telecomunicaciones.\r\nDurante el desarrollo de este documento se presenta el análisis realizado en el ciclo de ingresos del segmento de grandes clientes (Privados y Públicos), los riesgos que existen alrededor de todos los procesos involucrados: Marketing, Ventas, Implantación y Postventa, cuya materialización impacta negativamente en los resultados del negocio.\r\nEl resultado del trabajo realizado es un aporte en base a la experiencia que contribuye en la mejora de los procesos relacionados con el ciclo de ingresos. Se presentará un análisis detallado de los procesos, cuantificando las pérdidas de ingresos identificadas, determinando las principales causas y proponiendo planes de acción que permitan corregir dichas causas y reducir las pérdidas. Adicionalmente, se mostrará la implementación de herramientas que permitan ayudar a controlar e identificar las desviaciones e inconsistencias que se presenten mensualmente y que permitan gestionar su corrección con mayor oportunidad.",
+  "abstract_en": "This document aims to explain in detail the development of the implementation of a Revenue Assurance program in the large customer segment (B2B), in a company in the telecommunications sector.\r\nDuring the development of this document, the analysis in the revenue cycle of the segment of B2B clients (Private and Public) has shown, the risks that exist around all the processes involved: Marketing, Sales, Implementation and After-sales, whose materialization has a negative impact in business results. The result of this work is a contribution based on experience that contributes to the improvement of the processes related to the income cycle. A detailed analysis of the processes is presented, quantifying the identified revenue leaks, determining the main causes and proposing action plans that allow correcting these causes and reducing losses. Additionally, the implementation of tools will be show to help controlling and identifying deviations and inconsistencies that occur monthly and to manage their correction with greater opportunity.",
+  "linea_investigacion": {
+    "linea": "Emprendimiento e innovación, producción, competitividad y desarrollo empresarial",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Programa de aseguramiento de ingresos en ciclo comercial B2B.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Aseguramiento de ingresos",
+  "sector_empresa": "Telecomunicaciones",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "quezada_tc.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/49827929-9da3-4a70-b949-1142ebeb0ee9/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": [
+    "quezada_tc(acta).pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2022-07-07",
+  "archivo_json": "tesis/2021_Quezada_Torres_22331.json"
+}

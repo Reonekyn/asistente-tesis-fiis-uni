@@ -1,0 +1,51 @@
+{
+  "id": "20.500.14076/5393",
+  "uuid": "de38731f-df07-4d5f-8c3d-1cca10f8dcc6",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/5393",
+  "titulo": "Modelo de gestión R&J basado en las herramientas de Lean Manufacturing para mejorar la eficiencia y productividad en el proceso de producción de una empresa que produce y comercializa envases de vidrio",
+  "autores": [
+    "Jaque Marcatinco, Javier",
+    "Rodas Poccorpachi, Martín"
+  ],
+  "anio": 2017,
+  "asesor": {
+    "nombre": "Valdivia Camacho, Gloria Esther",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Manufactura esbelta",
+    "Mapa de flujo de valor",
+    "Eficiencia general de los equipos"
+  ],
+  "resumen": "En el presente trabajo se describe el Modelo de Gestión R&J basado en Lean Manufacturing que tiene como finalidad mejorar la eficiencia y productividad del proceso de producción de una empresa dedicada a la fabricación de envases de vidrio durante el periodo 2014-2016.\r\nEn esta investigación se inicia con el diagnóstico de la empresa, marco metodológico y marco teórico para poder definir el problema a solucionar, así como la situación actual de la empresa. Luego se desarrolla la metodología y la implementación del modelo R&J en la línea piloto seleccionada, y establecer una propuesta de cambio tecnológico. Posteriormente, se desarrolla la evaluación económico financiero; en la presente investigación se realiza un estudio experimental y descriptivo, con un método diagnóstico y analítico, cuyo diseño desarrollado corresponde al diseño de pre prueba y post prueba.\r\nLa implementación del modelo R&J logra un incremento en la producción del 38.31%, generando un ingreso de S/. 589,602 anuales por un ahorro en la reducción de productos no conformes en 30.53%, reducción de las horas por cambio de producto en 40% y reducción de las horas de paradas no programadas en 33.88%. A continuación, se realiza el análisis económico financiero de la propuesta, mediante la evaluación costo – beneficio; dando un TIR de 54.18%, indicando la viabilidad del proyecto.\r\nPalabras Claves: Manufactura Esbelta, Mapa de Flujo de Valor, Eficiencia General de los Equipos, Eficiencia y Productividad",
+  "abstract_en": "In this work the Management Model R&J based on Lean Manufacturing that aims to improve the efficiency and productivity of the production process of a company dedicated to the manufacture of glass containers during the period 2014-2016.\r\nThis research begins with the diagnosis of the company, theoretical and methodological framework to define the problem to be solved framework and the current situation of the company. Methodology and implementation of the model R&J in the selected pilot line is then developed, and establish a proposal of technological change. Subsequently, the financial and economic evaluation is developed; in this investigation an experimental and descriptive study was performed with a diagnostic and analytical method developed whose design corresponds to the design of pre-test and post-test.\r\nThe implementation of R&J model achieves an increase in production of 38.31%, generating an income of S /. 589.602 annual savings by reducing non-compliant products at 30.53%, reduction in hours for product change by 40% and reduced hours of unscheduled downtime at 33.88%. Then the financial and economic analysis of the proposal is made by the evaluation cost - benefit; giving a TIR of 54.18%, indicating the feasibility of the project.\r\nKey Words: Lean Manufacturing, Value Stream Mapping, Overall Equipment Effectiveness, Efficiency y Productivity.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Modelo basado en Lean Manufacturing para mejorar eficiencia productiva.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Lean Manufacturing",
+  "sector_empresa": "Manufactura",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "jaque_mj.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/5d5ded4d-fb9c-4050-ac04-cbf248ed55e4/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-10-13",
+  "archivo_json": "tesis/2017_Jaque_Marcatinco_5393.json"
+}

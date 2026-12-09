@@ -1,0 +1,49 @@
+{
+  "id": "20.500.14076/4392",
+  "uuid": "10b8b924-307e-42c0-b1de-84e17bc1a47b",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/4392",
+  "titulo": "Sistema de gestión de seguridad y salud en el trabajo e incremento de la productividad en una empresa textil del distrito de la Victoria",
+  "autores": [
+    "Laura Galvez, Edson Rockefeller"
+  ],
+  "anio": 2015,
+  "asesor": {
+    "nombre": "Arce Solís, Teófila Irene",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Seguridad industrial",
+    "Industria textil"
+  ],
+  "resumen": "La presente Tesis tuvo como objetivo determinar la influencia del SG-SST en el incremento de la productividad en una empresa textil del distrito de La Victoria. Para ello se implementó el Sistema de Gestión basado en las Directrices de  la  OIT relativas a los SG-SST y Ley Nº 29783. Partiendo de una Línea Base, se realizaron entrevistas e inspecciones a los puestos de trabajo con una Lista de Verificación. Luego se Identificó Peligros con participación del CSST previamente constituido, después se establecieron las medidas de prevención  y  protección para los riesgos evaluados en la Matriz IPERC. Con un panorama claro de los riesgos (Mapa de Riesgos) no aceptables por la empresa, se definió la Política y Objetivos de SST, que sirvieron de base para elaborar  el RI-SST y el PA-SST.  Los resultados del proyecto en la evaluación Técnica-Legal alcanzaron un 60% como porcentaje de cumplimiento del SG-SST. Y en la evaluación económica mediante el VAN y TIR, se obtuvieron cifras favorables para la continuación del proyecto por los siguientes 1O años. Finalmente se demostró que el SG-SST propuesto influyó con un incremento anual de 1.39% en la productividad global de la empresa. Y con este trabajo se espera el inicio de la mejora continua y una cultura preventiva en materia de SST que contribuya así a una  mayor productividad y mejores condiciones de trabajo.",
+  "abstract_en": null,
+  "linea_investigacion": {
+    "linea": "Ciencia tecnológica y medio ambiente",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Implementa un SG-SST y evalúa su efecto en la productividad.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Seguridad y salud ocupacional",
+  "sector_empresa": "Textil y confecciones",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "laura_ge.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/05801c80-e958-4deb-a41a-7aa445fce17d/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-08-29",
+  "archivo_json": "tesis/2015_Laura_Galvez_4392.json"
+}

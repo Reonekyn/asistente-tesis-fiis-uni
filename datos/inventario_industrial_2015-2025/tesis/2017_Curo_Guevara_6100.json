@@ -1,0 +1,50 @@
+{
+  "id": "20.500.14076/6100",
+  "uuid": "25f1b0c0-ddd4-408d-b2b0-3d55610f2060",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/6100",
+  "titulo": "Modelo de distribución para el abastecimiento de productos promocionales en puntos de venta de una empresa RETAIL de farmacéuticos y perfumería",
+  "autores": [
+    "Curo Guevara, Alex Camilo",
+    "Mamani Amanca, Luis Alberto"
+  ],
+  "anio": 2017,
+  "asesor": {
+    "nombre": "Zárate Otárola, Leónidas Benito",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Sistema de reposición de acuerdo al mercado",
+    "Factores de reposición"
+  ],
+  "resumen": "En la actualidad la venta de artículos farmacéuticos y de perfumería, viene siendo estudiado y toma cada día protagonismo, frente a un contexto peruano en donde el sector retail atraviesa por su etapa de proyección hacia un mejor desarrollo. Por este motivo las empresas retail necesitan llevar un mejor control de sus inventarios a nivel de toda la cadena logística, con alta capacidad de intuición y reacción, a través de modelos de gestión. \r\nEl modelo de distribución de inventarios, tiene como eje central lograr una mejora en la reposición de los inventarios en los puntos de venta. La Empresa en estudio, se dedica a la venta de productos al detalle de tipo farmacéuticos y perfumería, de ahí que la reposición diaria asciende a 500 mil unidades, con un único centro de distribución, con 400 trabajadores seleccionados para las actividades de recepción, data maestra, abastecimiento, picking, despacho y devoluciones. \r\nLa investigación logra obtener un mejor comportamiento en el abastecimiento frente a modelo actual de la empresa en estudio y a los modelos tradicionales, reflejado en la capacidad de respuesta a la demanda fluctuante, reducción de escasez en tienda, reducción de la venta perdida e inversión en los inventarios de tienda. \r\nPalabras claves: Sistema de reposición de acuerdo al mercado, factores de reposición, buffer stock, cobertura buffer.",
+  "abstract_en": "Currently the sale of pharmaceutical products and perfumes, are being studied and taking a important role each day, against a Peruvian context where the retail sector is going through the stage of projection towards better development. For this reason retail companies need take better control of their inventories at the level of the entire logistics chain, with high capacity of intuition and reaction, through management models.\r\nThe inventory distribution model, aims to achieve an improvement in inventory control at points of sale, is the focus of study promotional products; The Company at study, is dedicated to a sale of retail products of pharmaceutical type and perfumery, hence the daily replenishment amounts to 500 thousand units, with a single distribution center with 400 workers selected for reception activities, data processor, supply, picking, shipping and returns.\r\nResearch manages to get a better performance in supply in front of business model in the study and traditional models, reflected in responsiveness to demand, reducing shortages in store, reducing lost sales and investment in inventories store.\r\nKeywords: replenishment system according to market, replacement factors, buffer stock, buffers coverage.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Modelo de distribución y reposición para abastecer puntos de venta.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión logística",
+  "sector_empresa": "Retail / Comercio",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "curo_gc.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/c79fa16a-abae-499e-8117-36ec1c585cd1/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-11-20",
+  "archivo_json": "tesis/2017_Curo_Guevara_6100.json"
+}

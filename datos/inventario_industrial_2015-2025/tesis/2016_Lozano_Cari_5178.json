@@ -1,0 +1,49 @@
+{
+  "id": "20.500.14076/5178",
+  "uuid": "28a01613-42fb-4e0a-90d5-56fc28ecdb5a",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/5178",
+  "titulo": "Herramientas para la supervisión de un sistema de gestión de seguridad y salud ocupacional en el sector de construcción aeroportuaria",
+  "autores": [
+    "Lozano Cari, Ronald"
+  ],
+  "anio": 2016,
+  "asesor": {
+    "nombre": "Egúzquiza Figueroa, María Enerina",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Trabajo de suficiencia profesional",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Gestión de seguridad y salud ocupacional",
+    "Proyectos de construcción"
+  ],
+  "resumen": "El presente trabajo brinda los criterios y herramientas para la supervisión de un sistema de gestión de seguridad y salud ocupacional en el rubro de construcción aeroportuaria, para mostrar el funcionamiento del sistema de supervisión se tomara uno de los proyectos más importantes en el Aeropuerto Internacional Jorge Chávez, el cual es la AMPLIACIÓN DE PLATAFORMA NORTE Y UPGRADE DE POSICIONES DE CONTACTO AERONÁUTICAS.\r\nUn sistema de supervisión SSOMA busca asegurar el correcto funcionamiento del sistema de gestión de seguridad y salud ocupacional implementada por la empresa que realiza las actividades de construcción. Para el proyecto que se detallara en el presente informe, la empresa responsable de la construcción es el contratista DESIGN SERVICIOS INMOBILIARIOS y el equipo responsable de la supervisión es el ÁREA DE CONSTRUCCIÓN DE LIMA AIRPORT PARTNERS.\r\nBajo este contexto, el presente informe incluirá los procedimientos, registros, controles y buenas prácticas que se dieron en el proyecto en mención, así como también se mostrara la importancia de tener un sistema de supervisión SS en la prevención de accidentes así como en el cuidado del medio ambiente.",
+  "abstract_en": "This inform provides criterias and tools for the supervision of management system to occupational safety and health in the area of airport construction, to show the operation of the supervision system will take one of the most important projects at the lnternational Airport Jorge Chavez, this is the NORTH PLATFORM EXTENSION ANO UPGRADE OF AERONAUTICAL CONTACT.\r\nA supervision system SSOMA seeks to ensure the proper functioning of system safety management and occupational health implemented by the company that doing the construction activities for the project. For the project to be detailed in this report, the company responsible for the construction is the contractor DESIGN SERVICES INMOBILIARIOS and the team responsible for supervision is the construction area of LIMA AIRPORT PARTNERS.\r\nIn this context, this report shall include procedures, records, controls and good practices that occurred in the project in question, and the importance of having a\r\nmonitoring system SSOMA in accident prevention and enviroment care",
+  "linea_investigacion": {
+    "linea": "Ciencia tecnológica y medio ambiente",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Herramientas de supervisión del sistema de seguridad y salud ocupacional en obra.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Seguridad y salud ocupacional",
+  "sector_empresa": "Construcción",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "lozano_cr.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/58c7c800-1187-4044-9059-7e3e43c4af03/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-09-29",
+  "archivo_json": "tesis/2016_Lozano_Cari_5178.json"
+}

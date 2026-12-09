@@ -1,0 +1,55 @@
+{
+  "id": "20.500.14076/19886",
+  "uuid": "61d571d8-7dca-4834-9fa5-c9ead13d3804",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/19886",
+  "titulo": "Desarrollo de una simulación para aumentar la capacidad de despacho del almacén de productos terminados en una empresa SIDERÚRGICA",
+  "autores": [
+    "Matienzo Balleto, Gabriel Victor"
+  ],
+  "anio": 2019,
+  "asesor": {
+    "nombre": "Eyzaguirre Tejada, Roberto Erasmo",
+    "orcid": null
+  },
+  "jurados": [
+    "Lescano Avila, Luis Alberto"
+  ],
+  "tipo_trabajo": "Trabajo de suficiencia profesional",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Simulación en el Software Promodel",
+    "Capacidad del almacén",
+    "Optimización de producción"
+  ],
+  "resumen": "El presente documento describe la simulación desarrollada sobre las operaciones del centro de distribución Callao en la Corporación Aceros Arequipa S.A., la cual se dedica a la fabricación y comercialización de productos de acero. Para ello se analiza la disposición inicial, los escenarios evaluados, la programación del proceso, los resultados y la rentabilidad del proyecto.\r\nDebido a estrategias de la compañía, se dispuso implementar una línea de producción en la sede Callao, con lo cual se redujo 6,000 metros cuadrados de área de nave para el almacén de productos terminados. Para ello se requirió evaluar nuevas alternativas de disposición del almacén, determinar su rendimiento, evaluar su capacidad y si era posible mantener el nivel de servicio.\r\nPara evaluar el rendimiento de las alternativas se desarrolló una simulación en el Software Promodel 2018, donde se seleccionó la mejor alternativa que mantiene el nivel de servicio y capacidad del almacén. De esta manera se justificó evitar alquilar un almacén externo e incurrir en gastos innecesarios por mantener el nivel de servicio inicial.",
+  "abstract_en": "This document describes the simulation developed on the operations of the Callao distribution center in Aceros Arequipa S.A. Corporation, which is company dedicated to the manufacture and marketing of steel products. For this, the initial disposition, the scenarios evaluated, the programming of the process, the results and the profitability of the project are analyzed.\r\nDue to the company's strategies, it was decided to implement a production line at Callao headquarters, which reduced 6,000 square meters of warehouse area for the finished products warehouse. For this, it was necessary to evaluate new alternatives for warehouse disposal, determine its performance, evaluate its capacity and whether the service level could be maintained.\r\nTo evaluate the performance of the alternatives, a simulation was developed in the Promodel 2018 software, where the best alternative that maintains the level of service and storage capacity was selected. In this way, it was justified to avoid renting an external warehouse and incurring unnecessary expenses to maintain the initial service level.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Simulación con Promodel para aumentar capacidad de despacho del almacén.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Simulación",
+  "sector_empresa": "Metalmecánica",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "matienzo_bg.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/640cae61-f085-42f6-afb8-33d3650ec383/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2021-02-25",
+  "archivo_json": "tesis/2019_Matienzo_Balleto_19886.json"
+}

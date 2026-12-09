@@ -1,0 +1,49 @@
+{
+  "id": "20.500.14076/4015",
+  "uuid": "3ce70806-f3b5-4ea7-b54b-54a0bd5bcbc4",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/4015",
+  "titulo": "Rediseño del proceso de venta de seguros personales en una empresa aseguradora",
+  "autores": [
+    "Alejos Pando, Renán"
+  ],
+  "anio": 2016,
+  "asesor": {
+    "nombre": "Flores Bashi, Carlos Antonio",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Empresa de seguros",
+    "Ventas de seguros"
+  ],
+  "resumen": "Hasta mediados de los años noventa, el productor tenía el poder comercial, ya que creaba el producto y el consumidor tenía que comprarlo, porque no existían alternativas en el mercado. A partir del año 2000, dada la evolución tecnológica, la gran variedad de alternativas y la abundante información existente a través de  Internet y las redes sociales, es el cliente quien tiene el poder comercial, ya que si no se siente satisfecho con su proveedor, inmediatamente buscará otras ofertas con las que se sienta mejor servido. \r\nRímac Seguros, empresa en donde se desarrollaron las actividades a ser presentadas, debe adecuarse a dicho cambio, mediante la adopción de la cultura centrada en el cliente, la cual significa que no solo vender productos, sino enfocarse en construir relaciones duraderas y rentables con sus clientes, lo cual implica convertir procesos tradicionales en procesos que agreguen valor tanto a la empresa pero principalmente al cliente. \r\nDurante el presente documento, se analiza y propone las mejoras al proceso venta de seguros. El relevamiento y análisis de los procesos comerciales permitió identificar oportunidades de mejora que fueron soportadas con el empleo de habilitadores tecnológicos (plataforma SAP CRM Ventas y dispositivos móviles) junto a la gestión del  proceso de cambio en las actividades de la fuerza de ventas \r\nComo resultado, se presenta un proceso más eficiente y de mayor productividad para los equipos comerciales y asimismo se convierte en uno de los primeros hitos para capturar y centralizar la información de las interacciones con los clientes, conforme a la estrategia definida por la Empresa. \r\nPalabras Clave: Procesos, eficiencia, tecnología móvil, CRM.",
+  "abstract_en": "Until the mid-nineties, the producer had the market power, and creating the product and the consumer had to buy it, because there were no alternatives on the market. From the year 2000, given technological evolution, the variety of alternatives and the abundant information through the Internet and social networks, is the client who has the commercial power, because if you do not feel satisfied with their supplier, immediately seek deals with other feel better served. \r\nRimac Seguros, a company in which the activities were developed to be presented, must adapt to this change, by adopting the customer-centric culture, which means that not only sell products but focus on building lasting and profitable relationships with their customers, which involves converting traditional processes in processes that add value to both the company but mainly customer. \r\nIn this paper, we analyze and propose improvements to the insurance sales process. The survey and analysis of business processes identified opportunities for improvement that were supported with the use of technology enablers (SAP CRM Sales platform and mobile devices) with managing the process of change in the activities of the sales forcé \r\nAs a result, more efficient and more productive for business teams process is presented and also becomes one of the first milestones to capture and centralize information from interactions with customers, according to the strategy defined by the Company. \r\nKeywords: Processes, efficiency, mobile technology, CRM.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Rediseño del proceso de venta de seguros personales.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Mejora de procesos",
+  "sector_empresa": "Banca y finanzas",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "alejos_pr.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/ad8368ce-7bf1-4809-a79a-871debf6b0ae/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-08-01",
+  "archivo_json": "tesis/2016_Alejos_Pando_4015.json"
+}

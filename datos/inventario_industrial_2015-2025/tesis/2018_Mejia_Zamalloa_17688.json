@@ -1,0 +1,56 @@
+{
+  "id": "20.500.14076/17688",
+  "uuid": "b928f266-1e6e-4811-aa08-a1d38c2d7f20",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/17688",
+  "titulo": "Mejora de procesos en el área de control de producción de una empresa de neumáticos empleando la metodología DMAIC",
+  "autores": [
+    "Mejía Zamalloa, Stuart"
+  ],
+  "anio": 2018,
+  "asesor": {
+    "nombre": "Valdivia Camacho, Gloria Esther",
+    "orcid": "https://orcid.org/0000-0003-4997-2452"
+  },
+  "jurados": [
+    "Kala Bejar, Lourdes Cristina",
+    "Cruz Figueroa, Guillermo Roldán"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Empresas de neumáticos",
+    "Control de la producción",
+    "Mejora de procesos"
+  ],
+  "resumen": "El presente trabajo de tesis trata del análisis y mejora de procesos empleando la metodología DMAIC para una mejor toma de decisión a nivel gerencial de manufactura.\r\nSegún la metodología DMAIC, en la etapa de definición se identifica el problema principal en el área de manufactura, se identifican las variables críticas y se planifica la toma de decisiones.\r\nPalabras claves: toma de decisiones, competitividad, eficiencia, productividad y rentabilidad.\r\nFinalmente, se mejora la efectividad en el proceso de toma de decisiones en el área de manufactura utilizando los criterios de costo, calidad, confiabilidad en la información online y la flexibilidad.",
+  "abstract_en": "The present thesis research work is about using the DMAIC methodology in the area of production control to achieve a good decision of the manufacturing management.\r\nThe present research work contains 6 chapters, which are described below:\r\nIn the first chapter, shortcomings at the operational and administrative level are identified and analyzed, and hasty decisions at the last minute can lead to costly results of low quality.\r\nThe second chapter presents the theoretical framework of theoretical concepts such as the phases of the DMAIC methodology, quality tools and, among others.\r\nIn the third chapter the description of the company, the sector to which it belongs, its aspect of organization, administration and its productive process is presented.\r\nIn the fourth chapter presents the current diagnosis of the company, a SWOT analysis and the current problems.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Mejora de procesos de control de producción con DMAIC.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Six Sigma",
+  "sector_empresa": "Manufactura",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "mejia_zs.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/7b6e61e1-ff97-4959-ac56-b6a374495be3/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2019-06-03",
+  "archivo_json": "tesis/2018_Mejia_Zamalloa_17688.json"
+}

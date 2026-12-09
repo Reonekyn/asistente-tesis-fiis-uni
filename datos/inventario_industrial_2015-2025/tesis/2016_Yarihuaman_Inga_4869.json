@@ -1,0 +1,50 @@
+{
+  "id": "20.500.14076/4869",
+  "uuid": "cf8c0d89-b1a3-445a-9098-02d63cbc88aa",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/4869",
+  "titulo": "Modelo Seis Sigma para la reducción de producto no conforme en el proceso de manufactura de llantas radiales en una empresa dedicada a la fabricación de neumáticos",
+  "autores": [
+    "Yarihuamán Inga, Milagros Rosalía"
+  ],
+  "anio": 2016,
+  "asesor": {
+    "nombre": "Acuña Pinaud, Leoncio Luis",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Seis Sigma",
+    "Desperdicios",
+    "Diseño de experimentos"
+  ],
+  "resumen": "El presente proyecto busca desarrollar una propuesta para la disminución del conjunto de productos no conformes en el proceso de Manufactura de llantas radiales en una empresa dedicada a la fabricación de neumáticos. El proyecto basa su proceder en la metodología de análisis y mejora Seis Sigma. Se siguen los cinco pasos de la metodología (Definir, Medir, Analizar, Mejorar y Controlar) empleando herramientas específicas en cada etapa. Se plantea un conjunto de acciones de mejora en donde destaca la ejecución de un diseño experimental para la optimización de uno de los procesos críticos para la calidad del producto (proceso de Manufactura) además de ser recientemente implementado para la producción de nuevas medidas de llantas radiales. Finalmente se analiza la factibilidad técnica y económica de las mejoras propuestas estableciendo un plan de implementación y control.",
+  "abstract_en": "This project seeks to develop a proposal for the overall reduction of non-conforming products in the manufacturing process of radial tires in a company dedicated to the manufacture of tires. The project bases its proceed in the methodology of analysis and improvement Six Sigma. Follow the five steps of the methodology (Define, Measure, Analyze, Improve and Control) using specific tools in each stage. Presents a set of actions for improvement where emphasizes the implementation of an experimental design for the optimization of one of the critical processes for the quality of the product (manufacturing process) in addition to be recently implemented for the production of new measures of radial tires. Finally analyzes the economic and technical feasibility of the proposed improvements by establishing a plan of implementation and control.\r\nKeywords: Quality, Six Sigma, DMAIC, waste, design of experiment.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Aplica DMAIC Seis Sigma para reducir productos no conformes.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Six Sigma",
+  "sector_empresa": "Manufactura",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "yarihuaman_im.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/aaab085e-b05a-40d6-afe7-18f3ea1fb6bf/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-09-19",
+  "archivo_json": "tesis/2016_Yarihuaman_Inga_4869.json"
+}

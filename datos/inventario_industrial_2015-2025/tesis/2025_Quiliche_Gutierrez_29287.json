@@ -1,0 +1,62 @@
+{
+  "id": "20.500.14076/29287",
+  "uuid": "bc92dcab-cb59-4acf-a3e7-6bf85e1975dc",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/29287",
+  "titulo": "Aplicación del TPM Pilar mejoras enfocadas para mejorar la gestión de mantenimiento en una empresa embotelladora",
+  "autores": [
+    "Quiliche Gutierrez, Edgardo Melquiades"
+  ],
+  "anio": 2025,
+  "asesor": {
+    "nombre": "Zúñiga Mercado, Antonio",
+    "orcid": "https://orcid.org/0009-0008-1803-4977"
+  },
+  "jurados": [
+    "Valdivia Camacho, Gloria Esther",
+    "Cruz Figueroa, Guillermo Roldán"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Mantenimiento Productivo Total (TPM)",
+    "Hot fill",
+    "Mejoras enfocadas",
+    "Irr Oee",
+    "Empresa embotelladora"
+  ],
+  "resumen": "La investigación a desarrollar se centra en la mejora de la disponibilidad en la empresa Embotelladora Graco SAC, específicamente en línea de envasado hot fill, esto debido a que los indicadores de gestión de mantenimiento no son de los esperados, por lo cual generan altos costos de mantenimiento baja disponibilidad de equipos y por consiguiente de una baja Efectividad Global de Equipos (OEE). \r\nAsí también se identifica una serie de problemas que impactan en la gestión de mantenimiento, como la ausencia de capacitación al personal, paradas crónicas de la línea de envasado hot fill, ausencia de análisis de los problemas y aumento del inventario de repuestos inmovilizados.  Para revertirlo se utiliza el pilar de mejoras enfocadas del TPM, en la línea de envasado hot fill para revertir el estado situacional. \r\n El pilar “Mejoras Enfocadas”, utiliza una metodología de 07 pasos para eliminar los problemas crónicos que afectan a los diferentes equipos e impactan directamente en la disponibilidad de los equipos y en otros indicadores como el OEE, el índice de rotación de repuestos (IRR) y costo de mantenimiento.  \r\nLa aplicación de este pilar impacta en la mejora de la disponibilidad de los equipos, así también en la mejora de los indicadores de la gestión de mantenimiento tales como la disminución del “costo de mantenimiento”, aumento del cumplimento del plan de mantenimiento, aumento de la “rotación de repuestos”, aumento del OEE, correspondientes a la línea de envasado hot fill del área de producción.",
+  "abstract_en": "The research to be carried out focuses on improving availability at Embotelladora Graco SAC, specifically in the hot fill packaging, this is because maintenance management indicators are not as expected, resulting in high maintenance costs, low equipment availability, and consequently low Overall Equipment Effectiveness (OEE).  \r\nA series of problems that impact maintenance management have also been identified, such as a lack of staff training, chronic stoppages on the hot fill packaging line, a lack of problem analysis, and an increase in the inventory of immobilized spare parts.  To reverse this situation, the pillar of focused improvements of TPM, is used on the hot fill packaging line to reverse the situation: \r\nThe “Focused Improvements” pillar uses a seven-step methodology to eliminate chronic problems that affect different equipment and directly impact equipment availability and other indicators such as OEE, spare parts turnover rate (IRR), and maintenance costs.  \r\nThe application of this pillar has an impact on improving equipment availability, as well as on improving maintenance management indicators such as reducing “maintenance cost,” increasing compliance with the maintenance plan, increasing “spare parts turnover,” and increasing OEE, corresponding to the hot fill packaging line in the production area.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "TPM mejoras enfocadas para mejorar gestión de mantenimiento.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión de mantenimiento",
+  "sector_empresa": "Alimentos y bebidas",
+  "acceso": "abierto",
+  "pdf": {
+    "nombre": "quiliche_ge.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/c905a180-b348-4bfa-89d0-0f9d17915d88/content",
+    "descargable_sin_login": true
+  },
+  "otros_archivos": [
+    "quiliche_ge(acta).pdf",
+    "informe_de_similitud.pdf",
+    "carta_de_autorización.pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2026-07-01",
+  "archivo_json": "tesis/2025_Quiliche_Gutierrez_29287.json"
+}

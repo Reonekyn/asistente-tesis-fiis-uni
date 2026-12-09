@@ -1,0 +1,50 @@
+{
+  "id": "20.500.14076/5600",
+  "uuid": "9b124c1a-9516-45fb-a09a-c4fcdd2e11d1",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/5600",
+  "titulo": "Propuesta de manual de procedimientos para la ejecución del plan anual de contrataciones de la Oficina de Infraestructura Penitenciaria",
+  "autores": [
+    "Bustamante Icochea, Juan Pablo"
+  ],
+  "anio": 2015,
+  "asesor": {
+    "nombre": "Valdivia Camacho, Gloria Esther",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Informe de suficiencia",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Contratos administrativos",
+    "Adquisiciones (Administración pública)",
+    "Manual de procedimientos"
+  ],
+  "resumen": "El presente Informe tiene la finalidad de desarrollar un Manual de Procedimientos para la Ejecución del Plan Anual de Adquisiciones de la Oficina de Infraestructura Penitenciaria, de conformidad con lo establecido en el Artículo 6º de la Ley de Contrataciones del Estado, que señala: Cada Entidad establecerá en su Reglamento de Organización y Funciones u otros instrumentos de organización, el órgano u órganos responsables de programar, preparar, ejecutar y supervisar los procesos de contratación hasta su culminación, debiendo señalarse las actividades que competen a cada funcionario, Los funcionarios y servidores que formen parte del órgano encargado de las contrataciones de la Entidad\r\nLa metodología propuesta, se centra en elaborar un documento que establezca una sucesión cronológica de actividades relacionadas entre sí, y determinar de manera específica y detallada, el cómo se transforman los requerimientos en metas realizadas, identificando los procesos, las actividades, los cargos y unidades orgánicas que intervienen en el procedimiento precisando su responsabilidad y participación, con el propósito de describir paso a paso las actividades que realizan la áreas involucradas dentro de cada proceso de la institución; determinando responsables, roles y plazos, tiempos de ejecución o\r\nindicadores.\r\nSu aplicación, ayudara a optimizar la gestión para la ejecución eficiente, ordenada y sistemática del Plan Anual de Adquisiciones de la Entidad, bajo un enfoque funcional y enfoque de procesos; alineándolas a los objetivos de la institución de acuerdo a las políticas establecidas en el Plan Operativo Institucional.\r\n El resultado de este desarrollo, tiene por objetivo una mejor manera para enfrentar a los exámenes especiales que realiza el Órgano de Control Institucional, reducir el número de modificaciones tanto de inclusión o exclusión de los procesos de selección del Plan Anual de Contrataciones.",
+  "abstract_en": null,
+  "linea_investigacion": {
+    "linea": "Gestión del conocimiento, medios organizacionales en contextos inclusivos y globales",
+    "inferida": true,
+    "confianza": "baja",
+    "justificacion": "Elabora manual de procedimientos como medio organizacional para contrataciones públicas.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión de compras",
+  "sector_empresa": "Sector público",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "bustamante_ij.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/364fb76f-3441-4fdf-ab08-aeec6a40cef3/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-10-30",
+  "archivo_json": "tesis/2015_Bustamante_Icochea_5600.json"
+}

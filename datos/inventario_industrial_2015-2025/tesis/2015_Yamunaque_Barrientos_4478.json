@@ -1,0 +1,50 @@
+{
+  "id": "20.500.14076/4478",
+  "uuid": "d6c3dcc3-0e8b-466e-9735-c07247d7ab40",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/4478",
+  "titulo": "Sistema de pagos integrado de liquidación de proveedores especializados para la mejora de los procesos de almacenamiento y distribución en un depósito almacenero autorizado ubicado en el Callao",
+  "autores": [
+    "Yamunaqué Barrientos, Elem",
+    "Zuloaga Pajuelo, Diana Stefanie"
+  ],
+  "anio": 2015,
+  "asesor": {
+    "nombre": "Zárate Otárola, Leónidas Benito",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Comercio exterior",
+    "Optimización de procesos"
+  ],
+  "resumen": "El presente trabajo aborda los problemas identificados en el proceso de pago a proveedores, los cuales realizan servicios diferenciados; debido al volumen de las operaciones, resulta siendo un proceso crítico para la organización, siendo ésta una empresa logística/portuaria cuyo principal giro de negocio es el almacenaje y la distribución de mercadería.\r\nSe ha tenido como fin proveer una solución integral que constituya una herramienta para la gestión y seguimiento de las órdenes de trabajo, que permita la planificación automatizada, la ejecución y la liquidación de las mismas.\r\nDurante el proceso de gestión de una orden de trabajo existe información considerable la cual debe estar relacionada y debidamente registrada para asegurar un óptimo sustento del proceso.\r\nLa solución integral permite optimizar los recursos empleados en el proceso de pago a proveedores y maximizar su efectividad, siendo una aplicación flexible que permite la adaptabilidad para cada unidad de negocio.\r\nLas principales mejoras se dieron en la seguridad, confiabilidad y rapidez del proceso. Además, tas funcionalidades del sistema implementado permiten la generación de consultas personalizadas y reportes detallados para la facturación al cliente.",
+  "abstract_en": null,
+  "linea_investigacion": {
+    "linea": "Sistemas de información",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Sistema integrado de pagos a proveedores para mejorar procesos de almacenaje.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Sistema informático",
+  "sector_empresa": "Logística y transporte",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "yamunaque_be.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/f173c3b7-51d8-448f-ad6b-0c10b1335c36/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-09-02",
+  "archivo_json": "tesis/2015_Yamunaque_Barrientos_4478.json"
+}

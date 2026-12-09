@@ -1,0 +1,49 @@
+{
+  "id": "20.500.14076/12162",
+  "uuid": "dc5ce9a9-d0d3-4fdf-94b2-e141df91a9a3",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/12162",
+  "titulo": "Diseño de una estructura en Procurement-CAPEX Latinoamerica, descripción y evaluación de la región Wacam y su contribución hacia la cadena de suministros (Cost avoidance) en una empresa transnacional de industrias alimentarias",
+  "autores": [
+    "Cano Aristondo, Frank Alexander"
+  ],
+  "anio": 2017,
+  "asesor": {
+    "nombre": "Huamaní Huamaní, Gloría Teresita",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Trabajo de suficiencia profesional",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Reducción de costos",
+    "Compras"
+  ],
+  "resumen": "El presente trabajo de suficiencia profesional tiene por objetivo describir y evaluar cómo un buen diseño y gestión del área de compras dentro de nuestras organizaciones puede contribuir al logro de los objetivos que determinan y persiguen dichas organizaciones a corto, mediano y largo plazo.\r\nDentro del amplio mundo de la Cadena de Suministros que hoy en día es sumamente estudiada y que se ha convertido en el principal factor en la toma de decisiones de las organizaciones, el área de compras, que llamaremos Procurement (Compras), es una pieza clave que contribuye al logro de una óptima gestión de la cadena de suministros. Por tener Procurement una amplia división nos centraremos en el área de Procurement – CAPEX Latinoamérica tomando como base la región de WACAM (Conformado por 14 países entre los cuales tenemos: Perú, Colombia, Ecuador, Costa Rica, Nicaragua, Panamá, Puerto Rico, Bolivia, etc. De las cuales actualmente Perú es el único país en WACAM que tiene una planta de producción).\r\nCon el fin de poder dar contexto al diseñó y gestión del área de Procurement en LA (LA: Latinoamérica) de la empresa en estudio brindaremos una explicación general de esta, hasta poder llegar al centro de nuestro estudio.",
+  "abstract_en": null,
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Diseño del área de compras CAPEX para ahorro de costos en la cadena de suministro.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión de compras",
+  "sector_empresa": "No especificado",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "cano_af..pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/7155b743-d05c-4bb2-a38f-d0c5a1c94626/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2018-06-21",
+  "archivo_json": "tesis/2017_Cano_Aristondo_12162.json"
+}

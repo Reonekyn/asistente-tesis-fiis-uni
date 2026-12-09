@@ -1,0 +1,60 @@
+{
+  "id": "20.500.14076/27103",
+  "uuid": "9b6c8d0a-c18b-4c83-8bf4-e4a80dea3531",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/27103",
+  "titulo": "Aplicación de un sistema de gestión de la calidad para mejorar los procesos en una empresa del sector metalúrgico",
+  "autores": [
+    "Heredia Fuertes, César Hiben"
+  ],
+  "anio": 2023,
+  "asesor": {
+    "nombre": "Egúzquiza Figueroa, María Enerina",
+    "orcid": "https://orcid.org/0009-0000-9322-8327"
+  },
+  "jurados": [
+    "Villanueva Herrera, José Alberto",
+    "Agüero Mauricio, Alfredo Rolando"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Sistema de gestión de calidad",
+    "ISO 9001:2015",
+    "Mejora continua"
+  ],
+  "resumen": "El presente trabajo tiene como objetivo evaluar la aplicación de un Sistema de Gestión de la Calidad de acuerdo con la Norma ISO 9001:2015 en la empresa Industrias SG S.A.C., promoviendo la mejora continua para satisfacer las necesidades y expectativas de los clientes. Todo basado en un análisis inicial de los requisitos que considera la norma, así como el contexto de la organización, para poder identificar los procesos de la organización, la documentación generada, los recursos que usan, el proceso operativo para la elaboración del producto, planificación, control y provisión del servicio, evaluación del desempeño con el seguimiento y medición de resultados como parte de la mejora continua.",
+  "abstract_en": "The present work aims to evalúate a Quality Management System according to the ISO 9001: 2015 at “Industrias SG S.A.C”, promoting continuous improvement to meet the needs and expectations of customers. All based on an initial analysis of the requirements considered by the standard as well as The context of the organization, to be able to identify the processes of the organization, the documentation ge nerated, the resources they used, the operational process for product development, planning, control and provision of the service, performance assessment with tracking and measuring results as part of continuous improvement.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "SGC ISO 9001 para mejorar procesos en empresa metalúrgica.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Sistema de gestión de calidad",
+  "sector_empresa": "Metalmecánica",
+  "acceso": "abierto",
+  "pdf": {
+    "nombre": "heredia_fc.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/93ccde7f-c544-4acd-ae2e-b0f2d078c72e/content",
+    "descargable_sin_login": true
+  },
+  "otros_archivos": [
+    "carta_de_autorización.pdf",
+    "informe_de_similitud.pdf",
+    "heredia_fc(acta).pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2024-05-09",
+  "archivo_json": "tesis/2023_Heredia_Fuertes_27103.json"
+}

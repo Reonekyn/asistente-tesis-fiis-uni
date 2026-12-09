@@ -1,0 +1,56 @@
+{
+  "id": "20.500.14076/17689",
+  "uuid": "3987b94f-04d7-4db5-992e-d81a6ba0d043",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/17689",
+  "titulo": "Diseño e implementación de un sistema de gestión de calidad para la eliminación de retrasos en la entrega de pedidos a clientes en una empresa de confección de prendas de vestir en tejido plano",
+  "autores": [
+    "Pérez Sánchez, Estiven Edson"
+  ],
+  "anio": 2019,
+  "asesor": {
+    "nombre": "Lau Carrillo, Carmen Ivonne",
+    "orcid": "https://orcid.org/0000-0003-3807-1931"
+  },
+  "jurados": [
+    "Caicedo Bustamante, Víctor Antonio",
+    "Zuloaga Rotta, Luis Alberto"
+  ],
+  "tipo_trabajo": "Trabajo de suficiencia profesional",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Sistemas de gestión de la calidad",
+    "Prendas de vestir",
+    "Tejidos planos"
+  ],
+  "resumen": "El presente trabajo de suficiencia profesional tiene como objetivo desarrollar el diseño e implementación del sistema de gestión de calidad para la eliminación de retrasos en la entrega de pedidos a clientes en una Mype de confección de prendas de vestir en tejido plano. El Primer capítulo comprende la introducción al presente trabajo. El Segundo capitulo desarrolla el pensamiento estratégico de la empresa, (diagnostico funcional y estratégico) donde se aplican herramientas como las Fuerzas de Porter y análisis FODA. El Tercer capítulo desarrolla el marco teórico, repasando los conceptos relacionados al SGC de la norma ISO 9001:2015. El Cuarto capítulo desarrolla el proceso de toma de decisiones, definiendo el problema y la alternativa de solución. El Quinto capítulo se desarrolla el diseño e implementación del sistema de gestión de calidad, donde se diagnostica, planea, diseña e implementa el SGC, se utiliza el mapa de procesos, matriz de caracterización de procesos, entre otras herramientas. En el sexto capítulo se evalúa los resultados obtenidos con la implementación del SGC.",
+  "abstract_en": "The present work of professional sufficiency has as aim develop the design and implementation of the quality management system for the elimination of delays in the delivery of orders to customers in a Mype of garments in flat fabric. The first chapter includes the introduction to the present work. The second chapter develops the strategic thinking of the company, (functional and strategic diagnosis) where tools such as Porter's Forces and SWOT analysis are applied. The third chapter develops the theoretical framework, reviewing the concepts related to the SGC of ISO 9001: 2015. The Fourth Chapter develops the decision-making process, defining the problem and the solution alternative. The fifth chapter develops the design and implementation of the quality management system, where the QMS is diagnosed, planned, designed and implemented, the process map, process characterization matrix, among other tools is used. In the sixth chapter the results obtained with the implementation of the SGC are evaluated.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "SGC para eliminar retrasos en entregas de pedidos en confección.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Sistema de gestión de calidad",
+  "sector_empresa": "Textil y confecciones",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "perez_se.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/1c78f727-d978-4a2b-8189-aeecb29b2163/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2019-06-03",
+  "archivo_json": "tesis/2019_Perez_Sanchez_17689.json"
+}

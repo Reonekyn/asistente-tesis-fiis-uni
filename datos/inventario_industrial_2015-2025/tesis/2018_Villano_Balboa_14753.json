@@ -1,0 +1,56 @@
+{
+  "id": "20.500.14076/14753",
+  "uuid": "c1726f2f-5662-40e1-acbf-f9468340c62f",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/14753",
+  "titulo": "Modelo de gestión de abastecimiento de tubos de borosilicato para la reducción del costo de operación en una empresa que fabrica y comercializa ampollas de vidrio",
+  "autores": [
+    "Villano Balboa, Ivonne Ruth"
+  ],
+  "anio": 2018,
+  "asesor": {
+    "nombre": "Huamaní Huamaní, Gloría Teresita",
+    "orcid": "https://orcid.org/0000-0002-8146-7213"
+  },
+  "jurados": [
+    "Quinteros Chávez, Silvio",
+    "Lescano Avila, Luis Alberto"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Gestión de abastecimiento",
+    "Gestión de inventario",
+    "Lote mínimo de compra"
+  ],
+  "resumen": "Hoy se reconoce la importancia de llevar a cabo una adecuada gestión de la oferta en las empresas, convirtiéndose en parte fundamental para poder ordenar la materia prima, pero aumenta su nivel de complejidad cuando se trata de material importado; por lo cual, se debe intentar solicitar en el momento y en la cantidad necesaria, para no generar quiebres o rupturas de stock, controlar los niveles de inventario para poder reducir los costes de poseerlos, utilizar las proyecciones de demanda para tener una guía al tomar decisiones y mantener una relación adecuada con los proveedores a fin de garantizar un producto de calidad y el tiempo acordado.\r\nEl modelo de abastecimiento propuesto analiza el procedimiento actual para proponer un procedimiento utilizando herramientas de ingeniería que permitan mostrar los resultados y así poder medirlos para mejorarlos constantemente.\r\nEn el análisis se observa que la cantidad a pedir de tubo de vidrio solo se obtiene por la experiencia del gerente de operaciones y no es estudiada ni analizada con herramientas de ingeniería. Con la implementación de la mejora de pronósticos, se acorta la probabilidad de pedir más o menos cantidad; además, el costo de este es cero, y únicamente se obtienen beneficios directos por usarlo. Para conocer el impacto anual de comprar según el pronóstico, se evaluó el año anterior, ya que se conoció la demanda real, los lotes comprados reales y se pudo realizar la estimación de demanda por pronóstico del año 2017 en base a información histórica pasada (años 2014, 2015 y 2016).\r\nAdemás, con el uso de las políticas de stock se lleva a cabo una mejor administración del proceso de abastecimiento para poder así controlar el buen manejo de los recursos.",
+  "abstract_en": "Today it is recognized the importance of carrying out an adequate management of the supply in the companies, becoming a fundamental part to be able to order the raw material, but it increases its level of complexity when it comes to imported material; For which reason, it should be tried to request in the moment and in the necessary quantity, not to generate breaks or ruptures of stock, to control the levels of inventory to be able to reduce the costs of owning them, to use the projections of demand to have a guide to take Decisions and maintain an appropriate relationship with suppliers in order to ensure a quality product and the agreed time.\r\nThe proposed supply model analyzes the current procedure to propose a procedure using engineering tools that allow the results to be shown and thus be able to be measured to improve them constantly.\r\nIn the analysis it is observed that the quantity to be ordered of glass tube is only obtained by the experience of the operations manager and is not studied or analyzed with engineering tools. With the implementation of the forecast improvement, the probability of requesting more or less quantity is shortened; In addition, the cost of the same is zero, and only direct benefits are obtained by using it. In order to know the annual impact of buying according to the forecast, the previous year was evaluated, since the real demand was known, the actual bought lots and the estimated demand for forecast of the year 2017 could be made based on past historical information (years 2014, 2015, 2016 and 2017).\r\nIn addition, with the use of stock policies, a better management of the supply process is carried out in order to control the proper management of resources.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Modelo de abastecimiento e inventarios para reducir costos operativos.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión de inventarios",
+  "sector_empresa": "Manufactura",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "villano_bi.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/5f5d95d9-40db-40d4-873e-16a913241d8e/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2018-10-30",
+  "archivo_json": "tesis/2018_Villano_Balboa_14753.json"
+}

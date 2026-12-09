@@ -1,0 +1,56 @@
+{
+  "id": "20.500.14076/17690",
+  "uuid": "89e958cf-c97a-458f-8594-6fb8158099e2",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/17690",
+  "titulo": "Propuesta de aplicación de líneas modulares para incrementar la productividad en la industria de confección de prendas de vestir en el Perú",
+  "autores": [
+    "Arriola Caque, Miguel Ángel"
+  ],
+  "anio": 2019,
+  "asesor": {
+    "nombre": "Caicedo Bustamante, Víctor Antonio",
+    "orcid": "https://orcid.org/0000-0001-5587-0212"
+  },
+  "jurados": [
+    "Álvarez Álvarez, Jorge Pantaleon",
+    "Agüero Mauricio, Alfredo Rolando"
+  ],
+  "tipo_trabajo": "Trabajo de suficiencia profesional",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Confección de prendas",
+    "Líneas modulares",
+    "Productividad"
+  ],
+  "resumen": "El presente trabajo busca desarrollar una forma fácil de entendimiento del trabajo de Línea Modular, buscando ir comparando una Línea convencional con una modular y ver de esta manera cual es más rentable y de mayor manejo. Esta aplicación tiene como objetivo convertirse en una herramienta que permita mejorar la productividad de la empresa textil-confecciones y por consiguiente elevar sus niveles de competitividad en el mercado.\r\nLas Líneas Modulares en la Industria de la Costura en el Perú es de años recientes, pero de gran escepticismo entre nuestros medianos y pequeños confeccionistas, mencionamos escepticismos por que al no contar con conocimientos de técnicas de ingeniería en la gran mayoría de las PYMES les es difícil por no decir imposible para sus recursos armar una línea modular.\r\nPreparar Líneas Modulares significa planificar al detalle la distribución del personal y las operaciones correspondientes con la finalidad de delegar responsabilidades y repartir proporcionalmente el trabajo de acuerdo con las habilidades de los operarios. La importancia que tiene esta planificación radica en la transmisión efectiva y clara que debe hacerse a todos aquellos que intervienen en el proceso.\r\nPero esto no nos debe alarmar porque lo realmente difícil se hace fácil en el manejo del Recurso Humano, mencionamos Recurso Humano porque es este factor el primordial para el buen desempeño del módulo.\r\nCuando se elabora un programa de producción aumenta la seguridad de poder cumplirlos, porque al participar en la construcción de este se puede saber exactamente donde realizar modificaciones adecuadas cuando ocurren problemas; además se está más consciente de las fechas de llegadas de los materiales que deben tenerse previamente (cortes, avíos, servicios, etc.)\r\nComo es de conocimiento la teoría nos indica que un módulo debe de contar con personal que tengan una unión casi familiar al momento de desarrollar su labor, esto nos indica bastante trabajo de Psicología de grupo y bastante trabajo en métodos para así encontrar trabajadores polifuncionales, que son necesarios para el desarrollo del módulo.\r\nPor experiencia propia el sistema modular en la Industria de Confección bien aplicado nos ayudara a elevar la rentabilidad de quienes lo trabajan, lo cual obtendremos trabajadores bien remunerados e industrias rentables.",
+  "abstract_en": "The present work seeks to develop a form easy of understanding of the work of Line To modulate, seeking to be comparing a conventional Line in spite of one modulating and to see hereby which is more profitable and of major managing. This application has as aim turn into a tool that allows to improve the productivity of the company textile - confection and therefore raise their levels of competitiveness in the market.\r\nThe Modular Lines in the Industry of the Seam in Peru it is of recent years, but of great skepticism between our medium and small confectioner, we mention skepticisms for which not having possessed knowledge of Technologies of engineering in the great majority of the SMES they is difficult for not saying impossibly for his resources to arm a modular line.\r\nTo prepare Modular Lines means to plan to the detail the distribution of the personnel and the corresponding operations with the purpose of delegating responsibilities and of distributing proportionally the work of agreement to the skills of the operatives. The importance that has this planning takes root in the effective and clear transmission that must be done to all those that intervene in the process.\r\nBut this must not us alarm by that the really difficult thing becomes easy in the managing of the Human Resource, we mention Human Resource for which it is this factor the basic one for the good performance of the module.\r\nWhen a program of production is elaborated it increases the safety of being able to fulfill them, because on having taken part in the construction of this one it is possible to know exactly where to realize suitable modifications when problems happen; in addition this conscious mas of the dates of arrivals of the materials that must be had before (courts, preparations, services, etc.)\r\nSince we know the theory it indicates us that a module must rely on personnel that they should have an almost familiar union to the moment to develop his labor, this indicates us enough work of Psychology of group and enough work in methods this way find poly-functional workers, who are necessary for the development of the module.\r\nFor own experience the modular system in the Industry of Confection applied well was helping us to raise the profitability of those who it works, which we will obtain remunerated well workers and profitable industries.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Líneas modulares para incrementar productividad en confección.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Mejora de procesos",
+  "sector_empresa": "Textil y confecciones",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "arriola_cm.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/79946f10-e207-4fab-8934-47c49b56b82a/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2019-06-03",
+  "archivo_json": "tesis/2019_Arriola_Caque_17690.json"
+}

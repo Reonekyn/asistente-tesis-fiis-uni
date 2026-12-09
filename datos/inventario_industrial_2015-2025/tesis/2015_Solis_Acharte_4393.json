@@ -1,0 +1,51 @@
+{
+  "id": "20.500.14076/4393",
+  "uuid": "330d669b-e3fc-47b0-9cba-3cd2c9d6ccc5",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/4393",
+  "titulo": "Implantación de la metodología de automatización de procesos de negocio (BPA) para la gestión de modelos de riesgo e impacto de la calidad en una entidad financiera",
+  "autores": [
+    "Solis Acharte, Gisella Rebeca"
+  ],
+  "anio": 2015,
+  "asesor": {
+    "nombre": "Valdivia Camacho, Gloria Esther",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Flujo de trabajo",
+    "Automatización de procesos",
+    "Gestión de riesgos",
+    "Entidad financiera"
+  ],
+  "resumen": "El presente trabajo es una investigación aplicada que busca implementar una solución tecnológica de WORKFLOW, con la finalidad de contar con una herramienta que acompañe el trabajo de los Modeladores en una secuencia ordenada de pasos; para dicho fin; se explora las funcionalidades, el costo, las ventajas y desventajas del NINTEX, INFOPATHY SHAREPOINT. El estudio utiliza la metodología de la Gestión y la Automatización por Procesos de Negocio, para lo cual se realizaron sesiones de entrevistas y levantamiento de la información de los Procesos del \"Servicio de Metodologías y Modelamiento para la Gestión. de Riesgo\" {MGR), además en coordinación con el Área de Tecnologías de la Información del BCP se exploró las funcionalidades y se verificó la licencia de la herramienta NINTEX para desarrollar el WORKFLOW.\r\nLa Metodología de Construcción de Modelos de Riesgo, se puede estandarizar en una secuencia ordenada de pasos, estandarizar los entregables finales (Nombres y Contenido de la Documentación), automatizar las comunicaciones con usuarios internos y externos, mitigar el riesgo operativo disminuyendo las incidencias en la Documentación (contenido incorrecto y mal versionamiento) y en consecuencia mejorar et tiempo de respuesta, la calidad del modelo de riesgo y la satisfacción del usuario interno y externo.\r\nEl despliegue del workflow de construcción en el servicio de MMGR, ha sido realmente favorable debido a la facilidad y el uso intuitivo de la herramienta. Los modeladores han ido gestionando sus proyectos con el workflow y se han obtenido indicadores de avance sin retraso en comparación con lo planificado, debido a que se disminuyeron los re-procesos en un50%. (Ver cuadro 14)\r\nSe han logrado indicadores de Calidad del modelo de 95% de cumplimiento logrando minimizar la sobreestimación o subestimación del riesgo, colocando los créditos de una manera más eficiente. (Ver cuadro 18 y 19) La satisfacción del cliente interno (usuarios del negocio, áreas de validación y auditoría interna) se ha visto incrementada debido al logro de modelos de calidad, a una adecuada organización y gestión de los entregables finales a través de la herramienta y a tiempos de respuesta más cortos. (Ver cuadro· 26)\r\nLa rentabilidad mínima pretendida por el inversor es de S/ 707 523. Además, el análisis beneficios costo indica que por cada 'Sol invertido se obtiene 2,38 So1es de ganancia; Y la tasa interna de retorno es de 56%. (Ver cuadro 33).\r\nPalabras Clave: Automatización de Procesos, Modelos de riesgo, Impacto de calidad.\r\n \r\nindicadores de avance sin retraso en comparación con lo planificado,debido a que se\r\ndisminuyeron los re-procesos en un50%. (Ver cuadro 14)\r\n\r\nSe han logrado indicadores de Calidad delmodelo de 95% de cumplimiento logrando minimizar la sobreestimación o subestimación del riesgo,colocando los créditos de una manera más eficiente. (Ver cuadro 18 y 19)\r\nLa satisfacción del cliente interno (usuarios del negocio, áreas de validación y auditoría interna) se ha visto incrementada debido al logro de modelos de calidad, a una adecuada organización y gestión de los entregables finales a través de la\r\n·herramienta y atiempos -de-respuesta ·más cortos. ·{Ver cuadro· 26)\r\n\r\nLa rentabilidad mínima pretendida por el inversor es de S/ 707 523. Además el análisis\r\n\r\nbeneficios costoindica que por cada 'Sol invertido:se-obtiene 2,38\"Soles de ganancia; Y la tasa interna de retorno es de 56%.(Ver cuadro 33).",
+  "abstract_en": null,
+  "linea_investigacion": {
+    "linea": "Sistemas de información",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Implementa solución tecnológica de workflow para automatizar procesos de negocio.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Automatización de procesos (BPA)",
+  "sector_empresa": "Banca y finanzas",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "solis_ag.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/297ef8d2-a8b9-4858-9814-06b645447a86/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-08-29",
+  "archivo_json": "tesis/2015_Solis_Acharte_4393.json"
+}

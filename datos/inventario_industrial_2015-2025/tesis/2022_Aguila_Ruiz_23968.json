@@ -1,0 +1,59 @@
+{
+  "id": "20.500.14076/23968",
+  "uuid": "27b943c1-c20e-4f01-9257-2b1f57ef8b99",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/23968",
+  "titulo": "Diseño de un sistema de reclutamiento y selección por competencias para mejorar el desempeño laboral en una empresa textil",
+  "autores": [
+    "Aguila Ruiz, Christopher Frank"
+  ],
+  "anio": 2022,
+  "asesor": {
+    "nombre": "Caicedo Bustamante, Víctor Antonio",
+    "orcid": "https://orcid.org/0000-0001-5587-0212"
+  },
+  "jurados": [
+    "Morillo Rojas, Daniel",
+    "Rojas Mendoza, Doris Fanny"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Reclutamiento",
+    "Selección de personal",
+    "Competencia",
+    "Desempeño laboral"
+  ],
+  "resumen": "El presente trabajo de investigación denominado “Diseño de un sistema de reclutamiento y selección de personal por competencias para mejorar el desempeño laboral en una empresa textil” se realizó con el objetivo de determinar la relación que existe entre las variables reclutamiento y selección con el desempeño laboral, la empresa en estudio por políticas internas no desea revelar su nombre. La muestra es probabilística aleatoriamente simple con una muestra de 52 trabajadores operativos. Se le administro un cuestionario de 28 preguntas para medir la variable reclutamiento y selección de personal y la variable desempeño laboral con 3 dimensiones (logro de objetivos, eficiencia laboral e iniciativa laboral). Cada variable del cuestionario fue evaluada con categorías en escala de Likert (1= Totalmente desacuerdo, 2= Desacuerdo, 3= Ni de acuerdo, ni desacuerdo, 4= De acuerdo, 5= Totalmente de acuerdo). Para comprobar las hipótesis se utilizó el análisis Rho de Spearman, donde se obtuvo como resultado de la hipótesis principal una correlación positiva muy fuerte entre la variable reclutamiento y selección de personal con el desempeño laboral (p-valor = ,000 < 0,05 y Rho Spearman =,832). Este resultado muestra que el reclutamiento y selección de personal con el desempeño laboral están relacionadas significativamente de manera directa. De la misma manera el reclutamiento y selección de personal muestra relación significativa con las dimensiones del desempeño laboral.",
+  "abstract_en": "The present research work called \"Design of a system of recruitment and selection of personnel by competencies to improve job performance in a textile company\" was carried out with the objective of determining the relationship between the variables recruitment and selection with job performance, the company under study due to internal policies does not want to reveal its name. The sample is simple random probabilistic with a total of 52 workers. A questionnaire of 28 questions was administered to measure the variable recruitment and selection of personnel and the variable work performance with its 3 dimensions (achievement of objectives, work efficiency, and work initiative). Each variable of the questionnaire was evaluated with categories on a Likert scale (1= Strongly disagree, 2= Disagree, 3= Neither agree nor disagree, 4= Agree, 5= Strongly agree). To test the hypotheses, Spearman's Rho analysis was used, where a very strong positive correlation was obtained as a result of the general hypothesis between the variable recruitment and selection of personnel with job performance (p-value = .000 < 0.05 and Rho Spearman =.832). This result shows that the recruitment and selection of personnel with job performance are significantly directly related. In the same way, the recruitment and selection of personnel shows a significant relationship with the dimensions of job performance.",
+  "linea_investigacion": {
+    "linea": "Gestión del conocimiento, medios organizacionales en contextos inclusivos y globales",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Reclutamiento y selección por competencias para mejorar desempeño laboral.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión de recursos humanos",
+  "sector_empresa": "Textil y confecciones",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "aguila_rc.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/9ede4887-ff05-4f89-b06b-c29f6aeb72ee/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": [
+    "aguila_rc(acta).pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2023-03-21",
+  "archivo_json": "tesis/2022_Aguila_Ruiz_23968.json"
+}

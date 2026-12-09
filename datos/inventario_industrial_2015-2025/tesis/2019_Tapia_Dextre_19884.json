@@ -1,0 +1,55 @@
+{
+  "id": "20.500.14076/19884",
+  "uuid": "629efd18-75b2-409a-a2eb-a3da99f8c1ea",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/19884",
+  "titulo": "Aplicación de un sistema logístico de planificación para la mejora en el proceso de control de inventarios en una empresa RETAIL tecnológica",
+  "autores": [
+    "Tapia Dextre, Stefany Isabel"
+  ],
+  "anio": 2019,
+  "asesor": {
+    "nombre": "Valencia Napán, Adolfo Eleazar",
+    "orcid": null
+  },
+  "jurados": [
+    "Leyton Díaz, Víctor Adolfo"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Sistema logístico de planificación",
+    "Open to buy",
+    "Inventarios"
+  ],
+  "resumen": "El presente estudio fue desarrollado dentro de una empresa retail tecnológica que se dedica a la comercialización de equipos electrónicos dirigidos a todo público. A lo largo de los años se tuvo problemas de baja rotación de inventarios, la cual traía como consecuencia un menor margen de ganancias y sobre costos por almacenamiento.\r\nAplicando herramientas de diagnóstico empresarial, se obtuvo la raíz de la problemática existente dentro de la organización, la cual partía de un control de inventarios inadecuado; entre las principales causas se encontraba la falta de planificación y políticas de aprovisionamiento. Ante ello, en el año 2018 se empezó a ejecutar un sistema logístico de planificación para controlar los ingresos de mercadería y dar cuenta de la necesidad real de la empresa, en base a proyecciones de venta y días de inventario esperados.\r\nLa aplicación de esta herramienta supuso un ahorro de 100,000 nuevos soles en el año 2018, y contribuyó con un aumento del 63% de la utilidad neta.",
+  "abstract_en": "The present thesis was developed within a retail technological company that is dedicated to commercialize electronical devices directed to all public in general. Throughout the years, there was a problem involving low inventory rotation, which brought as a consequence a low profit margin and storage cost overruns.\r\nApplying tools of business diagnosis, the main reason of the existing problem within the organization was acknowledged, and this was directly related with inadequate inventory control; among the main causes of this was the lack of planning and policies of provisioning. Before that, in 2018, a logistic planning system was executed, in order to control the incomes of merchandise and be aware of the real needs of the company, which were based on sales forecasts and expected inventory days. \r\nThe applying of this tool brought a saving of 100,000 Nuevos Soles in 2018, and contributed with an increment of 63% of net profit.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Sistema logístico de planificación para mejorar control de inventarios.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión de inventarios",
+  "sector_empresa": "Retail / Comercio",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "tapia_ds.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/5c49fe5a-1193-4aa6-8e81-3d36dd7e5888/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2021-02-25",
+  "archivo_json": "tesis/2019_Tapia_Dextre_19884.json"
+}

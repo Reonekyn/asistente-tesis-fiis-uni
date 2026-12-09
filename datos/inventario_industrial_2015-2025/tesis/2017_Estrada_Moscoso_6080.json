@@ -1,0 +1,49 @@
+{
+  "id": "20.500.14076/6080",
+  "uuid": "11e74d58-79c6-46a3-8d71-f04587c63784",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/6080",
+  "titulo": "Tablero de control de indicadores para la gestión de seguridad de una empresa de inspecciones y certificaciones",
+  "autores": [
+    "Estrada Moscoso, Paul Hernando"
+  ],
+  "anio": 2017,
+  "asesor": {
+    "nombre": "Zárate Otárola, Leónidas Benito",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Tablero de control de operaciones",
+    "Integridad operacional"
+  ],
+  "resumen": "La presente tesis tiene como finalidad implementar un Tablero de Control de Indicadores el cual permitirá mejorar la gestión de seguridad de la empresa SGS del Perú.\r\nConocer la situación actual de la organización y sus procesos permite a las personas responsables usar eficientemente los recursos de la organización y tomar mejores decisiones de manera oportuna. Para la medición de dicha mejora de gestión se enfocará en los cumplimientos de los objetivos estratégicos corporativos a través de monitoreo constante a una serie de variables - algunas ya definidas por la organización a tratar - cuyos valores son uniformes, sencillos y sobre todo confiables.\r\nLos resultados obtenidos en la tesis fueron desarrollados con la metodología Planear, Hacer, Verificar y Actuar (PHVA) de la mejora continua. Teniendo a los indicadores cómo fuente de medición, análisis e implementación de acciones para lograr el cumplimiento de los objetivos estratégicos.\r\nLa implementación del Tablero de Control de Indicadores junto con el análisis y evaluación del Tablero de Control Estratégico y Tablero de Control Operacional permitirá conocer numéricamente la mejora de los objetivos estratégicos de seguridad.\r\nPara el estudio del Tablero de Control y sus efectos en los objetivos estratégicos se formó un equipo de trabajo con el soporte del área de Operational Integrity1.\r\nDicho desarrollo abarca desde el proceso de definición de objetivos estratégicos, objetivos operacionales, arquitectura de los indicadores, implementación del tablero de control de indicadores, seguimiento, control, finalmente observaciones y conclusiones sobre la mejora del tablero de control y sobre los objetivos estratégicos corporativos en la gestión de seguridad en la empresa SGS del Perú.\r\n\r\nPALABRAS CLAVES: Tablero de Control de Indicadores, Tablero de Control Estratégico, Tablero de Control Operacional, Integridad Operacional, PHVA.",
+  "abstract_en": "The purpose of this report is to implement a Indicator Control Board which will improve the security management of the company SGS of Peru.\r\nKnowing the current situation of the organization and its processes allows responsible people to use the resources of the organization efficiently and make better decisions in a timely manner. For the measurement of this management improvement we focus on the fulfillment of corporate strategic objectives through constant monitoring of a series of variables - some already defined by the organization to be treated - whose values are uniform, simple and above all reliable.\r\nThe results obtained in the report were developed using the Planning, Do, Check and Act, PDCA, methodology of continuous improvement. Taking the indicators as a source of measurement, analysis and implementation of actions to achieve the strategic objectives.\r\nThe implementation of the Indicator Control Board, together with the analysis and evaluation of the Strategic Control Board and Operational Control Board, will allow us to know numerically the improvement of strategic security objectives.\r\nFor the study of the Control Board and its effects on the strategic objectives, a working team was formed with the support of the area of Operational Integrity.\r\nThis development includes the definition of strategic objectives, operational objectives, architecture of indicators, implementation of the indicators control board, monitoring, control, finally observations and conclusions on the improvement of the control board and corporate strategic objectives in the security management in the company SGS of Peru.\r\n\r\nKEY WORDS: Indicator Control Board, Strategic Control Board, Operational\r\nControl Board, Operational Integrity, PDCA.",
+  "linea_investigacion": {
+    "linea": "Ciencia tecnológica y medio ambiente",
+    "inferida": true,
+    "confianza": "baja",
+    "justificacion": "Tablero de indicadores para mejorar la gestión de seguridad operacional.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Seguridad y salud ocupacional",
+  "sector_empresa": "Servicios",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "estrada_mp.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/64c0ba65-cb66-4a17-af80-2e4e9ed0ea54/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-11-20",
+  "archivo_json": "tesis/2017_Estrada_Moscoso_6080.json"
+}

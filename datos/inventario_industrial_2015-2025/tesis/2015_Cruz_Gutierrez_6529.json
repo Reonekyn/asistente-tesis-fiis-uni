@@ -1,0 +1,49 @@
+{
+  "id": "20.500.14076/6529",
+  "uuid": "a781d755-57cf-4ec6-aa01-44b93ed9362a",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/6529",
+  "titulo": "Rediseño en proceso en la gestión de compras en una empresa distribuidora de productos de consumo masivo",
+  "autores": [
+    "Cruz Gutiérrez, Benjamin"
+  ],
+  "anio": 2015,
+  "asesor": {
+    "nombre": "Ponce Sánchez, Carlos Fidel",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Informe de suficiencia",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Gestión de procesos",
+    "Empresa distribuidora"
+  ],
+  "resumen": "El presente informe de suficiencia tiene como objetivo mejorar el proceso de gestión de compras mediante el rediseño de procesos para una empresa dedicada a la distribución de productos de consumo masivo. Así mismo, el rediseño de procesos comprende la estandarización de los procesos, el establecimiento de parámetros de gestión y control y su respectiva documentación en un Manual de procesos y procedimientos; para ello se ha adoptado la “Metodología de Diseño Organizacional integrando enfoque a procesos y competencias”. El desarrollo de este trabajo se compone de cuatro capítulos seguido de las conclusiones y recomendaciones. En el primer capítulo se describen los lineamientos de la empresa, se definen la visión y misión, y además, se desarrolla la matriz PODA, análisis del cual se propone el rediseño de procesos como estrategia para minimizar las debilidades y amenazas. En el segundo capítulo, se muestra los conceptos y herramientas bases a utilizar en el presente trabajo. En el tercer capítulo se identifica el problema, se plantea las alternativas de solución, se procede a la selección de una alternativa y se desarrolla la propuesta seleccionada. En el cuarto capítulo, se presenta los resultados de acuerdo a los criterios de evaluación seleccionadas. Como conclusión el rediseño de procesos colabora significativamente con los resultados de la empresa, el cual se puede verificar en el resultado del indicador de gestión y también en el resultado del VAN según el ejemplo mostrado. Y de acuerdo a los resultados, se recomienda considerar el rediseño de procesos para aplicarlo en distintas áreas administrativas tomando en cuenta su respectivo indicador de gestión.",
+  "abstract_en": null,
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Rediseño y estandarización del proceso de gestión de compras.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión de compras",
+  "sector_empresa": "Retail / Comercio",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "cruz_gb.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/284f9bab-10e8-43c4-a333-96247a05a03c/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-11-29",
+  "archivo_json": "tesis/2015_Cruz_Gutierrez_6529.json"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "20.500.14076/5602",
+  "uuid": "fb2c9889-201b-40af-89ed-3b3e24df475c",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/5602",
+  "titulo": "Mejora del proceso de despacho en una empresa comercializadora de geosintéticos aplicando la metodología Lean",
+  "autores": [
+    "Malca Herencia, Leyla Raquel"
+  ],
+  "anio": 2015,
+  "asesor": {
+    "nombre": "Sedano Santiago, Inocente Cirilo",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Informe de suficiencia",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Lean Manufacturing",
+    "Mejora de procesos"
+  ],
+  "resumen": "El presente informe tiene como finalidad mostrar la aplicación de la metodología Lean en el mejoramiento del proceso de despacho en una empresa comercializadora de productos geosintéticos.\r\nLa empresa se dedica a brindar soluciones de ingeniería integrales, comercializa e instala sus productos y está creciendo rápidamente, al crecer de esta manera los procesos que no han sido planificados correctamente, presentan quejas por parte de los clientes, en el tiempo y calidad de atención, generando atrasos en el proceso de despacho incurriendo en gastos adicionales. Para ello la gerencia ha decido mejorar el proceso y así reducir las quejas de los clientes, fidelizarlos y mantener un crecimiento sostenido.\r\nEn este caso los principales problemas eran la falta de formalización del proceso, la mala comunicación entre las personas que interactúan en el proceso, la baja capacitación del personal y los desperdicios que se generaban y que no eran identificados. Con la aplicación de la metodología Lean se logró el mejoramiento del proceso de despacho. Consiguiéndose la reducción de gastos en un 60%, los despachos con retraso en un 75%y el aumento de la satisfacción del cliente.",
+  "abstract_en": null,
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Aplica Lean para mejorar el proceso de despacho.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Lean Manufacturing",
+  "sector_empresa": "Retail / Comercio",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "malca_hl.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/b79e87a4-3a39-4fdd-bbc4-797e1ef5a9e4/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-10-30",
+  "archivo_json": "tesis/2015_Malca_Herencia_5602.json"
+}

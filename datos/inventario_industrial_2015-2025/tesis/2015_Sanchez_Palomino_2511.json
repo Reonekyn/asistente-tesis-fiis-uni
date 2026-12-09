@@ -1,0 +1,53 @@
+{
+  "id": "20.500.14076/2511",
+  "uuid": "8a0db857-f0ef-4105-a35f-aee67d06bf4e",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/2511",
+  "titulo": "Diseño e implementación de una metodología de control de proyectos para la optimización de la toma de decisiones en el área de operaciones en una empresa metal mecánica",
+  "autores": [
+    "Sánchez Palomino, José Omar",
+    "Ulloa Yaulimango, Marco Antonio Gabriel"
+  ],
+  "anio": 2015,
+  "asesor": {
+    "nombre": "Agüero Mauricio, Alfredo Rolando",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Proyecto",
+    "Optimización",
+    "Metalmecánica"
+  ],
+  "resumen": "La investigación realizada abarcó la gestión del alcance, tiempo, costo y recursos empleados en los proyectos de fabricación de las diversas estructuras que desarrolla la empresa metalmecánica.\r\nEsta investigación tiene como base el estudio de los procesos productivos de la empresa en cada etapa de fabricación, culminando con el despacho al cliente de cada proyecto.\r\nEl objeto de estudio de los procesos productivos es la elaboración de indicadores de gestión que permitan conocer en el momento deseado, el estado de los costos, avance de producción, eficiencia, etc... De cada proyecto y su impacto en la acertada toma de decisiones del área, para lograr la eficiente entrega de los proyectos a los clientes, respetando los acuerdos contractuales sin afectar el margen de utilidad de la empresa.\r\nDe acuerdo con lo indicado, se logró cuantificar las cantidades de acero producidas por cada hora hombre y hora máquina. Estos índices se utilizaron en la planificación del volumen de producción mensual, teniendo en cuenta el tipo de estructura a fabricar y el tipo de maquinaria a emplear.\r\nComo objetivo principal se logró reducir gradual y significativamente los costos de producción, teniendo como referencia al estándar mensual, 1.50 $/Kg. Se observó el impacto de esta disminución en la reducción proporcional del Costo Real, respecto del Costo Presupuestado Mensual del área de Operaciones. Se controló el cumplimiento de plazos de entregas de proyectos y se mejoró la productividad del área.\r\nA partir de esta investigación se implementó la metodología de control de proyectos por proceso, para el área de Operaciones de la Empresa Metalmecánica.",
+  "abstract_en": "The conducted research covered the management of scope, time, cost and resources used in manufacturing projects of diverse structures that the metal-mechanics company develops.\r\nThis investigation has its foundations on the study of company’s production processes at each stage of manufacture; the investigations, culminates in the\r\nCustomer office of each project.\r\nThe object of study of the production processes is the development of management indicators that allow to know, at a desired time, the state costs, production advances, efficiency, etc... Of each project and its impact on the\r\naccurate decision take of the area, to achieve efficient delivery of projects to the clients, respecting the contractual arrangements without affecting the profit margin of the company.\r\nAccording to what has been exposed, the quantity of steel produced by each human-hour and machine-hour was obtained. These indicators were used in the planifying of the volume of monthly production. This was achieved taking\r\nin consideration the type of structure that will be developed and the type of machinery that will be employed.\r\nAs the main objective, it was possible to reduce gradually and significantly the production costs. The monthly standard was taken into account, 1.50 $/Kg. The impact of the reducing was observed in the proportional lowering\r\nof the Real Cost, comparing to the Monthly planned Cost that comes from the Operations area.\r\nWith the use of this investigation the methodology of control of projects by each process was implemented, for the area of Operations from the metalmechanics company.",
+  "linea_investigacion": {
+    "linea": "Emprendimiento e innovación, producción, competitividad y desarrollo empresarial",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Metodología de control de alcance, tiempo y costo de proyectos de fabricación.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión de proyectos",
+  "sector_empresa": "Metalmecánica",
+  "acceso": "abierto",
+  "pdf": {
+    "nombre": "sanchez_pj.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/a1f546d8-e93b-4762-97c6-8ef4a5fe8e4c/content",
+    "descargable_sin_login": true
+  },
+  "otros_archivos": [
+    "carta_de_autorización.pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-03-16",
+  "archivo_json": "tesis/2015_Sanchez_Palomino_2511.json"
+}

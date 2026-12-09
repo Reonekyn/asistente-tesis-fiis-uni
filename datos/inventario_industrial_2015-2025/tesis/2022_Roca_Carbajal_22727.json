@@ -1,0 +1,58 @@
+{
+  "id": "20.500.14076/22727",
+  "uuid": "3b55bdde-2ec7-41c5-b9e8-b0b72120016b",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/22727",
+  "titulo": "Planeamiento estratégico para la mejora en la productividad en una empresa del servicio de exploración minera",
+  "autores": [
+    "Roca Carbajal, Nun Esteban"
+  ],
+  "anio": 2022,
+  "asesor": {
+    "nombre": "Zárate Otárola, Leónidas Benito",
+    "orcid": "https://orcid.org/0000-0003-0961-2196"
+  },
+  "jurados": [
+    "Flores Bashi, Carlos Antonio",
+    "Ponce Sánchez, Carlos Fidel"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Planeamiento estratégico",
+    "Productividad",
+    "Estratégias"
+  ],
+  "resumen": "El objetivo del presente trabajo es el desarrollo de un plan estratégico que le permita a la empresa el incremento de su productividad con la aplicación de las estrategias desarrolladas. Esta propuesta está compuesta primero por el diagnóstico de la situación actual, luego se generan y se evalúan las estrategias a desarrollar, para finalizar se plantea las tácticas y acciones operativas que se deben ejecutar, así como también los indicadores y métodos para controlar el cumplimiento del plan estratégico.",
+  "abstract_en": "The objective of this work is the development of a strategic plan that allows the company to increase its productivity with the application of the developed strategies. This proposal is composed first of the diagnosis of the current situation, then the strategies to be developed are generated and evaluated, finally the tactics and operational actions that must be executed are proposed, as well as the indicators and methods to control compliance with the Strategic plan.",
+  "linea_investigacion": {
+    "linea": "Emprendimiento e innovación, producción, competitividad y desarrollo empresarial",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Planeamiento estratégico para mejorar productividad empresarial.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Planeamiento estratégico",
+  "sector_empresa": "Minería",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "roca_cn.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/01955aeb-986d-489a-b686-3949d0ee88e8/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": [
+    "roca_cn(acta).pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2022-09-19",
+  "archivo_json": "tesis/2022_Roca_Carbajal_22727.json"
+}

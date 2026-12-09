@@ -1,0 +1,58 @@
+{
+  "id": "20.500.14076/25257",
+  "uuid": "dc1212c7-3dee-4c12-8e14-8385890227a0",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/25257",
+  "titulo": "Aplicación de la gestión por procesos para el cumplimiento de los objetivos institucionales en una entidad pública - 2021",
+  "autores": [
+    "Alvarado Yaulilahua, William Richard"
+  ],
+  "anio": 2023,
+  "asesor": {
+    "nombre": "Flores Cisneros, Ernesto Robinson",
+    "orcid": "https://orcid.org/0000-0001-5593-9216"
+  },
+  "jurados": [
+    "Morillo Rojas, Daniel",
+    "Caicedo Bustamante, Víctor Antonio"
+  ],
+  "tipo_trabajo": "Trabajo de suficiencia profesional",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Modelo de gestión por procesos",
+    "Administración pública",
+    "entidad pública"
+  ],
+  "resumen": "Este trabajo de suficiencia aborda la implementación de la gestión por procesos en una entidad pública, el cual busca un cambio de enfoque, de lo funcional al enfoque por procesos. \r\nEl objetivo principal del trabajo consiste en describir las acciones realizadas en la entidad para alcanzar la implementación de la gestión por procesos, en el marco entidades de la Administración pública.\r\nEl presente trabajo consta de siete capítulos, en este se trata el marco normativo que conlleva a la implementación de la gestión por procesos en entidades de la Administración Pública (capítulo II), la organización de la entidad (capítulo III), el diagnóstico situacional de la entidad pública en el contexto de la gestión por procesos (capítulo IV), las acciones que se siguieron para la implementación de la gestión por procesos (capítulo V), el desarrollo de las acciones de implementación de la gestión por procesos en la entidad pública (capítulo VI) y la medición y análisis del de los procesos en función a los indicadores de desempeño (capítulo VII).",
+  "abstract_en": "This sufficiency project addresses the implementation of process management in a public entity, which seeks a change of approach, from a functional to a process-based approach. \r\nThe main objective of this project is to describe the actions carried out in the entity to achieve the implementation of process management in a public entity, within the framework of the “Implementation of Process Management in Public Administration entities” Technical standard.\r\n\r\nIt consists of seven chapters. This chapter covers the regulatory framework that leads to the implementation of process management in Public Administration entities (chapter II), the organization of the entity (chapter III), the situational diagnosis of the public entity in the context of process management (chapter IV), the actions taken for the implementation of process management (chapter V), the development of the actions taken for the implementation of process management in a public entity ( chapter VI) and the measurement and analysis of processes based on performance indicators (chapter VII).",
+  "linea_investigacion": {
+    "linea": "Emprendimiento e innovación, producción, competitividad y desarrollo empresarial",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Gestión por procesos para cumplir objetivos institucionales públicos.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión por procesos",
+  "sector_empresa": "Sector público",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "alvarado_yw.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/4b4c2786-2f61-4230-b410-5f0f8bf87613/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": [
+    "alvarado_yw(acta).pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2023-07-03",
+  "archivo_json": "tesis/2023_Alvarado_Yaulilahua_25257.json"
+}

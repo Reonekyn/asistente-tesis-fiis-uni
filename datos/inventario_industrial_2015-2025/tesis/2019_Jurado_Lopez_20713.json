@@ -1,0 +1,55 @@
+{
+  "id": "20.500.14076/20713",
+  "uuid": "56e1193a-78bc-45b2-81be-5a308b41a10d",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/20713",
+  "titulo": "Aplicación de inteligencia de negocios para mejorar la eficacia de las valorizaciones en una empresa de perforación para minería",
+  "autores": [
+    "Jurado López, Gilde Luis"
+  ],
+  "anio": 2019,
+  "asesor": {
+    "nombre": "Sotelo Villena, Juan Carlos",
+    "orcid": "https://orcid.org/0000-0003-1449-6505"
+  },
+  "jurados": [
+    "Valencia Napán, Adolfo Eleazar"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Inteligencia de negocios",
+    "Valorizaciones",
+    "Toma de decisiones"
+  ],
+  "resumen": "La inteligencia de negocios es un factor clave y estratégico para la organización ya que provee a los tomadores de decisiones de información oportuna y confiable para responder a las situaciones que puedan presentarse en la empresa como son la entrada a nuevos mercados, el análisis de costos, la rentabilidad de una línea de productos, etc.\r\nLa problemática de la empresa, es contar con tiempos lentos en el cálculo de las valorizaciones, dejar de cobrar dinero, por falta de orden y confusiones al momento de revisar las partidas de los contratos.\r\nEs por eso que la empresa se plantea el objetivo de resolver estos problemas y solucionar algunos más, como tomar decisiones más agiles y dinámicas.\r\nSe presenta a la compañía, los servicios que brindan, principales clientes, su misión y visión en el mercado.\r\nSe detalla la información necesaria junto con las medidas a realizar para la aplicación de la alternativa de solución, la inteligencia de negocios, la forma como se configura la herramienta y los cuadros de control, realizando la capacitación del personal tanto a los operativos como a los stakeholders.",
+  "abstract_en": "Intelligence is a key and strategic factor for the organization as it provides decision makers with timely and reliable information to respond to situations that may arise in the company, such as entering new markets, cost analysis, profitability of a product line, etc.\r\nThe problematic of the company, is to count on slow times in the calculation of the valuations, to stop charging money in the appraisals, for lack of order and confusion when reviewing the items of the contracts.\r\nThat is why the company has the objective of solving these problems and solving some more, such as making more agile and dynamic decisions.\r\nThe company is presented, the services they provide, the main clients, their mission and vision in the market.\r\nThe necessary information is detailed together with the measures to be carried out for the application of the solution alternative, business intelligence, the way the tool is configured and the control panels, performing the training of the staff, both the operatives and the stakeholders.",
+  "linea_investigacion": {
+    "linea": "Sistemas de información",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Inteligencia de negocios para mejorar eficacia de valorizaciones.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Inteligencia de negocios",
+  "sector_empresa": "Minería",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "jurado_lg.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/a3fa0c6c-1bf3-4251-8569-13364a903dd9/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2021-07-20",
+  "archivo_json": "tesis/2019_Jurado_Lopez_20713.json"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "20.500.14076/24525",
+  "uuid": "d74a9a92-6d8b-44f6-9820-f9785fe74a0b",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/24525",
+  "titulo": "Aplicación de una metodología de gestión de riesgos para disminuir los incidentes en el proceso de acarreo en la empresa minera de cielo abierto",
+  "autores": [
+    "Cantorin Gonzales, Evelyn Rubila"
+  ],
+  "anio": 2022,
+  "asesor": {
+    "nombre": "Valdivia Camacho, Gloria Esther",
+    "orcid": "https://orcid.org/0000-0003-4997-2452"
+  },
+  "jurados": [
+    "Flores Cisneros, Ernesto Robinson",
+    "Cruz Figueroa, Guillermo Roldán"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Gestión de riesgos",
+    "Proceso de acarreo de mineral",
+    "Gestión de riesgos ECAN"
+  ],
+  "resumen": "El presente trabajo de investigación aborda la aplicación de la metodología de Gestión de Riesgos ECAN en el proceso de acarreo de mineral en una empresa minera a tajo abierto. En ese sentido, durante el desarrollo se establecen pautas que hacen de la gestión de riesgos un proceso estructurado y sistemático, además se define la estructura organizacional para un adecuado gobierno del riesgo.  \r\nLa metodología, los parámetros y herramientas que se emplean en la identificación, análisis, evaluación, monitoreo, revisión y control de riesgos, así como en la comunicación, tiene por objetivo disminuir los impactos frente a un evento de alto potencial, además asegurar el desarrollo de controles preventivos y mitigantes frente a la materialización de los Riesgos Críticos. \r\nSe considera la presente metodología como una herramienta estándar para la gestión de riesgos en la organización y se utilizará en los procesos de alto riesgo, por ello se establece la asignación como dueño de riesgo a un líder de cada Gerencia a fin de que el cumplimiento de inspecciones y porcentaje de observaciones positivas sean constantes y favorables en el tiempo, además se asignen recursos económicos para el desarrollo de controles de mayor complejidad.  \r\nAl final del presente trabajo se propondrá soluciones y recomendaciones a fin de que la Metodología propuesta sea sostenible en el tiempo.",
+  "abstract_en": "This research work addresses the implementation of the ECAN Risk Management methodology in the mineral extraction process in an open pit mining company. In this sense, during the development, guidelines are established that make risk management a structured and systematic process, in addition, the organizational structure for adequate risk governance is defined. \r\nThe methodology, parameters and tools used in the identification, analysis, evaluation, monitoring, review, and control of risks, as well as in communication, have the objective of reducing the impacts of a high-potential event, as well as ensuring the development of preventive and mitigating controls against the materialization of Critical Risks. \r\nTaking into consideration the main purpose, this methodology is considered as a standard tool for risk management in the organization and is used in high-risk processes, for this reason the printer is established as risk owner to a leader of each Management. so that inspection compliance and the percentage of positive observations are constant and favorable over time, economic resources are also allocated for the development of more complex controls. \r\nAt the end of this work, solutions and recommendations will be proposed so that the proposed Methodology is sustainable over time.",
+  "linea_investigacion": {
+    "linea": "Ciencia tecnológica y medio ambiente",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Gestión de riesgos para reducir incidentes de seguridad en acarreo.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Seguridad y salud ocupacional",
+  "sector_empresa": "Minería",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "cantorin_ge.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/452963df-fd0f-42d7-92fb-115331529a78/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": [
+    "cantorin_ge(acta).pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2023-05-04",
+  "archivo_json": "tesis/2022_Cantorin_Gonzales_24525.json"
+}

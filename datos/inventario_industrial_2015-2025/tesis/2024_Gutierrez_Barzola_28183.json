@@ -1,0 +1,62 @@
+{
+  "id": "20.500.14076/28183",
+  "uuid": "1c1b17fa-e431-4799-bf32-c1299b681345",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/28183",
+  "titulo": "Implementación de un modelo de la planificación de la demanda para mejorar la gestión de inventarios de una empresa de telas plastificadas",
+  "autores": [
+    "Gutiérrez Barzola, Vidal Eduardo"
+  ],
+  "anio": 2024,
+  "asesor": {
+    "nombre": "Flores Bashi, Carlos Antonio",
+    "orcid": "https://orcid.org/0000-0002-9304-885X"
+  },
+  "jurados": [
+    "Huamaní Huamaní, Gloría Teresita",
+    "Rojas Mendoza, Doris Fanny"
+  ],
+  "tipo_trabajo": "Trabajo de suficiencia profesional",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Modelos de pronósticos",
+    "Inventarios",
+    "Pronósticos de la demanda",
+    "Errores de pronósticos",
+    "Planificación de compras"
+  ],
+  "resumen": "El presente trabajo aborda el problema respecto a la planificación de la demanda, el uso de los pronósticos, el planeamiento de las compras y su impacto sobre la gestión de inventarios de los productos.\r\nHoy en día, las cadenas de suministros globales basan su éxito en la disponibilidad, flexibilidad y rapidez de los inventarios hacia sus clientes, siendo la planificación de la demanda, punto clave para obtener tal éxito.\r\nLa solución planteada a la problemática identificada es implementar el uso de pronósticos mediante modelos matemáticos para pronosticar la demanda y con ello mejorar los parámetros en el planeamiento de compras.\r\nLos resultados se reflejan en la mejora de la confiabilidad del pronóstico de ventas, la reducción de los inventarios de productos de lento movimiento, el aumento en la disponibilidad del inventario de productos estratégicos, todo ello conlleva a mejorar el nivel de servicio hacia los clientes.",
+  "abstract_en": "This paper addresses the problem regarding demand planning, the use of forecasts, purchase planning and its impact on product inventory management.\r\nToday, global supply chains base their success on the availability, flexibility and speed of inventories to their customers, with demand planning being a key point to achieve such success.\r\nThe proposed solution to the problem identified is to implement the use of forecasts through mathematical models to forecast demand and thereby improve the parameters in purchasing planning.\r\nThe results are reflected in the improvement of the reliability of the sales forecast, the reduction of the inventories of slow-moving products, the increase in the availability of the inventory of strategic products, all of which leads to an improvement in the level of service to customers.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Planificación de demanda para mejorar gestión de inventarios.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión de inventarios",
+  "sector_empresa": "Manufactura",
+  "acceso": "abierto",
+  "pdf": {
+    "nombre": "gutierrez_bv.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/2ce982ba-7a72-4d95-937f-5a62825fb968/content",
+    "descargable_sin_login": true
+  },
+  "otros_archivos": [
+    "gutierrez_bv(acta).pdf",
+    "informe_de_similitud.pdf",
+    "carta_de_autorización.pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2025-06-10",
+  "archivo_json": "tesis/2024_Gutierrez_Barzola_28183.json"
+}

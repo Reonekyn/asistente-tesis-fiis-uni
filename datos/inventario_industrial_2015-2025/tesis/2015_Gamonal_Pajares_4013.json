@@ -1,0 +1,49 @@
+{
+  "id": "20.500.14076/4013",
+  "uuid": "c571dd1a-95a7-4b4b-8dd4-b6668111a747",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/4013",
+  "titulo": "Diseño de un modelo de optimización para la asignación de docentes del nivel secundario de la educación básica regular en las Instituciones Educativas Estatales Peruanas",
+  "autores": [
+    "Gamonal Pajares, Oscar Pablo"
+  ],
+  "anio": 2015,
+  "asesor": {
+    "nombre": "Zuloaga Rotta, Luis Alberto",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Docentes",
+    "Diseño de selección"
+  ],
+  "resumen": "Durante cada periodo lectivo del año escolar se llevan a cabo distintas actividades con el objetivo de organizar el funcionamiento de las instituciones educativas a nivel nacional, una actividad muy importante que permite organizar los servicios educativos que cada institución educativa brinda es la elaboración del “Cuadro de Distribución de Horas de Clase”, el cual es un requisito especificado en la “Directiva de Elaboración y Aprobación del Cuadro de Distribución de Horas de Clase” que cada año emite el Ministerio de Educación.\r\nEl Cuadro de Distribución de Horas de Clase tiene como objetivo principal distribuir las horas de clase a los docentes nombrados, es decir el total de horas de clase semanales que la institución educativa debe brindar a los estudiantes, en base a la especialidad de cada docente, así como determinar las plazas docentes requeridas, los docentes excedentes y las horas faltantes para poder llegar a cubrir el total de horas de clase de cada institución educativa.\r\nEl Cuadro de Distribución de Horas de Clase se utiliza en el nivel secundario de la Educación Básica Regular y en el ciclo avanzado de la Educación Básica Alternativa (en los niveles inicial y primario se asigna un docente a  cada sección, motivo por el cual no aplica la distribución de horas de clase), por lo que es necesario desarrollar una herramienta que permita determinar el Cuadro de Distribución de Horas de Clase para llevar a cabo el servicio educativo, esta herramienta debe tener la capacidad de planificar - en el periodo lectivo actual - los recursos necesarios para brindar los servicios educativos del siguiente año, de tal forma que no solamente se determinen las horas asignadas a cada docente sino que a partir de la proyección de alumnos matriculados sea posible determinar los recursos humanos necesarios para poder atender a los estudiantes en forma anticipada.",
+  "abstract_en": "During each semester of the school year are carried out various activities with the aim of organizing the operation of educational institutions nationally, a very important activity to organize educational services each school offers is the development of \" Distribution Table of class hours \", which is a requirement specified in the\" Policy Development and Approval of Distribution of Hours Table Class \"every year issued by the Ministry of Education.\r\nTable of Distribution of class hours main objective is distributing school hours the appointed teachers, ie the total hours of class per week that the school must provide students, based on the specialty of each teacher, and to determine the required teaching vacancies, surplus teachers and the missing hours to get to cover the total hours of class each school.\r\nTable of Distribution of class hours is used at the secondary level of Basic Education and the advanced cycle of Alternative Basic Education (in the initial and primary levels a teacher to each section is assigned, why not apply the distribution of class hours), so it is necessary to develop a tool to determine the switchboard of class hours to carry out the educational service, this tool should have the ability to plan - in the current academic year - the resources needed to provide educational services the following year, so that not only determine the hours assigned to each teacher but from the enrollment projection possible to determine the necessary human resources to serve students in early.\r\n\r\nKey Words: Basic Regular Education, Curriculum Area, Curriculum, Splitting Rule Sections, Educational Institution, Distribution Table Class Hours.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "baja",
+    "justificacion": "Modelo de optimización para asignar docentes; investigación de operaciones aplicada.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Optimización / Investigación de operaciones",
+  "sector_empresa": "Educación",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "gamonal_po.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/345dd3b2-ed6f-406d-bebe-3ac21387a864/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-08-01",
+  "archivo_json": "tesis/2015_Gamonal_Pajares_4013.json"
+}

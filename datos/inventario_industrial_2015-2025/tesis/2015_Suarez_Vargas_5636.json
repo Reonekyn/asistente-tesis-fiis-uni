@@ -1,0 +1,49 @@
+{
+  "id": "20.500.14076/5636",
+  "uuid": "c15759a8-33da-4c5a-8fb9-e1f07375801d",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/5636",
+  "titulo": "Telemedición para reducir las pérdidas de energía eléctrica por hurto",
+  "autores": [
+    "Suárez Vargas, Wilber"
+  ],
+  "anio": 2015,
+  "asesor": {
+    "nombre": "Hiromoto Hiromoto, Felipe Tsutomu",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Informe de competencia profesional",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Telemedición",
+    "Suministros eléctricos"
+  ],
+  "resumen": "Las tarifas eléctricas tienen como uno de sus componentes el factor de pérdidas de energía, es decir que todos los usuarios pagan en sus recibos parte de la energía que pierden las empresas de distribución eléctrica principalmente por hurto. En este sentido, la energía que no se llega a facturar afecta directamente a las utilidades de las empresas concesionarias y a los clientes honestos que pagan parte de la energía que roban los deshonestos. En la medida que todas las empresas concesionarias de distribución eléctrica en el Perú, que en su mayoría son del estado, tengan niveles de pérdidas bajos, el ente regulador Osinergmin Gart dejará de considerar este componente en las tarifas.\r\nLa experiencia ha demostrado que los métodos convencionales de detección de hurto ya no dan los resultados esperados cuando las empresas tienen niveles de pérdidas por debajo del 12%, en esta etapa se hace necesario implementar los procesos de focalización a niveles de subestaciones de transmisión, alimentadores y subestaciones de distribución. Con esta medida se logra tener los balances de energía para pequeñas zonas geográficas, incrementando de esta manera la efectividad de las inspecciones por hurto, logrando descubrir hurtos sofisticados y reduciendo el indicador de pérdidas a valores menores al 9%. Cuando las empresas llegan a ese nivel, es necesario implementar proyectos especiales para cada zona en particular.\r\nEn este sentido, el informe desarrolla la telemedición con reforma de redes aplicado a zonas inaccesibles a la empresa concesionaria por su alta peligrosidad, donde las pérdidas de energía por hurto superan el 70%. Este nuevo sistema de telemedición incorpora tecnología de punta que hace que los moradores de estos barrios no puedan acceder a la red matriz, ni a los cables de acometida, ni la las cajas concentradoras para efectuar manipulaciones. De producirse cualquier apertura en las cajas o que el cable de acometida sea picado, se activa los sensores cortando automáticamente la energía eléctrica. La empresa concesionaria puede tomar la lectura de los medidores vía remota desde su base las veces que crea conveniente, a su vez puede efectuar los balances de energía para ver si su sistema está siendo vulnerado y actuar inmediatamente. Ante la falta de pago, también puede cortar y reconectar los suministros de energía desde sus oficinas, logrando de esta manera ahorros operativos.\r\nEl análisis financiero demuestra que es rentable implementar este tipo de soluciones y que fácilmente se podría adaptar a otras zonas geográficas del país.",
+  "abstract_en": null,
+  "linea_investigacion": {
+    "linea": "Ciencia tecnológica y medio ambiente",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Tecnología de telemedición para reducir pérdidas de energía eléctrica por hurto.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Telemedición",
+  "sector_empresa": "Energía",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "suarez_vw.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/9d24ea9c-46bf-44c6-9ed4-061bd2cd50db/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-10-31",
+  "archivo_json": "tesis/2015_Suarez_Vargas_5636.json"
+}

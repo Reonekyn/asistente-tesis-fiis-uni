@@ -1,0 +1,57 @@
+{
+  "id": "20.500.14076/13262",
+  "uuid": "e1d8d5e9-4e25-49a9-975a-7fcd54475e65",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/13262",
+  "titulo": "Desarrollo de algoritmos de pronóstico de demanda y planificación de compras para reducir excedentes y faltantes en la gestión de Stocks de un RETAIL farmacéutico",
+  "autores": [
+    "Chau De la Cruz, Fernando Martín",
+    "Montero Lulli, Carlos Leandro"
+  ],
+  "anio": 2018,
+  "asesor": {
+    "nombre": "Sotelo Villena, Juan Carlos",
+    "orcid": "https://orcid.org/0000-0003-1449-6505"
+  },
+  "jurados": [
+    "Rojas Mendoza, Doris Fanny",
+    "Morillo Rojas, Daniel"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Control de inventarios",
+    "Demanda (Teoría económica)",
+    "Desarrollo de algoritmos"
+  ],
+  "resumen": "El presente trabajo analiza la problemática identificada en torno a los procesos de pronóstico de demanda y planificación de compras de productos.\r\nEl éxito de las mejores empresas de Retail radica en ser capaces de reaccionar rápidamente a las necesidades del mercado contando con el producto correcto, en las cantidades adecuadas y en el momento requerido.\r\nLa solución planteada permite determinar niveles de inventario cercanos al óptimo para la gran diversidad de productos que se comercializan, a partir del análisis de la demanda mediante un pronóstico certero y la planificación de las compras a partir de las características del proveedor.\r\nLas principales mejoras se dieron en la confiabilidad del planeamiento, mediante pronósticos acertados, contribuyendo a la reducción considerable de los niveles de inventario en el Centro de Distribución y disminución de las roturas de stock de productos estratégicos\r\nPalabras Clave: gestión de inventarios, pronóstico de la demanda, planificación de las compras, métodos de pronóstico, análisis de series de tiempo.",
+  "abstract_en": "This paper analyzes the problems identified around the processes of demand forecasting and product purchasing planning.\r\nThe success of the best Retail companies lies in being able to react quickly to market needs with the right product, in the right quantities and at the required time.\r\nThe proposed solution allows to determine inventory levels close to the optimum for the great diversity of products that are marketed, based on the analysis of the demand through an accurate forecast and the planning of purchases based on the characteristics of the supplier.\r\nThe main improvements were in the reliability of the planning, through accurate forecasts, contributing to the considerable reduction of inventory levels in the Distribution Center and decrease in stock breakages of strategic products.\r\nKeywords: inventory management, demand forecasting, purchasing planning, forecasting methods, time series analysis.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Pronóstico de demanda y planificación de compras para gestionar stocks.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión de inventarios",
+  "sector_empresa": "Retail / Comercio",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "chau_df.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/ca889a5d-31ab-40cc-a00e-08359af6948f/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2018-08-24",
+  "archivo_json": "tesis/2018_Chau_De_la_Cruz_13262.json"
+}

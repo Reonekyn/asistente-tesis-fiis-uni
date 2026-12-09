@@ -1,0 +1,50 @@
+{
+  "id": "20.500.14076/3542",
+  "uuid": "8be1a0ff-7996-4acb-91c1-8dbc97064adc",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/3542",
+  "titulo": "Reformulación e implementación del sistema integrado de gestión ISO 9001, ISO 14001 y OHSAS 18001 en una empresa comercial",
+  "autores": [
+    "Pérez Forero, Gustavo José"
+  ],
+  "anio": 2015,
+  "asesor": {
+    "nombre": "Krajnik Stulin, Franco Luciano",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Informe de competencia profesional",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Normas ISO",
+    "Sistema integrado",
+    "Seguridad industrial"
+  ],
+  "resumen": "En el capítulo I se resume la historia de la empresa desde su creación en el año 1989 pasando por la certificación en la norma ISO 9001:2000 en el año 2002 y el paso a sistema integrado de gestión Trinorma en el año 2005 para finalmente llegar a la recertificación en el año 2011 con lo que se dio inicio a la reformulación de todo el SIG.\r\nEl capítulo II resume todo el marco teórico que sustenta la reformulación del Sistema Integrado de Gestión presentado en este informe.\r\nEl Capítulo III describe los problemas con los que contaba el SIG antes de su reestructuración casi total. A pesar de cumplir con lo mínimo necesario para estar certificado, tenía defectos tales como procedimientos e instructivos que no indicaban claramente las responsabilidades de cada actividad de los procesos documentados, el alcance del sistema no incluía a todas las áreas tales como Finanzas, Créditos, entre otros.\r\nEl capítulo IV describe todos los cambios que se implementaron y que permitieron darle la forma que debía tener el SIG: Objetivos y metas claros; con indicadores, Programas de Medio ambiente, Seguridad y Salud Ocupacional, Controles Operacionales más eficientes, Documentos con una estructura que define las responsabilidades sobre cada actividad de cada proceso y la relación entre los mismos cuando se requiera.\r\nEn el capítulo V se detallan las conclusiones de la reformulación planteada e implementada junto con las recomendaciones para el mantenimiento y mejora de un SIG basadas en la experiencia adquirida durante todo el tiempo utilizado para esta nueva implementación.",
+  "abstract_en": null,
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Reformula el sistema integrado de gestión ISO 9001, 14001 y OHSAS 18001.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Sistema integrado de gestión",
+  "sector_empresa": "Retail / Comercio",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "perez_fg.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/e1cdc9fe-2d64-4843-9841-2011790a8b50/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-06-28",
+  "archivo_json": "tesis/2015_Perez_Forero_3542.json"
+}

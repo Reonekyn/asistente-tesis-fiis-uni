@@ -1,0 +1,61 @@
+{
+  "id": "20.500.14076/21894",
+  "uuid": "37832f01-fb3f-465b-808e-0722c5074f8d",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/21894",
+  "titulo": "Implementación del método de las 5S en la gestión documental del archivo de una entidad pública",
+  "autores": [
+    "Loli Romero, Mariana"
+  ],
+  "anio": 2020,
+  "asesor": {
+    "nombre": "Krajnik Stulin, Franco Luciano",
+    "orcid": "https://orcid.org/0000-0003-3378-9370"
+  },
+  "jurados": [
+    "Tarazona Ponte, Santiago",
+    "Rojas Mendoza, Doris Fanny"
+  ],
+  "tipo_trabajo": "Trabajo de suficiencia profesional",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Gestión de archivo",
+    "Eficacia",
+    "Mejora continua",
+    "Eficiencia",
+    "Método de las 5S",
+    "Servicio archivístico"
+  ],
+  "resumen": "El presente trabajo se desarrolló con la finalidad de demostrar los beneficios de la implementación del método de las 5S en la gestión del archivo de una entidad pública. Dicha herramienta de gestión de calidad que tiene como base cinco principios básicos: Selección, Orden, Limpieza, Estandarización y Disciplina, centrados en la organización y una transformación de filosofía de vida a través de cambios de hábito en las personas pasando de una cultura individualista hacia una cultura en colectividad, tanto en el aspecto laboral como en su vida diaria. \r\nEl estudio se llevó a cabo durante 3 años, durante los cuales se realizaron diagnósticos de las tareas realizadas por la implementación del método de las 5S, con sus respectivas valoraciones, monitoreos y evaluaciones, para finalmente realizar el análisis de resultados. \r\nLos resultados obtenidos demuestran, mediante indicadores de estándar de desempeño e indicadores de gestión de archivo, que la adecuada implementación del Método de las 5S logró una reducción de tiempos de búsqueda y de personal, así como el aumento de la eficacia de la gestión de archivo en los aspectos productivos, técnicos, de personal y de servicio.\r\nPor lo tanto, se concluye que la implementación del método de las 5S logró impactar de forma positiva en la gestión del archivo, estableciendo una base consistente y sostenible para el desarrollo de una mejora continua.",
+  "abstract_en": "The present work was developed in order to demonstrate the benefits of implementing the 5S Method in the management of a public entity’s archive. This quality management tool is based on five basic principles: Selection, Order, Cleaning, Standardization, and Discipline, focused on the organization and a life’s philosophy transformation through the change of people habits moving from an individualistic culture to a culture in collectivity, not only at work but also in their daily life. \r\nThe study was carried out for 3 years, during which diagnoses were made of the tasks performed by the implementation of the 5S Method, with their respective assessments, monitoring, and evaluations, to finally perform the analysis of results. \r\nThe obtained results demonstrate, through performance standard indicators and archive management indicators, that the proper implementation of the 5S Method achieved a reduction in search times and personnel, as well as increasing the efficiency of archiving management in the production, technical, personnel, and service aspects. \r\nTherefore, it is concluded that the implementation of the 5S method managed to have a positive impact on the archive’s management, establishing a consistent and sustainable basis for the development of continuous improvement.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Aplicación de 5S, herramienta de mejora, en gestión documental de archivo.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "5S",
+  "sector_empresa": "Sector público",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "loli_rm.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/b988a85b-07a1-4b49-b06f-d8bbec20351c/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": [
+    "loli_rm(acta).pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2022-04-25",
+  "archivo_json": "tesis/2020_Loli_Romero_21894.json"
+}

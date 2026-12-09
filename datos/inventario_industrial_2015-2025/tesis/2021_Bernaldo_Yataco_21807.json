@@ -1,0 +1,60 @@
+{
+  "id": "20.500.14076/21807",
+  "uuid": "6de1f9ca-d571-49d6-bd44-895f5efec1f5",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/21807",
+  "titulo": "Diseño de un modelo de gestión de operaciones para mejorar la competitividad en una MYPE de enseres domésticos",
+  "autores": [
+    "Bernaldo Yataco, Ronald Anthony"
+  ],
+  "anio": 2021,
+  "asesor": {
+    "nombre": "Zárate Otárola, Leónidas Benito",
+    "orcid": "https://orcid.org/0000-0003-0961-2196"
+  },
+  "jurados": [
+    "Acuña Pinaud, Leoncio Luis",
+    "Morillo Rojas, Daniel"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Gestión de operaciones",
+    "Enseres domésticos",
+    "Competitividad",
+    "Productividad",
+    "Estrategia"
+  ],
+  "resumen": "La Encuesta Nacional de Empresas, del 2015, confirmó que más del 99% de empresas en el Perú son Mype, contribuyendo la tasa más alta de empleabilidad. Sin embargo, este segmento solo aporta el 23.5% del PBI, debido a sus bajos niveles de productividad y competitividad; por ende, es indispensable diseñar modelos que sirvan de guía a los pequeños empresarios con el objetivo de incrementar la competitividad y ser sostenibles, contribuyendo así al desarrollo de la nación. \r\nLa presente tesis plantea un modelo de gestión de operaciones, basado en la gestión estratégica, operativa y de calidad, aplicado en una Mype dedicada a la fabricación y comercialización de enseres domésticos. El objetivo de esta investigación es analizar la gestión operativa actual de la empresa mediante un diagnóstico global de todas sus actividades, luego, se diseñó un modelo conceptual acorde a la empresa que permita, mediante su implementación, una administración holística de sus operaciones. \r\nLa implementación del modelo en la Mype a nivel económico es factible y rentable, evaluado a cinco años. Se logró una sinergia de las actividades productivas, logísticas, comerciales, administrativas y de control de la calidad que mejoraron la competitividad a través de un aumento de la productividad y rentabilidad, y en la disminución de los desperdicios.",
+  "abstract_en": "The National Survey of Companies of 2015 confirmed that more than 99% of companies of Peru are MSEs, contributing the highest rate of employability. However, this segment only contribute 23.5% of GDP, due to its low levels of productivity and competitiveness; Therefore, it is essential to design models that serve as a guide for small entrepreneurs with the objective of increasing competitiveness and being sustainable, thus contributing to the development of the nation. \r\nThis thesis proposes an operations management model, based on strategic, operational and quality management, applied in a MSE dedicated to the manufacture and sale of household goods. The objective of this research is to analyze the current operational management of the company through a global diagnosis of all its activities, then a conceptual model was designed according to the company that allows, through its implementation, a holistic administration of its operations. \r\nThe implementation of the model in the Mype, at an economic level, is feasible and profitable, evaluated at five years. A synergy of productive, logistical, commercial, administrative and quality control activities was achieved, which improved competitiveness through increased productivity and profitability, and decreased waste.",
+  "linea_investigacion": {
+    "linea": "Emprendimiento e innovación, producción, competitividad y desarrollo empresarial",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Modelo de gestión de operaciones orientado a competitividad de MYPE.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión de operaciones",
+  "sector_empresa": "Manufactura",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "bernaldo_yr.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/74aa3d24-e609-44d5-befa-2cbb24e18ec1/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": [
+    "bernaldo_yr(acta).pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2022-04-11",
+  "archivo_json": "tesis/2021_Bernaldo_Yataco_21807.json"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "20.500.14076/20714",
+  "uuid": "4444a790-fe96-4191-b82b-0b9b9f9515b4",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/20714",
+  "titulo": "Aplicación de la metodología Lean en la capacitación del personal de una institución financiera para mejorar la productividad de sus procesos",
+  "autores": [
+    "Laurente Altamirano, Carolina"
+  ],
+  "anio": 2019,
+  "asesor": {
+    "nombre": "Flores Cisneros, Ernesto Robinson",
+    "orcid": null
+  },
+  "jurados": [
+    "Valencia Napán, Adolfo Eleazar"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Metodología Lean",
+    "Eficacia",
+    "Eficiencia",
+    "Productividad"
+  ],
+  "resumen": "En el presente proyecto de tesis se expondrá la mejora de la eficiencia y eficacia, para así mejorar la productividad de los procesos de una Institución Financiera con la implementación de la metodología Lean en la capacitación, demostrando así la mejora del proceso de formación de los colaboradores a través de una nueva filosofía ágil. El banco, a pesar de tener buenos resultados financieros, en los últimos años se ha identificado el incumplimiento de objetivos organizacionales, con ello un decline en la competitividad a nivel de Bancos Microfinancieros, todo ello debido a la alta rotación de colaboradores, fuga de talentos, sobrecarga laboral y altos tiempos de espera para el flujo de trabajo normal; todo ello conllevo a la insatisfacción del cliente interno y externo.\r\nEn la actualidad la Metodología Lean es uno de los sistemas integrados de gestión para lograr la efectividad de los procesos de una organización y alcanzar la competitividad. La tendencia actual a mejorar cada vez más la competitividad supone elevar la productividad, eficiencia y eficacia en la calidad, los tiempos de trabajo (HH) y el coste que conlleva El fin del proyecto de tesis es implementar la metodología lean para aumentar la productividad de los procesos de una Institución Financiera, a través de la eliminación de desperdicios y conocer los leads time del proceso para optimizarlos, disminuyendo costos e involucrando a todos los trabajadores de la organización.",
+  "abstract_en": "In this thesis project, the improvement of efficiency and effectiveness will be exposed, in order to improve the productivity of the processes of a Financial Institution with the implementation of the Lean methodology in training, thus demonstrating the improvement of the process of training employees through a new agile philosophy. The bank, in spite of having good financial results, in the last years the non-fulfillment of organizational objectives has been identified, with this a decline in competitiveness at the level of Microfinance Banks, all due to the high turnover of collaborators, flight of talents, work overload and high waiting times for the normal workflow; All this leads to dissatisfaction of internal and external customers.\r\nCurrently, Lean Methodology is one of the integrated management systems to achieve the effectiveness of an organization's processes and achieve competitiveness. The current trend to increasingly improve competitiveness means increasing productivity, efficiency and effectiveness in quality, working times (WT) and the cost involved.\r\nThe aim of the thesis project is to implement the lean methodology to increase the productivity of the processes of a Financial Institution, through the elimination of waste and to know the lead time of the process to optimize them, reducing costs and involving all the workers of the organization.",
+  "linea_investigacion": {
+    "linea": "Gestión del conocimiento, medios organizacionales en contextos inclusivos y globales",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Lean aplicado al proceso de capacitación del personal.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Capacitación del personal",
+  "sector_empresa": "Banca y finanzas",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "laurente_ac.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/14d84df8-f225-4116-ae7c-520a1e358365/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2021-07-20",
+  "archivo_json": "tesis/2019_Laurente_Altamirano_20714.json"
+}

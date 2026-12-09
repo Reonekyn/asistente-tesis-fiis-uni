@@ -1,0 +1,50 @@
+{
+  "id": "20.500.14076/6191",
+  "uuid": "6381e73b-0c45-4b74-b6f1-1c73e0a42eaa",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/6191",
+  "titulo": "Modelo de gestión por procesos para incrementar la eficiencia de una empresa de alquiler de grupos electrógenos",
+  "autores": [
+    "Castañeda Osorio, Alexander Juan"
+  ],
+  "anio": 2015,
+  "asesor": {
+    "nombre": "Llancce Mondragón, Luisa",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Modelo de gestión por procesos",
+    "Indicadores de gestión",
+    "Mejora de procesos"
+  ],
+  "resumen": "El presente trabajo de investigación tiene por objetivo diseñar un Modelo de Gestión por Procesos para incrementar la eficiencia en una empresa dedicada al alquiler de grupos electrógenos, debido al incremento en las devoluciones de los equipos alquilados y las limitaciones que presenta una organización funcional. Por ello, se diseña el Modelo de Gestión por Procesos, basado en el ciclo de Deming, que consta de cuatro fases. En la primera fase se realiza la identificación de procesos críticos, para lo cual, todos los procesos de la organización se evalúan a través de factores de decisión como contribución, productos, riesgo e imagen. Luego en la segunda fase se realiza el análisis de los procesos críticos, identificándose subprocesos y actividades. A continuación, en la tercera fase se definen los indicadores de gestión que permiten realizar un monitoreo al proceso, tomando en cuenta los factores críticos de éxito (FCE) como eficacia y eficiencia. Finalmente, en la cuarta fase se realiza la mejora de los procesos mediante el análisis de valor agregado. A partir de ello, se desarrolla un proyecto piloto de implementación del modelo obteniéndose un incremento del 80% de eficiencia de los procesos analizados. La investigación concluye que el modelo de gestión por procesos diseñado incrementa la eficiencia de la empresa. Por lo cual se recomienda repetir los ciclos del modelo, para que se extienda a todos los procesos de la organización.",
+  "abstract_en": null,
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Diseña un modelo de gestión por procesos para incrementar la eficiencia.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión por procesos",
+  "sector_empresa": "Servicios",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "castaneda_oa.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/45b5a4b5-9e43-47c6-8a63-5a8f31535c29/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-11-22",
+  "archivo_json": "tesis/2015_Castaneda_Osorio_6191.json"
+}

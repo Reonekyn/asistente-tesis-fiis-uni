@@ -1,0 +1,51 @@
+{
+  "id": "20.500.14076/4014",
+  "uuid": "49bac32b-4330-4504-b8a6-5ad10ae7a15d",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/4014",
+  "titulo": "Modelo Lean Manufacturing para la mejora del sistema de producción de una MYPE del sector confecciones",
+  "autores": [
+    "Ortiz Pascual, Diana Orquidea",
+    "Pacheco Bustinza, Edson Walter"
+  ],
+  "anio": 2016,
+  "asesor": {
+    "nombre": "Sotelo Villena, Juan Carlos",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "MYPES",
+    "Industria textil",
+    "Optimización de los procesos"
+  ],
+  "resumen": "La presente Tesis contribuye al análisis y la mejora del desarrollo y crecimiento de las MyPES del sector confecciones. Para el estudio se tomó como input de trabajo a la empresa D’ORQUIDEAS S.A.C., donde se identificaron diversos problemas a nivel de producción tales como la existencia de tiempos muertos y considerables porcentajes de elaboración de productos defectuosos. Se hizo un análisis y diagnóstico de esta problemática donde se identificaron las posibles herramientas Lean Manufacturing y a través de la experiencia y los resultados obtenidos se pudo elaborar el modelo EDDY, basado en la metodología Lean, como consecuencia del trabajo realizado el cual es aplicable a todas aquellas MyPES peruanas del sector confecciones sujetas a condiciones y características similares. \r\nEn base al análisis de los resultados de la elaboración del modelo EDDY, se concluyó que se disminuye el Lead time de 5.1 días a 2.7 días, hay una mejor distribución de los espacios físicos de las áreas de trabajo, el porcentaje de composturas (por reproceso) disminuye de un 15 a un 5% y el utilidad marginal por prenda tiene un incremento del 10%. \r\nPalabras Claves: \r\nTiempo de Tareas, Manufactura Esbelta, Mapeo de la cadena de valor, Disposición de planta.",
+  "abstract_en": "This thesis contributes to the analysis and improvement of the development and growth of MSEs in the apparel sector. For the study was taken as labor input to the company D'ORQUIDEAS SAC where production level various problems such as the existence of downtime and significant percentages of making defective products were identified. Analysis and diagnosis of these problems where possible tools and Lean Manufacturing through experience and results could develop the EDDY model, based on the Lean methodology, as a result of work done which is applicable to all became identified Peruvian MSEs those of garments and subject to conditions similar sector. \r\nBased on the analysis of the results of the development model EDDY, it was concluded that the lead time from 5.1 days to 2.7 days is decreased, there is a better distribution of the physical spaces of work areas, the percentage of composure (for reprocessing ) decreases from 15 to 5% marginal utility per garment has an increase of 10%. \r\nKey Words: \r\nTask Time, Lean Manufacturing, Value Stream Mapping, Available plant.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Modelo Lean Manufacturing para mejorar el sistema de producción de una MYPE.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Lean Manufacturing",
+  "sector_empresa": "Textil y confecciones",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "ortiz_pd.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/bd88bbcc-267b-4d5b-874a-aefec21f3567/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-08-01",
+  "archivo_json": "tesis/2016_Ortiz_Pascual_4014.json"
+}

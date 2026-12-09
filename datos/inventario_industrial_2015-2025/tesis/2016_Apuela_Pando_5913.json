@@ -1,0 +1,50 @@
+{
+  "id": "20.500.14076/5913",
+  "uuid": "ef036616-f35e-49ed-8deb-2cae58b99644",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/5913",
+  "titulo": "Leam manufacturing y su efecto en la mejora de la gestión de inventarios de materia prima de una empresa de refrescos y bebidas gasificadas",
+  "autores": [
+    "Apuela Pando, Brianda Beatriz",
+    "Montoya Prieto, Myriam Priscilla"
+  ],
+  "anio": 2016,
+  "asesor": {
+    "nombre": "Zárate Otárola, Leónidas Benito",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Gestión de inventario",
+    "Materia prima"
+  ],
+  "resumen": "El objetivo principal de este estudio es conocer la influencia del lean manufacturing en la mejora de la gestión de inventarios de materias primas para una empresa de refrescos y bebidas gasificadas, con la finalidad de aumentar la eficiencia de la empresa y hacerla más competitiva en el mercado. \r\nMediante este estudio, se analizará la empresa en general y en detalle a todas aquellas áreas involucradas en la gestión de inventario de materia prima, conceptos relacionados a el sistema de gestión Lean Manufacturing, así como sus herramientas, técnicas básicas de dicha filosofía, y a sus principios claves, características y beneficios. \r\nPosterior a dicho análisis se procede a establecer las estrategias a corto, mediano y largo plazo para luego mapear los resultados a través del tiempo de la aplicación de la metodología, comprobando que dicha aplicación del Lean tiene un impacto directo en reducción de costos en compras de materias primas, así como una reducción de desperdicios. \r\nPalabras claves: Gestión de inventarios, Lean Manufacturing, Materia Prima, SKU, Andon",
+  "abstract_en": "The main objective of the following study is to know the influence of lean manufacturing in the improvement on the inventory management of raw materials for a company of soft drinks and aerated beverages, and to see if it can help to increase the efficiency of the company and make it more competitive in the market. \r\nThrough this study, the company will be analysed as a whole from a general perspective, and in detail to all those areas involved in the inventory management of raw material, along with concepts related to the Lean Manufacturing management system, as well as its tools, basic techniques of this philosophy, and its key principles, features and benefits. \r\nAfter this analysis, the short, medium and long term strategies are then established and then the results are mapped over the time of application of the methodology, proving that such application of the Lean has a direct impact on cost reduction in purchases of Raw materials as well as a reduction of waste. \r\nKeywords: Inventory Management, Lean Manufacturing, Raw Materials, SKU, Andon",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Aplica Lean Manufacturing para mejorar la gestión de inventarios de materia prima.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión de inventarios",
+  "sector_empresa": "Alimentos y bebidas",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "apuela_pb.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/aa3a0b7d-f968-4963-979f-30f000e7e005/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-11-13",
+  "archivo_json": "tesis/2016_Apuela_Pando_5913.json"
+}

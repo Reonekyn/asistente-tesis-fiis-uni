@@ -1,0 +1,58 @@
+{
+  "id": "20.500.14076/21805",
+  "uuid": "96193d06-e983-414b-b27e-ea65503f1754",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/21805",
+  "titulo": "Aplicación de la metodología Lean para aumentar la productividad en una tintorería textil",
+  "autores": [
+    "Caso Perez, Sergio Xavier"
+  ],
+  "anio": 2021,
+  "asesor": {
+    "nombre": "Lau Carrillo, Carmen Ivonne",
+    "orcid": "https://orcid.org/0000-0003-3807-1931"
+  },
+  "jurados": [
+    "Krajnik Stulin, Franco Luciano",
+    "Morillo Rojas, Daniel"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Metodología Lean Manufacturing",
+    "Tintorería textil",
+    "Productividad"
+  ],
+  "resumen": "La presente tesis tuvo como objetivo determinar el aumento de la productividad implementando herramientas de la metodología Lean Manufacturing en una tintorería textil en el distrito de Lurigancho. \r\nLa empresa se dedica a teñir telas de tejido de punto a diversos clientes nacionales y también comercializa marcas propias en el emporio comercial de Gamarra. El crecimiento de la empresa fue más rápido que las mejoras ingenieriles que se aplicaron, por lo que acarrea serias deficiencias que impiden un desarrollo integral y sostenible. \r\nHay reprocesos costosos que se deben al factor humano, mecánico, de mantenimiento, incluso afectan la calidad de la materia prima, por eso se ha visto la necesidad de analizar debidamente estas causas y darle soluciones permanentes. \r\nLuego de diagnosticar las causas de los problemas y de implementar herramientas de Lean Manufacturing se logró reducir el índice de reprocesos y obtener un aumento de la productividad. \r\nTambién se trataron temas de seguridad y cultura organizacional. Con esto la planta está lista para recibir más pedidos de clientes y obtener mayores ganancias.",
+  "abstract_en": "The present thesis is aimed at determining the increase of productivity implementing the tools of the Lean Manufacturing’s methodology at a textile dry cleaner at the district of Lurigancho, Lima. \r\nThe company dedicates to dye knitte fabrics of several national companies and also commercializes its own mark at Gamarra's commercial emporium. The company grown faster than ingenieriles improvements that were applied, so it carries serious deficiencies that impede a comprehensive and sustainable development. \r\nThere are difficult re-processes that are due to the human, mechanical, maintenance, included factor they affect the quality of the raw material, for that reason the need to analyze these causes properly and to give you permanent solutions has been seen. \r\nRight after diagnosing the causes of the problems and of implementing it got Lean Manufacturing's tools to shorten the index of re-processes and getting out an increase of productivity. Also themes had to do with certainty and organizational culture. With this the plant is ready to receive more customers's orders and to obtain bigger profits.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Lean Manufacturing para aumentar productividad en tintorería.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Lean Manufacturing",
+  "sector_empresa": "Textil y confecciones",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "caso_ps.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/be4c0c25-1687-45e7-b533-ef7f9ced2b80/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": [
+    "caso_ps(acta).pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2022-04-11",
+  "archivo_json": "tesis/2021_Caso_Perez_21805.json"
+}

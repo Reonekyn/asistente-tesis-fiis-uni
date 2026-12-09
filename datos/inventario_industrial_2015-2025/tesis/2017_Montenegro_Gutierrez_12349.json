@@ -1,0 +1,50 @@
+{
+  "id": "20.500.14076/12349",
+  "uuid": "4e6a1fc5-fc84-43e2-b823-979bf353f625",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/12349",
+  "titulo": "Diseño de un sistema de mantenimiento programado y su influencia en la productividad de una empresa fabricante de calzado",
+  "autores": [
+    "Montenegro Gutiérrez, Edinsson"
+  ],
+  "anio": 2017,
+  "asesor": {
+    "nombre": "Zárate Otárola, Leónidas Benito",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Fábrica de calzado",
+    "Indicadores de gestión",
+    "Mantenimiento"
+  ],
+  "resumen": "En la presente tesis se describió el análisis de la situación actual, marco teórico, y propuesta de mejora de la gestión de mantenimiento de una empresa fabricante de calzado, la cual tiene una marca fuertemente posicionada en el mercado nacional.\r\nEsta investigación empezó con generalidades de la empresa, continuó con el marco teórico de las diferentes herramientas a usar dentro del proceso de investigación, posteriormente en el análisis y proceso de toma de decisiones se realizó el diagnostico estratégico para poder identificar el problema y seleccionar las alternativas de solución.\r\nComo siguiente paso se efectuó la evaluación económica, los índices usados fueron el VAN, TIR, B/C y tiempo de recuperación. El análisis de la propuesta económica obtuvo un VAN de S/. 74, 253, TIR de 40%, B/C mayor a uno y un tiempo de recuperación de 2.04 años, indicando la viabilidad del proyecto.\r\nFinalmente, en la evaluación de resultados se observó la mejora de los indicadores de gestión, la productividad mejoro en un promedio de 23%, desde la campaña 2014-II hasta la campaña 2016-I, esto fue gracias al incrementó del ahorro de los repuestos de máquinas y eliminación de tiempos no productivos.",
+  "abstract_en": "This thesis describes the analysis of the current situation, theoretical framework, and the proposal to improve the maintenance management of a footwear manufacturer, which has a brand strongly positioned in the domestic market.\r\nThis research began with the generalities of the company, continued with the theoretical framework of the different tools to be used in the research process, later in the analysis and the decision making process the strategic diagnosis was made to identify the problem and select the alternative solutions\r\nAs the next step was the economic evaluation, the indices used were the NPV, TIR, B / C and recovery time. The analysis of the economic proposal obtained a NPV of S/. 74, 253, TIR of 40 %, B / C greater than one and a recovery time of 2.04 years, indicating the feasibility of the project.\r\nFinally, in the evaluation of results, the improvement of management indicators was observed, productivity improved by an average of 23%, from the 2014-II campaign to the 2016-I campaign, this was thanks to the increase in spare parts savings of machines and elimination of non-productive times.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Sistema de mantenimiento programado para mejorar la productividad.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión de mantenimiento",
+  "sector_empresa": "Manufactura",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "montenegro_ge.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/cc52da3f-dfbf-4029-b33b-d5b8b6b6b91e/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2018-06-27",
+  "archivo_json": "tesis/2017_Montenegro_Gutierrez_12349.json"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "20.500.14076/5388",
+  "uuid": "a835e5f5-b11d-40ba-b24d-371413bbe713",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/5388",
+  "titulo": "Desarrollo de una metodología de identificación y evaluación de riesgos de lavado de activos y financiamiento al terrorismo en una sociedad titulizadora",
+  "autores": [
+    "Ezcurra Silva, Alonzo Rodrigo"
+  ],
+  "anio": 2016,
+  "asesor": {
+    "nombre": "Baba Nakao, Luis",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Gestión de riesgos",
+    "Prevención",
+    "Lavado de activos"
+  ],
+  "resumen": "El presente trabajo busca cumplir con la normativa en materia de lavado de activos dictada por la Superintendencia del Mercado de Valores-SMV en una sociedad titulizadora en el Perú, la cual exige desarrollar un sistema de prevención de lavado de activos y financiamiento al terrorismo (SPLAFT) con un enfoque basado en riesgos (EBR), como parte del Plan nacional de lucha contra el lavado de activos y financiamiento del terrorismo.\r\nPara tal fin, se seguirá paso a paso la metodología de gestión de riesgos a fin de estimar los principales eventos de riesgo, calculando su riesgo inherente y residual, elaborando controles y calculando el impacto de los mismos.\r\nEs importante mencionar que esta metodología está basada en la Guía para la implementación del SPLAFT bajo un enfoque basado en riesgos aplicable a los sujetos obligados autorizados por la SMV, la cual a su vez se basa en la normativa del Grupo de Acción Financiera Internacional (GAFI) e incorpora la metodología basada en riesgos (EBR) para tratar temas vinculados a la prevención de lavado de activos y financiamiento al terrorismo.\r\nPalabras clave: Gestión de riesgos, lavado de activos, financiamiento al terrorismo, sociedad titulizadora.",
+  "abstract_en": "This paper seeks to comply with the rules on money laundering and terrorist financing issued by the Superintendencia del Mercado de Valores-SMV (Superintendency of Securities Market) in a securitization company in Peru, which requires developing a risk-based (EBR) money laundering and terrorist financing prevention system (SPLAFT), as part of the Plan nacional de lucha contra el lavado de activos y financiamiento del terrorismo (National plan to combat money laundering and terrorist financing).\r\nFor this purpose, the risk management methodology will be followed step by step to identify the main risk events, calculating their inherent and residual risk, developing control procedures and calculating the impact thereof.\r\nIt is noteworthy that this methodology is based on the Guía para la implementación del SPLAFT bajo un enfoque basado en riesgos aplicable a los sujetos obligados autorizados por la SMV (Guidelines for the implementation of SPLAFT under a risk-based approach applicable to regulated entities authorized by the SMV), which is based on the recommendations of the Financial Action Task Force (FATF) and incorporates the risk-based methodology (EBR) to approach issues related to money laundering and terrorist financing prevention.\r\nKeywords: Risk management, money laundering, terrorist financing, securitization company.",
+  "linea_investigacion": {
+    "linea": "Emprendimiento e innovación, producción, competitividad y desarrollo empresarial",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Metodología de gestión de riesgos de lavado de activos para cumplimiento normativo.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión de riesgos",
+  "sector_empresa": "Banca y finanzas",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "ezcurra_sa.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/700bdee5-e51a-4255-98d9-55c8d66a078c/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-10-13",
+  "archivo_json": "tesis/2016_Ezcurra_Silva_5388.json"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "20.500.14076/15797",
+  "uuid": "3c58efd3-266c-4025-9d0c-b16f3886f570",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/15797",
+  "titulo": "Modelo planificado de mantenimiento para aumentar la disponibilidad en las aeronaves",
+  "autores": [
+    "Camayoc Lambert, Juan Miguel",
+    "Jara Choque, Martín"
+  ],
+  "anio": 2018,
+  "asesor": {
+    "nombre": "Valdivia Camacho, Gloria Esther",
+    "orcid": "https://orcid.org/0000-0003-4997-2452"
+  },
+  "jurados": [
+    "Huamán Ureta, Peñafort Luis",
+    "Zúñiga Mercado, Antonio"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Mantenimiento de aeronaves",
+    "Aeronaves"
+  ],
+  "resumen": "Dada la demanda de aeronaves de vuelos no comerciales en el Perú, cada vez se vuelve imprescindible la disponibilidad de las mismas para poder fidelizar al cliente y posicionarse en el mercado; para ello, las empresas realizan mantenimiento preventivo basado en mayor medida en los manuales de fabricantes de helicópteros; sin embargo, debido a las condiciones de trabajo y diversidad geográfica resulta insuficiente el uso único de estos manuales, lo que ocasiona un aumento en la frecuencia de fallas; por ello, el fin de la presente tesis es establecer un Modelo Planificado de Mantenimiento para aumentar y garantizar la disponibilidad de las aeronaves.\r\nEl modelo planificado de mantenimiento propuesto recoge data de las operaciones de la flota Bell 212 por un periodo de tres años y gestiona las fallas encontradas en la línea (mantenimiento correctivo), las cuales fueron clasificadas considerando la frecuencia y severidad para luego ser analizadas en su modo de falla. En base a estas se desarrollan acciones preventivas que eviten que la aeronave reitere la no disponibilidad.\r\nDe esta manera se presenta un modelo planificado que permite minimizar fallas en la línea e implementar medidas preventivas para aumentar la disponibilidad de las aeronaves.",
+  "abstract_en": "Given the aircraft demand for non-commercial flight in Peru, the availability of aircrafts becomes essential to build customer loyalty and position in the market, for this reason, companies carry out preventive maintenance based on helicopter manuals, however, due to the working conditions and geographical diversity, the unique use of these manuals is insufficient, which causes an increase in the frequency of failures, therefore, the purpose of this thesis is to establish a Maintenance Plan Model to increase and guarantee the availability of aircrafts.\r\nThe Maintenance Plan Model proposed collects data from the operations of the Bell 212 fleet for a period of three years and manages failure found in the line (Corrective Maintenance), which were classified considering the frequency and severity to be analyzed in its failure mode. Based on its, preventive actions are developed to prevent reiterating non-availability.\r\nIn this way, a planned model is presented to minimize line failures and implement preventive measures to increase the availability of aircraft.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Modelo de mantenimiento planificado para aumentar disponibilidad de aeronaves.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión de mantenimiento",
+  "sector_empresa": "Logística y transporte",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "camayoc_lj.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/6609e852-5363-4ab4-8914-25d0151229b8/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2019-01-02",
+  "archivo_json": "tesis/2018_Camayoc_Lambert_15797.json"
+}

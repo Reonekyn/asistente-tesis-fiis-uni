@@ -1,0 +1,62 @@
+{
+  "id": "20.500.14076/28979",
+  "uuid": "985b4ad0-c1d7-4641-816a-7f6963037323",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/28979",
+  "titulo": "Aplicación de una base datos para el cumplimiento de órdenes de requerimiento mediante la integración de documentos de gestión comercial y logística en una empresa del sector salud",
+  "autores": [
+    "Davila Colonio, Luis Angel"
+  ],
+  "anio": 2025,
+  "asesor": {
+    "nombre": "Luján Campos, Luis Alberto",
+    "orcid": "https://orcid.org/0000-0001-7197-2526"
+  },
+  "jurados": [
+    "Huamaní Huamaní, Gloría Teresita",
+    "Sánchez Espinoza, Javier Concepción"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Bases de datos",
+    "Sistemas de información",
+    "Administración de empresas",
+    "Órdenes de compra",
+    "Gestión logística"
+  ],
+  "resumen": "El presente trabajo de investigación tiene como objetivo diseñar una base de datos que permita la gestión eficiente de órdenes de compra, cotizaciones, facturas, notas de crédito y guías de remisión en una empresa del sector médico dedicada a la importación y distribución de reactivos de control de calidad. Actualmente, la empresa enfrenta dificultades en el seguimiento de las órdenes de compra, lo que genera demoras en la entrega de productos y dificultades en la conciliación de documentos comerciales.\r\nPara solucionar esta problemática, se propone un modelo de base de datos relacional que centralice la información y optimice el flujo de datos entre las distintas áreas de la empresa. La metodología utilizada incluye el análisis de requerimientos, la normalización de datos y la implementación de consultas SQL para la obtención de reportes clave.\r\nLos resultados esperados incluyen la reducción de tiempos en la gestión de documentos, la mejora en el control de inventarios y una mayor trazabilidad de las transacciones comerciales. Asimismo, se busca proporcionar a la empresa una herramienta que facilite la toma de decisiones basada en datos precisos y actualizados.\r\nEn conclusión, la implementación de esta base de datos contribuirá significativamente a la optimización de los procesos administrativos y logísticos, permitiendo una mejor gestión de las órdenes de compra y una mayor eficiencia operativa en la empresa.",
+  "abstract_en": "This research aims to design a database that enables the efficient management of purchase orders, quotations, invoices, credit notes, and waybills in a medical sector company dedicated to importing and distributing quality control reagents. Currently, the company faces challenges in tracking purchase orders, leading to delays in product delivery and difficulties in reconciling commercial documents.\r\nTo address this issue, a relational database model is proposed to centralize information and optimize data flow across different company departments. The methodology includes requirements analysis, data normalization, and the implementation of SQL queries to generate key reports.\r\nThe expected outcomes include reduced document processing times, improved inventory control, and enhanced traceability of commercial transactions. Additionally, this project aims to provide the company with a tool that facilitates decision-making based on accurate and up-to-date data.\r\nIn conclusion, the implementation of this database will significantly contribute to optimizing administrative and logistical processes, ensuring better management of purchase orders and greater operational efficiency within the company.",
+  "linea_investigacion": {
+    "linea": "Sistemas de información",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Diseño de base de datos integrando documentos comerciales y logísticos.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Base de datos",
+  "sector_empresa": "Salud",
+  "acceso": "abierto",
+  "pdf": {
+    "nombre": "davila_cl.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/a608530b-7166-415c-8cd1-1d69f29204ae/content",
+    "descargable_sin_login": true
+  },
+  "otros_archivos": [
+    "davila_cl(acta).pdf",
+    "informe_de_similitud.pdf",
+    "carta_de_autorización.pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2026-02-27",
+  "archivo_json": "tesis/2025_Davila_Colonio_28979.json"
+}

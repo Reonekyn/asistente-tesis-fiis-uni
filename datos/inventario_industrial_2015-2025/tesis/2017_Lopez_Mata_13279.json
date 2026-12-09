@@ -1,0 +1,50 @@
+{
+  "id": "20.500.14076/13279",
+  "uuid": "cffb0322-0d43-4c92-b955-92ca5a91647f",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/13279",
+  "titulo": "Diseño de un modelo SCOR para la mejora de la cadena de suministros en una empresa comercializadora de maquinaria pesada para minería y construcción",
+  "autores": [
+    "López Mata, Rodner Nilver"
+  ],
+  "anio": 2017,
+  "asesor": {
+    "nombre": "Huamaní Huamaní, Gloría Teresita",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Cadena de suministros",
+    "Modelo SCOR",
+    "Maquinaria pesada"
+  ],
+  "resumen": "La presente tesis fue desarrollada dentro de una empresa transnacional comercializadora de maquinaria pesada para minería y construcción. Dado que el mercado actual, caracterizado por su dinamismo y globalización, genera que tanto los clientes como los proveedores se encuentren en constante cambio y mejoras. Por ello, una adecuada gestión de la cadena de suministros es vital para la sostenibilidad de una empresa en el contexto en el que ellas se encuentran, básicamente por su enfoque en la reducción de costos, utilización de recursos y optimización de procesos.\r\nLuego de realizar el análisis estratégico y funcional de la empresa, se definió como problemática los altos costos logísticos que se generan dentro de la gestión de la cadena de suministros. Los sistemas propuestos en este documento atacan directamente al problema identificado. Para ello, se hizo uso del Modelo SCOR, el cual a través del cuestionario que éste sugiere, permitió identificar que el principal problema se encontraba en el proceso de planificación dentro de la cadena de suministros. Frente a ello, se propone hacer uso de un nuevo sistema de análisis de coberturas, que permitirá tener mayor precisión y control sobre las órdenes de compra que se colocan. \r\nAsí también, se propone un cambio de enfoque en la cadena de suministros, que\r\nimplica cambios dentro de las políticas de abastecimiento e inventario en los diferentes almacenes que se tiene a nivel nacional.\r\nLa implementación de estos sistemas propuestos permitirá a la empresa en estudio reducir un total de USD 11,248,997 en un periodo de 12 meses. Este monto está compuesto por la reducción del Inventario (USD 10 millones), la reducción de costos de pedidos de ordenes no planificadas (USD 1,086,997), y la reducción de costos de almacenamiento (USD 162,000).",
+  "abstract_en": "The present thesis was developed within a transnational commercializing company of heavy machinery for mining and construction.\r\nBecause of the current market, characterized by its dynamism and\r\nglobalization, it is generated that both customers and suppliers are in\r\nconstant changes and improvements. Therefore, an adequate supply chain\r\nmanagement is vital for the sustainability of a company within the context in\r\nwhich they are, basically due to its focus on cost reduction, resource\r\nutilization and processes optimization.\r\nAfter carrying out the strategic and functional analysis of the company,\r\nit was defined as the main problem the high logistics cost that is generated\r\nwithin the management of the supply chain. The proposed systems in this\r\npaper addressed directly the problem identified. In order to do this, SCOR\r\nModel was applied, which through the questionnaire that it suggested,\r\nallowed to identify that the main problem was located in the planning process\r\nwithin the supply chain. Against this, it was proposed to use a new coverage\r\nanalysis system, which will allow to greater precision and control over the\r\npurchase orders placed. Likewise, it was proposed to make a change into the\r\napproach of the supply chain, which implies to made changes within the\r\nsupply and inventory policies in the different warehouses that the company\r\nover the country.\r\nThe implementation of these proposed systems will allow the company\r\nin study to reduce a total of USD 11,248,997 over a period of 12 months.\r\nThis amount is composed of an inventory reduction (USD 10 million), costs of",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Diseña un modelo SCOR para mejorar la cadena de suministro.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión de la cadena de suministro",
+  "sector_empresa": "Retail / Comercio",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "lopez_mr.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/a62563b1-afb9-43f6-86d8-da4c0d324962/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2018-08-27",
+  "archivo_json": "tesis/2017_Lopez_Mata_13279.json"
+}

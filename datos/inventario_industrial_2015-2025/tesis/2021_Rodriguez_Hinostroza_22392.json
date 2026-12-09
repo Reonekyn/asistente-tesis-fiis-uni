@@ -1,0 +1,60 @@
+{
+  "id": "20.500.14076/22392",
+  "uuid": "8816fb52-97d4-4f06-9ffd-4051e5544aec",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/22392",
+  "titulo": "Revestimiento interior anticorrosivo con plástico reforzado en fibra de vidrio, para tanques vagón ferroviarios que transportan ácido sulfúrico débil",
+  "autores": [
+    "Rodríguez Hinostroza, Werner Abel"
+  ],
+  "anio": 2021,
+  "asesor": {
+    "nombre": "Valdivia Camacho, Gloria Esther",
+    "orcid": "https://orcid.org/0000-0003-4997-2452"
+  },
+  "jurados": [
+    "Huamán Ureta Peñafort, Luis",
+    "Agüero Mauricio, Alfredo Rolando"
+  ],
+  "tipo_trabajo": "Trabajo de suficiencia profesional",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Cadena de suministros",
+    "Corrosión",
+    "Problemas socioambientales",
+    "Revestimiento interior anticorrosivo",
+    "Plástico reforzado en fibra de vidrio"
+  ],
+  "resumen": "El presente informe de Suficiencia trata del Revestimiento Interior Anticorrosivo, utilizando una tecnología moderna basada en la aplicación del material compuesto, PLÁSTICO REFORZADO EN FIBRA DE VIDRIO, como alternativa de solución a los problemas de corrosión por contacto con ácido sulfúrico débil en tanques vagón, los mismos que transportan ácido sulfúrico débil a través de la vía férrea, para una empresa del sector minero peruano.\r\nPara la aplicación de un revestimiento con este material compuesto se ha tenido como referencia: La norma ASME RTP-1-2007 “Equipos Resistentes a la corrosión en plásticos termoestables reforzados”, la norma ASTM C582 “Especificación estándar para laminados plásticos termoestables reforzados, moldeados por contacto, para equipos resistentes a la corrosión” y las recomendaciones de los fabricantes de resina (plástico), así como los requerimientos del cliente, resultando en los siguientes pasos:\r\n1)\tInstalación de varillas de anclaje que asegure la fijación del revestimiento a la plancha de metal.\r\n2)\tPreparación superficial que garantice la adherencia entre el metal y el PRFV (Perfil de rugosidad de 1.0 a 2.0 mils).\r\n3)\tRevestimiento interior con PRFV de los tanques y accesorios que estén en contacto con la solución ácida.\r\nAplicar este Revestimiento ha contribuido en:\r\n\r\n4)\tBrindar una alternativa de recubrimiento y protección para una nueva flota de tanques vagón. Este recubrimiento con P.R.F.V., evitará problemas de corrosión por contacto con ácido sulfúrico débil y tendremos un traslado seguro, de este insumo, desde fundición a mina.\r\n5)\tGarantizar la continuidad de la nueva operación de transporte de ácido sulfúrico débil a través de la vía férrea, para abastecer con este insumo, la producción de cobre mediante el proceso de lixiviación. Una medida preventiva para garantizar la cadena de suministros.\r\n6)\tReducir el riesgo potencial de problemas socio ambientales, por efectos de derrames a través de perforaciones en los tanques vagón.\r\n7)\tReducir el riesgo de incrementar los costos operativos en el transporte de ácido sulfúrico débil por la necesidad de recurrir a otro medio de transporte.\r\n8)\tPalabras Clave: Revestimiento Interior Anticorrosivo, Plástico Reforzado en fibra de vidrio, cadena de suministros, corrosión, problemas socio, ambientales, vida útil, mantenimiento.",
+  "abstract_en": "This Sufficiency report deals with the Anticorrosive Interior Coating, using a modern technology based on the application of the composite material, PLASTIC REINFORCED IN FIBERGLASS, as an alternative solution to the problems of corrosion by contact with weak sulfuric acid in wagon tanks, the same that transport weak sulfuric acid through the railroad, for a company in the Peruvian mining sector.\r\nFor the application of a coating with this composite material, it has been taken as a reference: The ASME RTP-1-2007 standard \"Corrosion resistant equipment in reinforced thermoset plastics\", the ASTM C582 standard \"Standard specification for reinforced thermoset plastic laminates, molded by contact, for corrosion resistant equipment” and the recommendations of the resin (plastic) manufacturers, as well as the customer's requirements, resulting in the following steps:\r\n1) Installation of anchor rods that ensure the fixing of the coating to the metal plate.\r\n2) Surface preparation that guarantees the adhesion between the metal and the GRP (Roughness profile of 1.0 to 2.0 mils).\r\n3) Inner lining with GRP of the tanks and accessories that are in contact with the acid solution.\r\nApplying this Coating has contributed to:\r\n1) Provide a coating and protection alternative for a new tank wagon fleet. This coating with P.R.F.V., will avoid problems of corrosion due to contact with weak sulfuric acid and we will have a safe transfer of this input from the smelter to the mine. \r\n2) Guarantee the continuity of the new weak sulfuric acid transport operation through the railroad, to supply with this input, the production of copper through the leaching process. A preventive measure to guarantee the supply chain. \r\n3) Reduce the potential risk of socio-environmental problems, due to the effects of spills through perforations in the wagon tanks. \r\n4) Reduce the risk of increasing operating costs in the transport of weak sulfuric acid due to the need to resort to another means of transport.",
+  "linea_investigacion": {
+    "linea": "Ciencia tecnológica y medio ambiente",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Solución tecnológica anticorrosiva con enfoque en problemas socioambientales.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Revestimiento anticorrosivo",
+  "sector_empresa": "Logística y transporte",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "rodriguez_hw.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/1507ca1a-691f-46e3-9966-b4a0db6f488f/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": [
+    "rodriguez_hw(acta).pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2022-07-13",
+  "archivo_json": "tesis/2021_Rodriguez_Hinostroza_22392.json"
+}

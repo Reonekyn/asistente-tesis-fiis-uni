@@ -1,0 +1,51 @@
+{
+  "id": "20.500.14076/4423",
+  "uuid": "056f8793-cfa5-4c7e-a655-6deee5ecd65a",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/4423",
+  "titulo": "Modelo para incrementar los ingresos financieros en una empresa de consumo masivo mediante la implementación de una plataforma E-business de pronto pago y factoring",
+  "autores": [
+    "Naucapoma Calmet, Javier Ezequiel",
+    "Sánchez Parra, Henry Francisco"
+  ],
+  "anio": 2015,
+  "asesor": {
+    "nombre": "Rojas Mendoza, Doris Fanny",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Gestión de proveedores",
+    "Financiamiento",
+    "Plataforma tecnológica"
+  ],
+  "resumen": "En la presente tesis proponemos un modelo de gestión para el incremento de los ingresos financieros en empresas de consumo masivo basado en la aplicación de reglas de decisión estratégicas implementadas en una plataforma e-business  de pronto pago y factoring.\r\nEl análisis se inicia con un estudio de los procesos de gestión de proveedores, para los cuales planteamos un rediseño que permita generar ahorros de tiempo y costos. La mejora de dichos procesos incluye el desarrollo de una plataforma web que sirva de soporte para la interacción entre la empresa y sus proveedores. La configuración de la plataforma se basa en reglas definidas estratégicamente, de manera que la empresa genere ganancias financieras, beneficiando a su vez a sus proveedores. El proveedor se beneficia al obtener una mayor liquidez y tiempos reducidos de atención, y por su parte, la empresa obtiene ingresos financieros por las operaciones que los proveedores realizan. Se consideran además que existen otros beneficios cualitativos producto de la relación de ganancia entre ambos.\r\nEl estudio concluye con una simulación de la implementación del nuevo modelo, donde se estima la inversión necesaria para su desarrollo y se evalúa las variables de éxito del modelo, tales como: el incremento del número de operaciones, la reducción de los costos de cada operación, el incremento de los ingresos financieros de las operaciones, la obtención de un valor esperado positivo del flujo de caja proyectado del nuevo modelo.\r\n \r\nPalabras Clave: gestión de proveedores, financiamiento, factoring, pronto pago, plataforma tecnológica, teoría de colas, ciclo operativo, costo ponderado de\r\ncapital.",
+  "abstract_en": null,
+  "linea_investigacion": {
+    "linea": "Emprendimiento e innovación, producción, competitividad y desarrollo empresarial",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Modelo financiero de pronto pago y factoring para incrementar ingresos financieros.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión financiera",
+  "sector_empresa": "Consumo masivo",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "naucapoma_cj.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/2b6c7122-e894-4896-8ca8-dd8073a52e6d/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-08-30",
+  "archivo_json": "tesis/2015_Naucapoma_Calmet_4423.json"
+}

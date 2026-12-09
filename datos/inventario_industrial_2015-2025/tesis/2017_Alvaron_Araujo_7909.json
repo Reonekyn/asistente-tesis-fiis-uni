@@ -1,0 +1,50 @@
+{
+  "id": "20.500.14076/7909",
+  "uuid": "f40f7f1d-f326-4fe5-a65b-30737e25a6a0",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7909",
+  "titulo": "Diseño de un modelo de costeo ABC para la reducción de costos en una empresa metalmecánica",
+  "autores": [
+    "Alvarón Araujo, Marco Antonio",
+    "Zenteno Rosales, Arturo Alfredo"
+  ],
+  "anio": 2017,
+  "asesor": {
+    "nombre": "Leyton Díaz, Víctor Adolfo",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Costeo ABC",
+    "Diseño de un modelo de inductores y costos"
+  ],
+  "resumen": "La presente tesis explicará una realidad que no es ajena a la mayoría de empresas familiares en el Perú que logran un crecimiento acelerado pero generando un aumento de costos que debe ser manejado con herramientas y técnicas que le ayuden a tomar mejores decisiones, logrando así un continuo desarrollo dentro del mercado. \r\nEl primer capítulo hace referencia a la descripción de la empresa en estudio a través de un diagnóstico funcional, así mismo se menciona la delimitación de la investigación, la importancia, justificación y formulación del problema, la hipótesis y objetivos que se consideraron en la Matriz de Consistencia. \r\nEn el segundo capítulo se desarrolla el marco teórico en el cual citaremos los conceptos claves del tema de investigación, sus principios, los beneficios de este sistema así como los pasos para el diseño del modelo. \r\nEn el tercer capítulo se realiza el diagnóstico estratégico mediante el análisis FODA y se selecciona la mejor alternativa de solución siendo esta el diseño de un modelo de costeo ABC. Se aplicarán los pasos del diseño del modelo obteniéndose las plantillas de costeo y un nuevo costo unitario por producto. \r\nEn el cuarto capítulo se analizan los resultados en el ámbito económico mediante el cálculo de los indicadores financieros. Y en el quinto capítulo se resumen los resultados obtenidos y se realiza la contrastación de hipótesis. \r\nFinalmente se enunciarán las conclusiones y recomendaciones obtenidas a través del análisis de resultados, y en general de cada aspecto dentro del desarrollo de la Tesis.",
+  "abstract_en": "This thesis will explain a reality that is not stranger to the majority of family businesses in Peru that achieve accelerated growth but generating a cost increase that must be managed with tools and techniques to help them make better decisions, thus achieving a continuous Development within the market. \r\nThe first chapter refers to the description of the company under study through a functional diagnosis. It also mentions the delimitation of the investigation, the importance, justification and formulation of the problem, the hypothesis and objectives that were considered in the Matrix of Consistency. \r\nIn the second chapter we develop the theoretical framework in which we will cite the key concepts of the research topic, its principles, the benefits of this system as well as the steps for the design of the model. \r\nIn the third chapter, the strategic analysis is performed through the SWOT analysis and the best alternative solution is selected, being this the design of an ABC costing model. The model design steps will be applied, obtaining the costing templates and a new unit cost per product. \r\nThe fourth chapter analyzes the results in the economic sphere by calculating the financial indicators. And the fifth chapter summarizes the results obtained and performs the hypothesis testing. \r\nFinally the conclusions and recommendations obtained through the analysis of results, and in general of each aspect within the development of the Thesis, will be enunciated.",
+  "linea_investigacion": {
+    "linea": "Emprendimiento e innovación, producción, competitividad y desarrollo empresarial",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Diseña un modelo de costeo ABC para reducir costos.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión de costos",
+  "sector_empresa": "Metalmecánica",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "alvaron_am.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/24263e31-f419-4531-9e29-603edf346743/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2018-01-19",
+  "archivo_json": "tesis/2017_Alvaron_Araujo_7909.json"
+}

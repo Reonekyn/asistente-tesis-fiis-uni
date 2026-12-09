@@ -1,0 +1,50 @@
+{
+  "id": "20.500.14076/6256",
+  "uuid": "1c1bfa79-73ee-410e-aeec-1705e7bd67c9",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/6256",
+  "titulo": "Implementación de las 5´S para la mejora de gestión de producción en una empresa manufacturera",
+  "autores": [
+    "Chávez Crisóstomo, Yanina Dionisia"
+  ],
+  "anio": 2016,
+  "asesor": {
+    "nombre": "Leyton Díaz, Víctor Adolfo",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Trabajo de suficiencia profesional",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Gestión de la producción",
+    "Costo de producción",
+    "Calidad"
+  ],
+  "resumen": "El presente informe tiene por objetivo describir los pasos para realizar la implementación de las 5’S en la empresa IBEROAMERICANA DE PLASTICOS\r\nS.A.C. (SINEA), esta organización centra su atención en el diseño y producción de envases de plásticos. SINEA es una empresa importante dentro del rubro de plásticos, esta presenta una falencia en la Gestión de la Producción que consiste en no brindar la importancia debida al orden y limpieza, centrándose solo en la producción en general.\r\nActualmente, su unidad de Producción no maneja un control adecuado de los insumos, materiales, herramientas y productos en proceso debido al desorden y falta de conocimiento para colocar cada elemento en su lugar. Todo lo que llega de un proceso a otro es colocado en un espacio no adecuado hasta que se procese, cometiendo errores en el flujo continuo de proceso; por ello, se pierde tiempo en localizar el producto en proceso afectando la satisfacción del cliente interno y/o externo, adicionalmente repercute en la seguridad del personal por tener pasillos bloqueados y en la calidad de los productos llegando a tener productos no conformes o reclamos.\r\nTras un estudio, se plantea la solución que permitirá la buena Gestión sin tener que realizarse repeticiones del trabajo en producción ni tener reclamos tanto de clientes internos como externos. Con este trabajo daremos a conocer paso a paso la solución de mejora que permitirá obtener buenos resultados.\r\nEste informe dará a conocer cómo la implementación de esta metodología puede aplicarse en diferentes empresas de manufactura, mostrando registros ordenados y un sistema de información que organice las tareas encargadas por esta gestión. La Empresa necesita mejorar sus procesos, aumentar la eficiencia de sus máquinas, disminuir los desperdicios y productos no conformes, todo ello reflejado en una mejor Gestión de la producción generando ahorro, lo que justifica la implementación de la metodología de 5’S en las empresas.",
+  "abstract_en": "The present report aims to describe the steps for the implementation of the 5'S in IBEROAMERICANA DE PLASTICOS S.A.C. (SINEA) company, this\r\norganization focuses on the design and production of plastic packaging. SINEA is an important company in the category of plastics, this presents a flaw in Production Management consisting not give due importance to housekeeping, focusing only on production in general.\r\nCurrently, its production unit does not manage proper control of inputs, materials, tools and products in process due to the disorder and lack of knowledge to place each item in place. Everything that comes from one process to another is placed in an unsuitable space until it is processed, making mistakes in the continuous flow process; therefore, time is wasted in locating the product in process affecting internal customer satisfaction and/or external, additionally affects the safety of personnel, because they have blocked aisles, and the quality of products, coming to have nonconforming products or claims.\r\nAfter a study, the solution will allow good management without having to rework done in production or have claims both internal and external customers. With this work we will introduce step by step enhancement solution which will produce\r\ngood results.\r\nThis report will present how the implementation of this methodology can be applied in different manufacturing companies, showing sorted records and an information system to organize the tasks assigned by the management. The company needs to improve its processes, increase efficiency of their machines, reduce waste and non-conforming products, all reflected in better management of production generating savings, which justifies the implementation of the methodology 5'S in the companies.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Implementación de 5S para mejorar la gestión de producción.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Metodología 5S",
+  "sector_empresa": "Manufactura",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "chavez_cy.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/f04b8602-6d08-44c4-acd6-b33cb1e7bce9/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-11-23",
+  "archivo_json": "tesis/2016_Chavez_Crisostomo_6256.json"
+}

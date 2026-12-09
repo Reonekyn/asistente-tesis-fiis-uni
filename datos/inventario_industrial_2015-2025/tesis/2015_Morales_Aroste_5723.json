@@ -1,0 +1,50 @@
+{
+  "id": "20.500.14076/5723",
+  "uuid": "c7b79fbd-4e88-49b5-afcf-c6c309bbabea",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/5723",
+  "titulo": "Plan de mitigar las paradas de máquinas e incrementar las eficiencias de producción en una empresa que produce sacos y telas de polipropileno",
+  "autores": [
+    "Morales Aroste, Ismael Alfonso"
+  ],
+  "anio": 2015,
+  "asesor": {
+    "nombre": "Monzón Fernández, Jorge Felipe",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Informe de suficiencia",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Eficiencias de producción",
+    "Parada de máquinas",
+    "Gestión de la producción"
+  ],
+  "resumen": "El objetivo del presente informe es mostrar de qué manera se logró mitigar las paradas de máquinas, cómo se logró reducir las pérdidas por la Baja Eficiencia de Producción en una empresa que produce sacos y telas de polipropileno en el área de Tejeduría Circular, empresa que inició su producción en el Perú en el año 2012.\r\nEl área de Tejeduría Circular lograba eficiencias de producción menores al 60%, cayendo hasta 49% generando una pérdida de SA 527,162 Soles/Mes.\r\nY las perdidas debido a las paradas de máquinas, llegó a SA 384,331 Soles/Mes. Ocasionadas por 3 causas principales: La Falta de Personal Calificado (69.2%), La falta de Material (6.2%) y los Cambios de Producción (5.8%), siendo la más representativa La Falta de Personal Calificado con el\r\n69.2%.\r\nLa solución del problema se da con la implementación de un plan que consiste en obtener más horas hombres y a la vez tener la disponibilidad inmediata de los operadores que están en capacitación, y para apoyar al incremento de las eficiencias se hace uso de la Metodología SMED, de esta manera se logra mitigar las paradas de máquinas, se reducen las pérdidas por baja eficiencia y a la vez se promueve el ascenso a los operadores, a los ayudantes; re categorizándolos y equilibrando sus sueldos.\r\nDurante los últimos 6 meses hasta mayo del 2014 se ha llegado a eficiencias de producción del 70% con tendencia a incremento del 3% mensual y según las tendencias en este 3° periodo estaríamos llegando a un 80% de eficiencia en los Telares SL4 y SL6.",
+  "abstract_en": null,
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Reduce paradas de máquinas y pérdidas por baja eficiencia de producción.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Mejora de procesos",
+  "sector_empresa": "Manufactura",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "morales_ai.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/ef54d34e-1b77-4004-a2f6-8ca294ffed3b/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-11-08",
+  "archivo_json": "tesis/2015_Morales_Aroste_5723.json"
+}

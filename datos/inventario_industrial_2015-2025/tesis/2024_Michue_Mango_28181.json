@@ -1,0 +1,62 @@
+{
+  "id": "20.500.14076/28181",
+  "uuid": "55e24513-209e-4b36-a62a-7abd71890abb",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/28181",
+  "titulo": "Plan estratégico para mejorar la productividad del criadero de cuyes en una comunidad campesina del país",
+  "autores": [
+    "Michue Mango, Hipolito Salvador"
+  ],
+  "anio": 2024,
+  "asesor": {
+    "nombre": "Flores Bashi, Carlos Antonio",
+    "orcid": "https://orcid.org/0000-0002-9304-885X"
+  },
+  "jurados": [
+    "Sotelo Villena, Juan Carlos",
+    "Rondinel Pineda, Petra Eline"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Cuyes",
+    "Productividad del criadero",
+    "Comunidades campesinas",
+    "Criadero de cuyes",
+    "Huarochirí, Lima (Perú : Provincia)"
+  ],
+  "resumen": "Para poder dar solución al problema de productividad de la comunidad campesina analizada, se propuso desarrollar una investigación aplicada, objetiva y de tipo descriptiva; para la cual se realizó una recopilación de la información existente y bibliografía relacionada con la planificación estratégica y mejora de la productividad.\r\nLa causa más importante de las variaciones en la productividad se debió, en gran medida, a problemas en la organización y gestión, así como las técnicas de limpieza, habitual en los criaderos de cuyes, lo que también derivaba en el deterioro de la salud y cuidado de estos animales; incurriendo en bajas ventas y obstáculos para asegurar la producción y gestión comercial.\r\nLa solución que se propuso está basada en la correcta aplicación de las tres etapas del planeamiento estratégico que incluyen formulación, implementación y evaluación. Para proporcionar una estrategia generalizada hacia el incremento de la productividad.\r\nLos hallazgos de la investigación actual están basados en el mejoramiento significativo de la productividad, lo cual tuvo un incremento del 48.8% anual luego de implementar el planeamiento estratégico.",
+  "abstract_en": "In order to solve the productivity problem of the rural community analyzed, it was proposed to develop an applied, objective and descriptive type of research, for which a compilation of existing information and bibliography related to strategic planning and productivity improvement was carried out.\r\nThe most important cause of the variations in productivity was due, to a great extent, to problems in the organization and management, as well as the usual cleaning techniques in the guinea pig farms, which also derived in the deterioration of the health and care of these animals, resulting in low sales and obstacles to ensure the production and commercial management.\r\nThe proposed solution is based on the correct application of the three stages of strategic planning, which include, evaluation, implementation and evaluation. To provide a generalized strategy towards increasing productivity.\r\nThe findings of the current research are based on the significant improvement of productivity, which had an increase of 48.8% per year after implementing the strategic planning.",
+  "linea_investigacion": {
+    "linea": "Emprendimiento e innovación, producción, competitividad y desarrollo empresarial",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Plan estratégico para mejorar productividad del criadero.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Planeamiento estratégico",
+  "sector_empresa": "Agroindustria",
+  "acceso": "abierto",
+  "pdf": {
+    "nombre": "michue_mh.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/2d239e23-b33d-49cd-8be5-673b65e1a7d1/content",
+    "descargable_sin_login": true
+  },
+  "otros_archivos": [
+    "michue_mh(acta).pdf",
+    "informe_de_similitud.pdf",
+    "carta_de_autorización.pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2025-06-10",
+  "archivo_json": "tesis/2024_Michue_Mango_28181.json"
+}

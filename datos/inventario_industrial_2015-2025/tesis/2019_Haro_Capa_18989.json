@@ -1,0 +1,56 @@
+{
+  "id": "20.500.14076/18989",
+  "uuid": "5f9ddf70-7396-4622-95b8-73a933a4bca0",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/18989",
+  "titulo": "Diseño de una estrategia en base de datos SIAF para realizar un eficiente seguimiento a la ejecución presupuestal en el sector público",
+  "autores": [
+    "Haro Capa, Juan Carlos"
+  ],
+  "anio": 2019,
+  "asesor": {
+    "nombre": "Flores Cisneros, Ernesto Robinson",
+    "orcid": "https://orcid.org/0000-0001-5593-9216"
+  },
+  "jurados": [
+    "Valdivia Camacho, Gloria Esther",
+    "Zaldívar Álvarez, Oscar Guillermo"
+  ],
+  "tipo_trabajo": "Trabajo de suficiencia profesional",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Gestión presupuestal",
+    "Base de datos SIAF",
+    "Presupuesto público"
+  ],
+  "resumen": "El presente trabajo es la síntesis de buenas prácticas usadas dentro de las distintas experiencias vividas a lo largo de la actividad laboral en el sector público y privado que permiten realizar un adecuado seguimiento a la ejecución presupuestal.\r\nEn este caso, en el Programa Nacional de Empleo Juvenil “Jóvenes Productivos” a partir del análisis de data que brinda el Sistema de Administración Financiera – SIAF y diseñando una estrategia para realizar un eficiente seguimiento a la ejecución presupuestal, que involucra la construcción de reportes tanto para los especialistas, como para la alta dirección a través de un Tablero de Control que de manera gráfica muestre el status de cómo se está llevando a cabo la ejecución del presupuesto a distintos niveles y de manera gráfica que permite a primera vista y de manera rápida hacer un diagnóstico para tomar decisiones oportunas. Por otro lado se presenta el reporte de ejecución presupuestal que muestra de manera detallada el nivel de ejecución presupuestal por cada meta para el análisis correspondiente, un reporte a nivel de Certificados de Crédito Presupuestario que permite visualizar de manera clara la situación de cada expediente SIAF, pudiendo proveer información importante acerca del pago a proveedores y determinar si es necesario realizar la reorientación de recursos traducidos a través de rebajas presupuestarias.",
+  "abstract_en": "The present work is the synthesis of good practices used in the different experiences lived throughout the labor activity in the public and private sector that It allows to carry out an adequate follow-up to the budgetary execution.\r\nIn this case, in the National Youth Employment Program \"Jóvenes Productivos\", It is the analysis provided by the Financial Management System - SIAF and designing a strategy to efficiently monitor budget execution, which involves the construction of reports both for specialists, and for the director through a dashboard that graphically shows the status of how the execution of budget is being carried out at different levels and in a graphic manner that allows at first sight that we can make a diagnostic and make timely decisions. On the other hand, the budget execution report is presented, which shows in detail the level of budget execution for each meta (Sec_Fun) for the corresponding analysis, a report at the level of Budget Credit Certificates that allows to clearly visualize the situation of each SIAF file, being able to provide important information about the payment to suppliers and determine if it is necessary to reorient translated resources through budget reductions.",
+  "linea_investigacion": {
+    "linea": "Sistemas de información",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Estrategia en base de datos SIAF para seguimiento presupuestal.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión presupuestal",
+  "sector_empresa": "Sector público",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "haro_cj.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/5095ee0f-8da4-4dd7-925e-75d89b15f6b0/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2020-02-25",
+  "archivo_json": "tesis/2019_Haro_Capa_18989.json"
+}

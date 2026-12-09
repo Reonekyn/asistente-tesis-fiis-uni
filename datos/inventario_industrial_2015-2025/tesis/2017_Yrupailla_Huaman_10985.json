@@ -1,0 +1,49 @@
+{
+  "id": "20.500.14076/10985",
+  "uuid": "d348d802-da02-481d-bcd1-6b419ef9b5ec",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/10985",
+  "titulo": "Sistema de asignación de contenedores para la mejora de efectividad de un operador logístico",
+  "autores": [
+    "Yrupailla Huamán, Diana Beatriz"
+  ],
+  "anio": 2017,
+  "asesor": {
+    "nombre": "Zárate Otárola, Leónidas Benito",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Trabajo de suficiencia profesional",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Asignación de contenedores",
+    "Operador logístico y autoservicio"
+  ],
+  "resumen": "El presente trabajo desarrollado aborda los problemas identificados en el proceso de asignación de contenedores vacíos en un operador logístico.\r\nLos problemas que se identificaron fueron la ineficiencia e ineficacia del proceso de asignaciones, esto se manifestaba con colas de espera e insatisfacción del cliente a través de reclamos y quejas en la atención.\r\nComo alternativa de solución al problema identificado se planteó la implementación de un sistema de asignación que permita al cliente generar un autoservicio digital lo cual generaría diversos beneficios tanto al cliente como a la empresa, como desarrollo de la solución se compara el sistema actual y el propuesto para dejar de manera clara las mejoras y beneficios de la implementación, los cuales son: menos tiempos de espera, reservas anticipadas, disminución por costo de movimientos para el despacho, pagos online y mejora de la planificación para el despacho de contenedores.\r\nLuego de la evaluación económica se obtuvieron resultados que manifiestan la alta rentabilidad de la implementación del proyecto (VAN de 940,298 soles y TIR de 87.5%), adicional a ello el payback es de 1 año y 02 meses y el resultado del ROI indica que por cada sol invertido se recupera 0.8 soles por ahorros generados.\r\nLos resultados de la implementación manifiestan mejoras en tiempo y costos del proceso lo cual cumple con los objetivos estratégicos de la empresa.",
+  "abstract_en": "This study deals with the problems identified in the assignment process of empty containers in a logistic operator.\r\n  The ineffectiveness of the assignment process was the problem identified;    this problem was manifested with queues and customer complaints.\r\nAs an alternative solution to the problem identified, the implementation of an assignment system that allows customers to generate a digital self-service generates benefits to both customers and company, as the development of the solution this work compares the current system and the proposed one. To make clear the improvements and benefits of implementation, the lesser are: less queues, anticipated reservations, reduced movements, online payments and improved planning containers.\r\nAfter the economic evaluation, results were obtained and show the high profitability of the implementation of the project (NPV of 940,298 soles and IRR of 87.5%), additional the recovery period of payment is 1 year and 02 months and the result of the ROI indicates that for each sol invested is recovered 0.8 soles per savings generated.\r\nThe results of the implementation show improvements about time and costs of the process and they fulfills with the strategic objectives of the company.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Mejora del proceso operativo de asignación de contenedores.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión logística",
+  "sector_empresa": "Logística y transporte",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "yrupailla_hd.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/c5030205-227f-453e-a1e9-5c83af7ccffa/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2018-05-04",
+  "archivo_json": "tesis/2017_Yrupailla_Huaman_10985.json"
+}

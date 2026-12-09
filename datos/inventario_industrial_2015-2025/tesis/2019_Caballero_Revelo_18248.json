@@ -1,0 +1,56 @@
+{
+  "id": "20.500.14076/18248",
+  "uuid": "96e42d5f-4b27-4697-b391-02389baa1708",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/18248",
+  "titulo": "Diseño de un modelo de gestión integral para el incremento de la competitividad en una empresa de calzados",
+  "autores": [
+    "Caballero Revelo, Sanndy Lizbeth"
+  ],
+  "anio": 2019,
+  "asesor": {
+    "nombre": "Flores Bashi, Carlos Antonio",
+    "orcid": "https://orcid.org/0000-0002-9304-885X"
+  },
+  "jurados": [
+    "Krajnik Stulin, Franco Luciano",
+    "Ponce Sánchez, Carlos Fidel"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Pequeñas y medianas empresas",
+    "Modelo de gestión integral",
+    "MIPYME"
+  ],
+  "resumen": "El objetivo de este proyecto es incrementar la competitividad en una empresa de calzados mediante el diseño de un Modelo de Gestión Integral basado en la NTP 933.961 Gestión Integral de la MIPYME.\r\nLa investigación inicia con el diagnóstico de la empresa, marco teórico y metodológico a fin de definir el problema a solucionar. Luego se desarrolla el diseño del modelo de gestión. Posteriormente, se evalúan los resultados y se realiza la evaluación económica del proyecto.\r\nLa implementación de un Modelo de Gestión Integral permite el incremento de la competitividad, viéndose reflejada en el indicador de producción y operaciones a través del incremento de la productividad global en 28.93%, indicadores de aseguramiento de calidad logrando una reducción de devoluciones en 34.15%, de igual manera una reducción en 64.10% de los costos de no calidad, por otro lado a través de la mejora de indicadores de contabilidad y finanzas se obtiene un incremento en 67.56% del margen de utilidad y evitando multas por incumplimiento de normas legales y tributarias, y finalmente mediante el indicador de recursos humanos logrando un 85.25% del nivel de desempeño de sus colaboradores.\r\nFinalmente, se realiza la evaluación económica de la propuesta, obteniendo un TIR de 77% que es mayor al costo de oportunidad del capital de la organización y un VAN de S/. 13,331.20 > 0, indicando la factibilidad y rentabilidad del proyecto respectivamente.",
+  "abstract_en": null,
+  "linea_investigacion": {
+    "linea": "Emprendimiento e innovación, producción, competitividad y desarrollo empresarial",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Modelo de gestión integral MIPYME para incrementar competitividad.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión empresarial",
+  "sector_empresa": "Manufactura",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "caballero_rs.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/461123f5-477e-489c-89b4-6f088e2f071d/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2019-07-15",
+  "archivo_json": "tesis/2019_Caballero_Revelo_18248.json"
+}

@@ -1,0 +1,1459 @@
+[
+ {
+  "id": "20.500.14076/7891",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7891",
+  "titulo": "Implementación de un Sistema de Gestión de Mantenimiento en una fabrica de cintas para sistemas de computo y oficinas",
+  "autores": [
+   "Pacheco Martínez, Rosa Isabel"
+  ],
+  "anio": 1997,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Productividad",
+   "Planeamiento y evaluación"
+  ],
+  "resumen": "El presente informe describe las actividades realizadas durante el desarrollo de un Programa de Control de Mantenimiento en una Fábrica de Cintas Impresoras ubicada en la ciudad de Lima.\r\nDesde su inicio la empresa se dedicó básicamente a la actividad productiva sin darle la debida importancia al aspecto del mantenimiento, razón por la cual experimentaron serios problemas, entre ellos, la dificultad en el suministro de componentes y repuestos de las máquinas de procedencia extranjera, así como un sobrestimado aumento en los costos de reparación.\r\nPor lo que a través del análisis del mantenimiento actual y haciendo uso de conceptos como: Disponibilidad, Criticidad, Confiabilidad y Mantenibilidad de sus máquinas y equipos se podrá concretar un Sistema de Mantenimiento centrado en la inspección y programación, que nos ayudará en el mejoramiento del rendimiento de los equipos, considerando el menor costo por stock de repuestos y componentes, redundando todo esto en beneficio para la empresa.",
+  "uuid": "67d74a5d-0d1b-42b8-8c64-a2776e7d05a9",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/7831",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7831",
+  "titulo": "Sistema de planificación de los recursos de la empresa (ERP) y la administración de la cadena de abastecimiento (SCM)",
+  "autores": [
+   "Camino Cabrejos, Luis Armando"
+  ],
+  "anio": 2001,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Gestión de inventario",
+   "Cadena de suministros"
+  ],
+  "resumen": "El objetivo de este informe profesional es presentar una experiencia del ciclo de implementación de un ERP en una empresa. En especial, de la implementación de los procesos de soporte a la administración de la cadena de abastecimiento y los beneficios obtenidos.\r\nLos sistemas ERP (Enterprise Resource Planning), son poderosos sistemas pre-programados que permiten a las empresas integrar una variedad de funciones distintas como la contabilidad, recursos humanos, distribución, producción, compras, entre otras. Los principales son SAP, Peoplesoft y J.D. Edwards. Se explica la importancia de los ERP, los principales proveedores, cómo agregan valor los ERP y se describen los módulos del ERP BPCS, de mucho éxito en Latinoamérica en los 90’s.\r\nUna cadena de abastecimiento consiste de todas las etapas involucrados directa o indirectamente en atender los requerimientos de los clientes. Son cinco las etapas u organizaciones típicas involucradas: cliente, detallista, distribuidor, planta manufacturera, proveedor de materias primas.\r\nSe presenta cómo la implementación de un ERP en la Cadena de Abastecimiento permite obtener beneficios a nivel empresa, estructura organizativa, procesos, sistemas, aumento de las ventas y reducción de los inventarios de productos terminados en una empresa lechera de Chile.",
+  "uuid": "5f6300c7-c6eb-4798-837e-66b50946a30b",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/7802",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7802",
+  "titulo": "Aplicación de internet para la implementación de una política de gobierno electrónico : portal de compras de Aduanas",
+  "autores": [
+   "Yaya Espinoza, Silvia"
+  ],
+  "anio": 2002,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero de Sistemas",
+  "programa": "Ingeniería de Sistemas",
+  "jurados": null,
+  "palabras_clave": [
+   "Adquisiciones y contrataciones del Estado",
+   "Compras del Estado"
+  ],
+  "resumen": "La Superintendencia Nacional de Aduanas del Perú, a la que también se le denomina ADUANAS, es una Institución Pública Descentralizada del Sector Economía y Finanzas, con personería jurídica de Derecho Público, creada por Ley 24829 y con autonomía administrativa, económica, presupuestal, financiera y técnica en el ejercicio de sus atribuciones (Art. 1o de Ley Orgánica de Aduanas, aprobada por Decreto Ley N° 26020). Es la entidad encargada de facilitar el comercio exterior, realizar la recaudación por estos conceptos y prevenir y combatir el contrabando\r\nADUANAS se ha apoyado en las tecnologías de información para dar mejores servicios a los ciudadanos. La nueva gestión de ADUANAS, si bien encontró una institución automatizada: la aduana virtual, tiene el propósito de alcanzar la eficiencia en todas sus operaciones. Por ello su política está centrada en la transparencia y eficiencia:\treducción de papeles,\r\nsimplificación de trámites, gratuidad de los servicios, etc. A estos cambios se les denominó Aduana de Segunda Generación.\r\nEs por ello que en el Plan Estratégico 2001-2005 se plasma la hueva corriente de “Servicios Públicos Integrados”, basados en brindar el servicio a los ciudadanos a través de una ventanilla única de atención virtual: el Portal Aduanero. Debido a la diversidad de servicios que se ofrece, se ve la necesidad de segmentarlo, atendiendo criterios tales como: la naturaleza del servicio, los requerimientos de los usuarios, público a quien va dirigido (toda la ciudadanía).\r\nEl proceso se inició con la operatividad Aduanera, brindando diversa información y servicios a través del Aduanet, el portal de ADUANAS. Así, el interés se dirige ahora en la parte administrativa de la Institución\r\nEs sabido que los procesos de adquisición del Estado han constituido siempre un tema que siempre fue y será cuestionado, en el sentido de la transparencia de los procesos y la posibilidad de brindar iguales oportunidades a las empresas del medio en convertirse en proveedores.\r\nSurge entonces la necesidad de crear un mecanismo que asegure transparencia en el proceso apoyándose para tal efecto en las herramientas informáticas de la tecnología Web.\r\nAsí, el PORTAL DE COMPRAS DE ADUANAS, utiliza el Internet como un entorno electrónico en el cual se llevan a cabo tanto la entrega de información a los proveedores de ADUANAS, la entrega de bases, así como su inscripción en determinado proceso, la recepción de las propuestas y la publicación de los resultados o buena pro. Asimismo, los entes fiscalizadores de ADUANAS tienen una herramienta para analizar su labor administrativa.\r\nLa solución está implementada haciendo uso de la infraestructura del Portal de Aduanas, utilizando las facilidades y los estándares Web. La aplicación corre en el servidor Web de Aduanas, utilizando el mismo motor y base de datos, de tal manera que esté integrado a la parte administrativa del SIGAD (Sistema Integrado de Gestión Aduanera)\r\nNo es, en este momento, una iniciativa aislada: en la mayoría de portales del estado una publicación tanto de las bases como del estado de sus procesos de adquisición. Este portal pretende ir un paso más adelante permitiendo una participación activa del postor a través del mismo.\r\nRespecto al tema legal, las adquisiciones y contrataciones del estado se rigen por la ley de Contrataciones y Adquisiciones del Estado, donde se autoriza a las instituciones públicas a emplear tecnologías de información en los actos por realizarse durante el proceso de selección, aunque no libera la obligación de usar los sistemas tradicionales, salvo la autorización expresa de los interesados.\r\nSin embargo, el empleo de los medios electrónicos requerirá de medidas adicionales de regulación de registro de firmas y seguridad en la transmisión de información, entre otros.\r\nExiste, sin embargo, la mayor disposición por el ente normativo, el CONSUCODE (Consejo Superior de Adquisiciones y Contrataciones del Estado) de brindar las facilidades necesarias a organismos que, tal y como lo viene haciendo ADUANAS, pretenden dar una mayor modernidad a estos procesos: modernidad que se traduce en una mayor transparencia, igualdad de oportunidades y mayores facilidades a los proveedores.",
+  "uuid": "9152188b-a810-4997-8120-3d3f68ae12a4",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/8027",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/8027",
+  "titulo": "Calidad del servicio de atención de averías en el servicio de televisión por cable (CATV)",
+  "autores": [
+   "Inga Victorio, Carlos Edinson"
+  ],
+  "anio": 2002,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Mejora continua",
+   "Medición de niveles de satisfacción"
+  ],
+  "resumen": "El presente trabajo tiene por objetivo contar con una herramienta de trabajo de utilidad dentro de la gestión en las unidades operativas para la actividad de mantenimiento de redes de abonado del Servicio de Televisión por Cable en Telefónica del Perú SAA.\r\nLas unidades operativas (Jefaturas) a las cuales se hace referencia pertenecen a la Gerencia Soporte Técnico de la Gerencia Central Residencial, dichas Jefaturas tienen a su cargo, desde el mes de abril del 2001, la gestión de la Red externa y Red de abonado que permite llevar la señal de Televisión hasta nuestros Clientes.\r\nEspecíficamente La Jefatura a considerar para el estudio es la encargada de tener operativa la red de abonado, las actividades de mantenimiento se inician con el reclamo de un Cliente por desperfectos en el servicio (averías).\r\nPara atender las averías se contratan los servicios de una empresa colaboradora la cual es la encargada de atender en primera instancia a los Cliente, los cuales presentas serias dificultades en la calidad trabajo y de la atención, en tal sentido se ha optado por enfocar la atención en este tema fundamental en estos tiempos donde existe alta competencia\r\nSe determina que la Herramienta adecuada es el Mejoramiento Continuo, en este trabajo se elabora el planeamiento para lograr la calidad en la atención a nuestros Clientes\r\nDe no adoptarse ninguna medida pronto tendremos menos Clientes y muchos esperando la oportunidad de contratar los servicios de nuestra competencia.",
+  "uuid": "6e3e8384-9484-4fbf-bf90-80a831ade77b",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/8004",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/8004",
+  "titulo": "Implementación de un switch transaccional para la comercialización de minutos Prepago en línea",
+  "autores": [
+   "Mormontoy Dueñas, Yury"
+  ],
+  "anio": 2002,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero de Sistemas",
+  "programa": "Ingeniería de Sistemas",
+  "jurados": null,
+  "palabras_clave": [
+   "Telecomunicaciones",
+   "Negocios electrónicos"
+  ],
+  "resumen": "El mercado peruano cuenta con la presencia de empresas líderes en el mercado mundial de las telecomunicaciones, ofreciendo a nuestro mercado una diversidad de servicios como, telefonía fija, telefonía pública, telefonía celular, transmisión de datos, Internet y telefonía rural, las empresas de telecomunicaciones se han destacado principalmente en la economía peruana por ser el rubro con mayor nivel de inversión extranjera en estos últimos años.\r\nDos de los principales servicios públicos de telecomunicaciones en el mercado peruano son sin duda la telefonía móvil y la telefonía fija, donde, desde el año 1999 la telefonía móvil ha igualado a la telefonía fija, logrando el primero ser considerado uno de los medios más importantes en las comunicaciones para los peruanos.\r\nDe los productos ofrecidos al mercado peruano por la telefonía móvil, “POSTPAGO” y “PREPAGO\", el producto PREPAGO ha incrementado su presencia considerablemente desde su aparición en el año 1997, tardó no más de 4 años en superar al producto POSTPAGO, producto que venía operando desde el año 1991 con éxito (el producto POSTPAGO es conocido también como servicio celular con contrato), desde la aparición del producto PREPAGO en nuestro mercado el nivel de participación ha sido exponencial hasta contar con el 60% de presencia en el mercado celular actual, siendo esto un estándar en los mercados mundiales.\r\nLa característica principal del producto PREPAGO es sin duda que no obliga al usuario a firmar un contrato y mantener una permanencia u obligatoriedad de pago mes a mes contra una cantidad de minutos pre-contratados, más bien brinda una facilidad de comunicación vía la compra de “tarjetas prepago”, esta tiene dos presentaciones “tarjetas prepago físicas” y “tarjetas prepago virtuales”.\r\nLas “tarjetas prepago físicas” se puede comprar en cualquier canal físico de distribución, como bodegas, gasolineras, súper mercados, farmacias, etc., la presentación depende del operador telefónico móvil, usualmente los montos están alrededor de los 20 soles, 40 soles, 80 soles y 120 soles, son montos fijos y el PIN está protegido por una banda de seguridad.\r\nLas “tarjetas prepago virtuales\" se puede comprar vía medios electrónicos de bancos y financieras, mediante los principales canales de comercialización como IVR, ATM y WEB, los montos son de la misma manera que las tarjetas prepago físicas pero el PIN normalmente es impreso por los ATM, dictados por el IVR o mostrados en las páginas WEB.\r\nEn el presente proyecto se ha desarrollado un proceso de reingeniería a los dos anteriores esquemas, donde se ha identificado la necesidad de implementar tecnología al comercio de las tarjetas prepago, con el objetivo de reutilizar todos los canales de venta existentes y los medios de pagos ofrecidos por los bancos y financieras, estos ofrecen una disponibilidad de 24 horas al día durante los 365 días del año vía sus IVR, ATM, Páginas WEB, Ventanillas, y otros, para poder comercializar las tarjetas prepago con abono directo de minutos prepago al celular deseado y el cargo del costo al medio de pago, permitiendo que el cliente pueda comprar la cantidad que desee libremente.\r\nPara poder implementar esta tecnología las empresas de telecomunicaciones móviles necesitan contar con tecnología compatible con los bancos y financieras.\r\nCon esta tecnología se consigue que las empresas de telecomunicaciones en general inicien una carrera de integración al mercado financiero electrónico, reutilizando todos los canales de distribución existentes en todo el País para comercializar los productos propios de las empresas de telecomunicaciones y también que las empresas financieras identifiquen a las empresas de telecomunicaciones móviles aliados para el comercio electrónico móvil.",
+  "uuid": "d75f23ed-4f6c-4ecd-8498-43522bf0454b",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/7931",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7931",
+  "titulo": "Los créditos y su influencia en los Estados Financieros",
+  "autores": [
+   "Parraga Luque, María del Carmen"
+  ],
+  "anio": 2002,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Sistema bancario",
+   "Interbank"
+  ],
+  "resumen": "El sector financiero ha tenido un año menos duro al año 2000, producto del esperado proceso de reactivación de la economía del país. Los rezagos de la crisis financiera internacional conllevaron a la restricción de las fuentes de financiamiento externas y la salida de capitales del mercado local.\r\nLos cambios en el mercado financiero continuaron: varios bancos pequeños fueron intervenidos e Interbank consolidó la fusión con el Banco Latino, dentro del programa de consolidación financiera propiciado por el gobierno. Interbank se dedica principalmente a actividades de banca comercial, ofreciendo servicios de banca general a personas naturales y jurídicas. Dependiendo del tipo de cliente, estos servicios incluyen créditos personales y corporativos, captación de recursos, financiamiento para operaciones de comercio exterior, créditos hipotecarios, tarjetas de crédito y débito, banca electrónica, servicios de custodia, servicios de cobranza, entre otros.\r\nSe ha realizado un análisis a nivel global del sistema bancario y a detalle del banco Interbank. El análisis se enfocó principalmente en la evolución del nivel de colocaciones entre otros, y su correspondiente relación en los estados financieros. Para lo cual se efectuó un análisis considerando diferentes tipos de créditos (vigente, vencido, refinanciado y cobranza judicial) utilizando las dinámicas contables según lo normado por la SBS.\r\nAsí, durante el año 2001, las colocaciones del sistema financiero disminuyeron en casi US$ 1.800 millones en los últimos 10 meses. Sin embargo, el nivel de morosidad empezó a caer a niveles por debajo del 10%.\r\nLos créditos es el principal producto de toda entidad financiera y va a depender mucho del gobierno que permita generar leyes para que las empresas medianas accedan al mercado de capitales; en cuanto a menores tasas de interés y menor proceso de otorgamiento al crédito.",
+  "uuid": "0939fa71-f518-4ce1-9294-e3a05e6d58b8",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/6537",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/6537",
+  "titulo": "Software electoral usando UML",
+  "autores": [
+   "Díaz Castillo, Jeny Jesús"
+  ],
+  "anio": 2002,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero de Sistemas",
+  "programa": "Ingeniería de Sistemas",
+  "jurados": null,
+  "palabras_clave": [
+   "Software electoral",
+   "Proceso electoral",
+   "Uso del UML"
+  ],
+  "resumen": "El objetivo de este documento es analizar el ámbito actual en el que se\r\ndesenvuelve el Proceso Electoral y dar una propuesta de mejora orientada a\r\nadministrar la información en forma oportuna y suficiente.\r\nEl Software electoral está orientado básicamente al Organismo encargado\r\nde los Procesos Electorales del país. Este sistema debe ser capaz de\r\nfuncionar en cualquier punto de la Nación y a su vez realizar la consolidación\r\nde toda esta información en un Servidor Central para la obtención de\r\nresultados.\r\nPresentaremos de una manera sencilla y práctica el Análisis y Diseño del\r\nSoftware Electoral, para lo cual detallaremos cada uno de las etapas que\r\ncomprenden el Proceso Electoral usando UML.\r\nEl Uso del UML para el Desarrollo del Software Electoral es una herramienta\r\nvaliosa para el entendimiento del Proceso Electoral desde el ámbito de\r\nSistemas.\r\nEsto permite que clientes, usuarios, analistas, diseñadores, programadores,\r\ningenieros de prueba y directores puedan especificar, diseñar, implementar,\r\nprobar y utilizar el sistema, Así como utilizar y modificar el sistema de\r\ngeneración en generación.",
+  "uuid": "2e495cb7-2f1a-4d64-a2e5-73c21a0301ce",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/7730",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7730",
+  "titulo": "Implementación de un telecentro en el departamento de Junín",
+  "autores": [
+   "Palpán Vilca, Silvia Rosario"
+  ],
+  "anio": 2003,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Tecnologías de información",
+   "Proyectos sociales"
+  ],
+  "resumen": "En el Departamento de Junín Provincia de Chupaca encontramos al Distrito de Chongos Bajo, el cual presenta deficiencias serias en Tecnologías de Información en el desarrollo de su zona. Este trabajo ayudará a la zona a tener acceso a la sociedad del conocimiento y lograr acortar la brecha digital existente en tecnologías de información en las zonas rurales. También será de apoyo al sector educación y agrícola. El Perú se encuentra entre los países más pobres de América Latina. El gobierno peruano mediante FITEL tiene la misión del desarrollo de Internet en zonas rurales pobres del país. El Telecentro tendrá las características iniciales de un Telecentro Básico posteriormente puede ser asimilado por una cadena de Telecentros. En lo referente a financiamiento el Instituto para la conectividad de las Américas (ICA) promueve la implementación de aplicaciones innovadoras de Tecnologías de Información y Comunicación (TICs). La sostenibilidad política, social, tecnológica y económica será establecida mediante mecanismos que lleven al Telecentro a ser autosostenible. La medida de la evaluación y análisis del impacto se realizará mediante mecanismos establecidos. Finalmente, este telecentro ayudara a la población de la zona a tener información apropiada, y pertenecer a una red de información.",
+  "uuid": "d4dfdd9a-2b3f-430b-89b2-6db78f07852b",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/7945",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7945",
+  "titulo": "Plan de marketing y comercio electrónico de una empresa textil",
+  "autores": [
+   "Quispe Tunqui, Eulogio"
+  ],
+  "anio": 2003,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero de Sistemas",
+  "programa": "Ingeniería de Sistemas",
+  "jurados": null,
+  "palabras_clave": [
+   "Estrategias adoptadas",
+   "Aprendizaje organizacional"
+  ],
+  "resumen": "Textil Santa Rosa es una empresa industrial de origen familiar que produce y comercializa hilado acrílico, a partir del cual, otras empresas fabrican chompas (de uso diario) y calcetines entre otros; Textil Santa Rosa tiene una antigüedad de 25 años, y desde su fundación fue creciendo paulatinamente, hasta que, en 1985, el líder fundador delega algunas funciones y organiza la Gerencia y las áreas.\r\nLos compradores de hilado acrílico son empresas tejedoras y empresas distribuidoras, que en general tienen una clara visión de negocios, pero que, en algunos casos, aún subsiste una escasa cultura empresarial; el mercado objetivo de Textil Santa Rosa está formado por 10 clientes base, algunos de los cuales acompañan a Santa Rosa desde su fundación y están distribuidos geográficamente en Lima, Huancayo y Puno.\r\nLa estructura de decisión de Textil Santa Rosa está formado por el Directorio, la Gerencia General, 4 Gerencias operativas y una Subgerencia; en líneas generales e históricamente Textil Santa Rosa ha sido una empresa exitosa, por cuanto en los últimos 10 años permitió el nacimiento de otras empresas; actualmente a pesar de la dureza del mercado y de sus limitaciones en la tecnología, la situación de Textil Santa Rosa es aún saludable en las temporadas en que trabaja a plenitud su planta y la respectiva comercialización.\r\nPara el presente proyecto, no se utiliza el nombre real de la empresa; Textil Santa Rosa es un nombre seleccionado al azar; también debemos indicar que, en varios aspectos de gestión productiva, de administración y del análisis financiero se ha recurrido a simulación estadística.\r\nTextil Santa Rosa es la segunda empresa más importante en el mercado nacional y proyectándose a mediano plazo requiere mejorar su posicionamiento en el sector de hilado acrílico; Para el año de referencia (2002) la producción fue el 82% de su capacidad y sus ventas fueron el 77% de su capacidad de producción, ambiente en el cual la rentabilidad de la empresa, no es saludable; históricamente la gestión de tiendas propias no ha dado los resultados que la empresa esperaba; en cambio el trabajo en conjunto con las empresas distribuidoras, afrontando cada parte los riesgos propios del negocio, han generado mejores resultados; el rubro de hilado acrílico es altamente estacional, además muy sensible a las fluctuaciones económicas y financieras del mercado nacional; finalmente debido a políticas no apropiadas de la empresa, aunado al fenómeno del niño de 1998, hay una merma considerable en los ingresos de los trabajadores, así como una ausencia de reciclaje en algunos especialistas, situaciones que no permiten evaluar con claridad los resultados de la empresa a mediano plazo.\r\nEn este escenario el proyecto tiene los siguientes objetivos; mejorar sustancialmente el posicionamiento de Textil Santa Rosa en su sector en el mercado nacional y con mayor énfasis en el mercado boliviano; la planta debe producir a plena capacidad en cada período y además se debe comercializar el integro de la producción en el mercado peruano y boliviano; anualmente deberá incorporarse al área de ventas, dos nuevos distribuidores, luego de una exhaustiva selección, para captar más clientes y explorar nuevos mercados; explorar y conquistar sistemáticamente el mercado boliviano, con el fin de ampliar y diversificar el actual mercado; mejorar la productividad y el desarrollo personal de los factores humanos, con el fin de mejorar la competitividad de Textil Santa Rosa, en el mediano y largo plazo; y finalmente implementar el comercio electrónico como otro canal de transacciones.",
+  "uuid": "9c29c8b0-bc76-4020-93da-f85edfeec66a",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/7714",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7714",
+  "titulo": "Planeamiento estratégico aplicado a Volcan Compañía Minera S.A.A",
+  "autores": [
+   "Arellano Obregón, Juan Rafael"
+  ],
+  "anio": 2003,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Extracción polimetálica",
+   "Planeamiento estratégico"
+  ],
+  "resumen": "El sector minero vive hoy una de las etapas más críticas de su historia, debido a varios factores como la intensa competencia que determina la tendencia a la baja de los precios internacionales o la sustitución de materiales. Desde sus inicios la actividad minera se ha considerado como la más rentable del país. Se considera al Perú como país minero debido al:\r\nMedio geológico excepcionalmente rico, recursos minerales en importante cantidad y calidad, es líder mundial en producción de plata, zinc, plomo, cobre y oro.\r\nÁrea inexplorada de gran potencial; sólo se ha explorado el 10% del territorio.\r\nImportante infraestructura; energía, ferrocarril, caminos y puertos\r\nEntre otros motivos para denominar al Perú como país minero está en que en los últimos diez años la minería ha aportado el 45.9% de las divisas generadas en el Perú, el 22% de los impuestos que son pagados al fisco proviene de la minería y el petróleo, y por otro lado, 18 de los departamentos del Perú tienen actividad minera en este momento y en contraposición con otras actividades económicas, la minería ha crecido en un 8% en la última década.\r\nSin embargo, el lado negativo está en el aspecto ambiental, el cual reclama una mayor preocupación y por ende una mayor inversión en estudios y programas tendientes a minimizar el impacto ambiental.",
+  "uuid": "ab49ee09-3c91-4b2a-bec8-ce3982aaf266",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/7962",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7962",
+  "titulo": "Portal de Servicios Web orientada a la información estadística y/o financiera",
+  "autores": [
+   "Aliaga Artica, César"
+  ],
+  "anio": 2003,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero de Sistemas",
+  "programa": "Ingeniería de Sistemas",
+  "jurados": null,
+  "palabras_clave": [
+   "Tecnologías de información",
+   "Servicio de administración tributario"
+  ],
+  "resumen": "La necesidad de contar con información actualizada en este mundo globalizado, es muy importante para el común de los mortales más aún para las empresas. Así mismo debido al crecimiento de tecnologías de información y su aplicación en los negocios han hecho que las empresas se desarrollen en distintos modelos de negocio como son B2B, B2C, B2G, etc.\r\nEl comercio entre empresas (B2B) tiene como principal característica de: aporta valor añadido a las empresas, y lo crea en cuatro sentidos: facilitando una expansión de los mercados; ofreciendo unos precios menores para los compradores; disminuyendo los costos de adquisición de los compradores e identificando a las empresas más eficientes\r\nPor esto la información que necesitan las empresas a primera hora del día es de vital importancia para realizar sus operaciones con mayor flexibilidad y agilidad. Información como, por ejemplo: tipo de cambios monetarios, bursátil, indicadores financieros, tasas de interés, etc.\r\nSi bien es cierto en la actualidad las empresas cuentan con diversos medios y/o canales para obtener la información oportuna (vía teléfono, e-mail, boletines informativos, televisivo, revistas especializadas o diarios físicos) y así realizar sus operaciones diarias , estas operaciones siempre son realizadas por una persona \"encargado” en forma manual, lo cual deberá revisar la información llegada (vía email, diario, etc.) o empezar a \"marcar” (llamadas telefónicas) a las empresas que para conseguir estas; Muchas veces los resultados de esta operación son sin éxito o con mucho costo de tiempo esperando en una respuesta oportuna.\r\nMuchas veces las empresas tienen que obtener información de diferentes fuentes de información según rubros o especialidades de cada una; por lo tanto, se encontrara con múltiples formatos de información. Este inconveniente de formatos con presentación de la información distinta, hace que se pueda incurrir en un error cuando se realice la preparación (formateo) de la información para su explotación o uso de la misma. Los distintos formatos de presentación pueden ser en una hoja de cálculo (hoja Excel), en otros casos en archivos planos (txt) y en otros definidos por las empresas o entidades fuentes de información\r\nLas empresas necesitan cargarlos en sus sistemas esta información. Por lo que tendrán que preparar un nuevo \"formateo” de dicha información para la carga respectiva.\r\nEste tipo de operaciones se realiza más de una vez al día (en cierto tipo de información es necesario tener el valor actualizado en tiempo real), Existe por lo tanto un costo que las empresas “no ven” gastando tiempo en “llamadas”, costo por llamada, formateo de información, etc.\r\nEstos costos se pueden reducir haciendo el uso de la tecnología de Servicios Web (Web Services) para lo cual el presente informe tiene como objetivo en desarrollar un “Portal de Servicios Web orientado a la información estadística y/o financiera”. Este Portal contará con un conjunto de Servicios Web disponibles para las distintas empresas según la información que requiera, organizada por rubros y categorías de información.\r\nEn ese contexto tomaremos a la empresa Servicio de Administración Tributaria (SAT) como una empresa “usuaria” analizando su problemática actual de abastecimiento de la “información” y así dar una mejor solución la servirá para el crecimiento de su productividad en sus actividades u operaciones.\r\nAdicionalmente al desarrollo del “Portal de Servicios Web orientada a la información estadística y/o financiera”, es crear los medios necesarios para la mejor explotación de la información contenida en este portal.\r\nEstos medios pueden ser desde crear aplicativos que se instalaran en las empresas \"usuarias” que permita conectarse con el centro de Servicio Web y así obtener la información necesaria para beneficio de sus asociados.",
+  "uuid": "f7db5743-71c9-45d8-a94e-4342c15adc6e",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/7592",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7592",
+  "titulo": "Adquisición e integración de un ERP textil al sistema administrativo-financiero de una empresa textil peruana",
+  "autores": [
+   "Solano Martínez, Carlos  Enrique"
+  ],
+  "anio": 2004,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero de Sistemas",
+  "programa": "Ingeniería de Sistemas",
+  "jurados": null,
+  "palabras_clave": [
+   "Integraciones de sistemas",
+   "Sistema de producción"
+  ],
+  "resumen": "Por diversos motivos, en general, la industria textil peruana históricamente no ha invertido en tecnología de información como lo hacen otras industrias. Hasta hace muy poco, ninguna empresa textil peruana contaba con un sistema integrado y unitario. Por consiguiente, muchas tecnologías hoy en boga (CRM, SCM, etc.) son impensables en el sector textil peruano por cuanto no cuentan con la base: un sistema informático que integre los procesos operativos de las áreas administrativas, comerciales y productivas, es decir no cuentan con un verdadero ERP.\r\nAcorde con los tiempos actuales, las oportunidades de negocio, la competencia presente y futura, y las crecientes exigencias del mercado, se configuró la necesidad de optimizar los procesos operativos de las empresas. Por ello se ha iniciado en varias empresas textiles la implantación de sistemas que integran sus procesos operativos. Hoy en día estas empresas ya no sólo invierten en tecnología de producción, sino también en tecnología de información.\r\nPara el caso particular de la Empresa, históricamente se habían tenido malas experiencias con el desarrollo interno de software y con la adquisición de soluciones informáticas de terceros, de allí que siempre este tema fue visto con cierta distancia y escepticismo. Sin embargo, por el cúmulo de problemas con el sistema de información, se hacía ya necesario adoptar una solución, sea esta propia o de terceros. Las propuestas deberían ser bien analizadas a fin de no caer en errores anteriores.\r\nBajo este contexto, se inició en la empresa la modernización del sistema informático, pasando de sistemas aislados, redundantes y no confiables, a la adquisición, desarrollo e implantación de subsistemas orientados a la conformación de un sistema integrado.\r\nPor la naturaleza de la industria textil y la poca oferta en el mercado de una solución unitaria que abarcara completamente los procesos productivos textiles, procesos administrativos y procesos comerciales, se optó por la adquisición de dos soluciones complementarias: por un lado, una solución administrativa-financiera (de origen costarricense) y por otro un ERP especializado en la industria textil (de origen italiano).\r\nSu implementación fue técnica y económicamente exitosa y permitió hacer eficientes los procesos de la Empresa, lográndose trabajar con información oportuna, útil y confiable.",
+  "uuid": "41e87c91-bf6e-491e-9a85-da8ec4585879",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/7336",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7336",
+  "titulo": "Implementación de un sistema automatizado de selección de personal",
+  "autores": [
+   "Orbegoso Chávez, Lourdes Azucena"
+  ],
+  "anio": 2004,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero de Sistemas",
+  "programa": "Ingeniería de Sistemas",
+  "jurados": null,
+  "palabras_clave": [
+   "Sistema automatizado",
+   "Selección de personal",
+   "Recursos humanos"
+  ],
+  "resumen": "La empresa posee como objetivo el gestionar eficazmente la administración de RRHH, gestión de los proyectos de sistemas y ofrecer el soporte necesario a los usuarios, agilizar los servicios generales, velar por la seguridad de la empresa y optimizar la logística, etc. de las empresas que pertenecen al Grupo, así como a las diferentes empresas que se encuentran dentro del mercado actualmente.\r\nEl problema que se va desarrollar dentro de este trabajo, pertenece al Área de Selección de Personal - Gerencia de Recursos Humanos. Esta área se encarga de realizar la búsqueda, y el proceso de selección de los candidatos para las vacantes de personal que se requieran. Este proceso se realiza actualmente solo para las diferentes Empresas del Grupo que lo soliciten.\r\nEl área en su proceso de constante mejora ha redefinido su proceso de selección de personal en base a las mejores prácticas y experiencia en el proceso de ellos mismos, así como de empresas similares en otros países. Asimismo, ha considerado que cuenta con la experiencia necesaria a fin de poder ampliar el rango de clientes: ofreciendo sus servicios de búsqueda y selección de personal a empresas externas al Grupo.\r\nEn su análisis de esta mejora, el área ha concluido con que a pesar de contar con la experiencia necesaria no cuenta con un sistema acorde con el proceso redefinido de Selección de Personal y las características mínimas requeridas para su implementación.\r\nEl sistema con el que actualmente se cuenta, no permite mantener una información centralizada y estandarizada, así como no soporta los múltiples tipos de procesos que se realiza. Asimismo, no permite realizar los reportes de informes de gestión e Indicadores de Desempeño, los que son realizados actualmente de manera casi manual, que conlleva a un gasto mayor en recursos y tiempo. Igualmente, el sistema actual, no soportaría realizar procesos de Selección de Personal para otras empresas.\r\nAnte estas múltiples necesidades, se determinó desarrollar e implementar un sistema que soporte los procesos actuales de Selección de Personal, los procesos de los nuevos clientes (externos) y que ayude en la elaboración de los indicadores de gestión.\r\nLos beneficios que se espera alcanzar son del tipo cualitativo, como es la homogenización del proceso de selección, disminución de tiempos de gestión, administración y control de eventos, disminución en tiempo de elaboración de informes de gestión, solicitados por los clientes, cumplimiento con los pactos de servicios; mientras otros objetivos son del tipo cuantitativo como es: genera disminución en horas hombres en un 33% (proceso de búsqueda de candidatos) y un ahorro anual de 10% en los costos del proceso de selección de personal.",
+  "uuid": "1c48c746-05d8-498b-96b0-26a45fda7535",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/7585",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7585",
+  "titulo": "Rediseño del proceso de logística de entrada para una cadena de farmacias en crecimiento",
+  "autores": [
+   "Arteaga Casas, Guissella"
+  ],
+  "anio": 2005,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Cadena de valor a la unidad de negocios",
+   "Rediseño y optimización de procesos"
+  ],
+  "resumen": "El sector farmacéutico presenta un crecimiento actual del 1.9%; los márgenes de los laboratorios de productos éticos de marca están bajando, por el ingreso de los productos genéricos (éticos) que están ganando participación, llegando a existir una diferencia hasta de 275% entre ambos grupos, se tiene la necesidad de vender por volumen.\r\nAsimismo, la tendencia del mercado es la concentración de cadenas, cuyo poder de negociación es fuerte permitiéndoles ser competitivos en precios y capturar márgenes más altos que los grupos de farmacias y pequeñas cadenas en crecimiento.\r\nPor ello la cadena de farmacia (caso de estudio) se ve obligada a rediseñar sus procesos que conducirán al análisis de procesos como la de toma de decisiones gerenciales; siendo un proceso clave de análisis; la logística de entrada, ello permitirá mantenerse en el negocio y no ser absorbido por las grandes cadenas de farmacias, esto puede darse debido a que por el volumen de sus ventas les permita situarse como clientes A para sus distribuidores y competir con las grandes cadenas.\r\nLa solución consiste en la elección de un sistema de información que brinde el soporte necesario al proceso de la logística de entrada; el mismo que les permitirá decidir con información en tiempo real, los mismos que se verán reflejados principalmente en la optimización del nivel de inventarios y disminución de ruptura de stocks, mejorando tácitamente el nivel de servicio.",
+  "uuid": "7343ccca-bca5-4190-a49c-7bfe5ee1ce09",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/7233",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7233",
+  "titulo": "Desarrollo é implementación de un sistema de gestión de la calidad en una empresa gráfica",
+  "autores": [
+   "Talaverano García, Julio César"
+  ],
+  "anio": 2006,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Empresa gráfica",
+   "Mapa de procesos",
+   "Método deming"
+  ],
+  "resumen": "Actualmente se está viviendo en un Mundo Globalizado, incierto, competitivo y donde la única constante son los cambios acelerados en nuestro diario vivir. Ello ha producido cambios en la mente de los empresarios, y del capital humano que con el resto de factores de la producción hacen posible producir bienes y servicios que sirvan para satisfacer con calidad las necesidades y expectativas de los clientes.\r\nEn el sector de la industria gráfica traería un crecimiento de la demanda de este tipo de servicio como consecuencia de la guerra del marketing que cada día va tomando más impulso en el país.\r\nAsociados Gráficos S.A. es una empresa del sector gráfico, que brinda los servicios de Diseño, Pre prensa e Impresión Digital. Tiene 16 años de funcionamiento: básicamente, el tipo de maquinaria y equipo con que cuenta la empresa es de tecnología extranjera, por lo cual a nivel local no abunda información sobre éstas, además este tipo de negocio y su know how no es común en el medio, motivo por el cual no existen actualmente lineamientos o estructuras organizativas para ser aprovechadas como modelos.\r\nEn el año 2001 la empresa Asociados Gráficos S.A. estaba en un proceso de crecimiento continuo, el cual se venía presentando desde el año 1996. Este crecimiento continuo y de adaptación constante a las necesidades del cliente generó en dicha empresa problemas de Falta de Estandarización de Procesos en sus 3 unidades de negocio; Diseño, Pre prensa e Impresión Digital.\r\nPara ello, en el año 2001 se planteó la propuesta de desarrollar e implementar un Sistema de Gestión de la Calidad basado en el estándar de la Norma Internacional ISO 9001:2000, usando la metodología de enfoque de procesos y el PHVA; el cual permitiría alcanzar los objetivos de mejorar la satisfacción del cliente, mejorar el clima laboral, mejorar la eficiencia organizacional y por ende mejorar los resultados financieros.\r\nAl terminar la implantación del Sistema de Gestión de la Calidad Asociados Gráficos S.A. alcanzó el nivel de desarrollo organizacional y tecnológico deseado sobre la base del estándar internacional ISO 9001:2000, logrando incursionar en los mercados norteamericano y europeo, por las ventajas competitivas que ofrece a un mercado global.",
+  "uuid": "ddc46356-ab3b-4f38-aef9-4525918e6714",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/7457",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7457",
+  "titulo": "Implementación de comercio electrónico en una empresa distribuidora",
+  "autores": [
+   "Ampuero Esquerre, Oscar Alberto"
+  ],
+  "anio": 2006,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero de Sistemas",
+  "programa": "Ingeniería de Sistemas",
+  "jurados": null,
+  "palabras_clave": [
+   "Comercio electrónico",
+   "Sistema de solicitud de cotizaciones"
+  ],
+  "resumen": "El presente Informe se desarrolla en un grupo de empresas peruanas que realizan sus actividades en el sector del comercio, la industria y la agricultura.\r\nEstas empresas están dedicadas a la representación, comercialización, marketing y distribución a nivel nacional de productos farmacéuticos, perfumería y cosméticos, accesorios de farmacia, licores, alimentos, productos para la protección de cultivos e insumos químicos industriales, cuyo volumen de ventas anual supera los US $ 120 Millones.\r\nPara realizar sus operaciones debe comprar y vender productos, a diversos proveedores y clientes, donde cada operación implica emitir órdenes de compra (impresas en papel) a los proveedores y atender pedidos (impresos en papel en su mayoría) de los clientes.\r\nLa emisión de estos documentos ya está mecanizada, sin embargo, para su ingreso al sistema requiere un trabajo manual que, debido a su volumen, ocasiona un mayor consumo de recursos a la empresa.\r\nPara reducir el costo de estas operaciones, se va a utilizar el concepto de comercio electrónico utilizando el EDI (Intercambio Electrónico de Datos) que permite enviar los documentos de órdenes de compra a los proveedores por medio electrónico, y recibir de la misma manera los pedidos de los clientes, cuyo volumen lo justifique, para su procesamiento.\r\nTécnicamente. EDI es la transferencia electrónica de documentos, de un computador a otro, los cuales están estructurados mediante mensajes acordados y estandarizados internacionalmente, con la finalidad de administrar el proceso de flujo de información dentro de los sistemas que regulan el manejo de materias primas, inventarios y productos terminados a lo largo de la cadena de abastecimiento.\r\nDe esta manera se busca incrementar la eficiencia y exactitud en la atención y solicitud de pedidos, lo que permite fortalecer a la empresa mediante la optimización de los procesos y el mejor aprovechamiento de los recursos e inversiones existentes.",
+  "uuid": "a573d0e8-8129-4531-af1e-c54f04832619",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/7505",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7505",
+  "titulo": "Mejoramiento del proceso de capacitación presencial en una entidad del sector público",
+  "autores": [
+   "Ramírez Camones, Godofredo Edgardo"
+  ],
+  "anio": 2006,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Mejora de procesos",
+   "Capacitación presencial"
+  ],
+  "resumen": "El presente informe de suficiencia profesional expone la propuesta de mejoramiento del proceso de capacitación presencial del Centro de Capacitación de una institución estatal.\r\nEl Centro de Capacitación es un órgano de apoyo de la Institución y depende directamente de uno de los dos subjefes institucionales. Tiene como función principal brindar el servicio de capacitación especializada a los funcionarios de la Institución, mediante procesos de capacitación, uno de los cuales y el de mayor relevancia (85% de la atención) es el de capacitación presencial.\r\nA través de la medición de un indicador de satisfacción del cliente, constituido por la calificación realizada por los participantes sobre la calidad del evento y de los docentes, a la finalización del mismo, que arroja un nivel promedio de 65%, se estableció la existencia de un problema de insuficiente calidad de los servicios brindados por el Centro bajo esta modalidad.\r\nAplicando las técnicas de lluvia de ideas y diagrama causa-efecto se pudo establecer las causas raíz del problema, que se centraban en dificultades de gestión del proceso, por parte de los funcionarios coordinadores de los eventos, los directivos del Centro, la relación académica del Centro con las áreas usuarias y los participantes y el apoyo administrativo al proceso. Otras causas importantes que también guardan relación con la gestión del proceso se refieren a aspectos técnico pedagógicos y del planeamiento de las acciones de capacitación presencial.\r\nPara complementar la caracterización del problema y su entorno se realizó un diagnóstico estratégico del Centro de Capacitación (fortalezas, debilidades, oportunidades y riesgos) y un diagnóstico funcional del mismo.\r\nEl marco teórico que sustenta la realización de este trabajo consta de tres partes; la primera ya descrita sobre el análisis de problemas y la identificación de sus causas raíz; la segunda correspondiente a la técnica central para el mejoramiento del proceso planteado, para lo cual se revisó las metodologías de mejoramiento de procesos empresariales (BPI) propuesto por H.J. Harrington en 1993 y la de gestión de procesos de negocio (BPM) planteada por Roger Burlton en 2003; y la tercera técnica que complementa a la anterior corresponde a la diagramación del proceso, revisándose las de BPMN (Business Process Modelling Notation) y la de IDEFO (Integration Definition for Function Modelling).",
+  "uuid": "6c9da7ac-dae0-4f8d-aa7b-a45a72987e73",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/7171",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7171",
+  "titulo": "Smart card : controlador de multiservicios en sitios remotos",
+  "autores": [
+   "Roldán Baluis, César Fortunato"
+  ],
+  "anio": 2006,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero de Sistemas",
+  "programa": "Ingeniería de Sistemas",
+  "jurados": null,
+  "palabras_clave": [
+   "Smart Card",
+   "Tarjeta inteligente",
+   "Automatización de captura de datos"
+  ],
+  "resumen": "La aplicación del presente proyecto está directamente relacionada a los MULTISERVICIOS que una empresa brinda en SITIOS REMOTOS, cuyo control de los múltiples servicios es proporcionado por una tarjeta inteligente.\r\nPara tener una mejor idea de lo qué es MULTISERVICIO en un SITIO REMOTO usaremos nuestra imaginación. Para comprender el concepto de SITIO REMOTO, imaginemos que Ud. es contratado por una empresa minera o una empresa petrolera para trabajar en un cerro de provincia, a casi 4,500 msnm. Una de las primeras preguntas sería cómo llegaría a satisfacer las necesidades primarias de alimentación, de higiene, de descanso y también las necesidades de esparcimiento de los colaboradores contratados. Ahora imagine Ud. a 1,000 ó 2,000 personas trabajando en el mismo cerro de provincia, dichas personas no pueden estar movilizándose desde su hogar al sitio de trabajo y desde su sitio de trabajo a su hogar para satisfacer sus respectivas necesidades primarias. La dificultad de acceso a dicho sitio genera la necesidad de crear CAMPAMENTOS, que albergará a un número considerado de personas, así como también de equipos, de maquinarias y otros. A ese “punto” en el cerro de provincia con dificultad de acceso le llamamos SITIO REMOTO.\r\nUn cerro de Huaraz a 4,300 msnm es el SITIO REMOTO de la Compañía Minera Antamina, un cerro de Cajamarca a 3,500 msnm es el SITIO REMOTO de la Compañía Minera YANACOCHA, las zonas de Sierra y Selva de Cuzco, Ayacucho y Arequipa son los SITIOS REMOTOS del proyecto CAMISEA.\r\nLas compañías mineras/petroleras buscan concentrarse en su FUNCION PRINCIPAL cual es la explotación del sitio remoto asignado, subcontratando empresas o terceros que le proporcionen funciones “secundarias” como prestarles atención a las necesidades de las personas contratadas y que vivirán en un sitio remoto.\r\nLa idea es simular que las personas que se encuentran en un SITIO REMOTO “en realidad” se encuentran en una zona urbana, claro con ciertas diferencias.\r\nA las personas se les identifica asignando un documento de identidad en el SITIO REMOTO, además se identifica sus necesidades: necesitan alimentarse (se instala comedores), necesitan dormir (se instala dormitorios), necesitan ropa limpia (se instala lavandería industrial), necesitan hacer deporte (se construyen lozas deportivas, gimnasio) necesitan recrearse (se instala salas de juego, karaokes, video), comprar insumos de aseo personal y otros (se instala un mini-market), etc.\r\nLa EMPRESA, Sodexho Perú SAC se dedica a brindar todos o algunos de estos servicios (MULTI-SERVICIOS) en SITIOS REMOTOS. Su objetivo principal es automatizar el registro de los consumos de los colaboradores de cada servicio.\r\nLA SOLUCION SURGE DE LA SIGUIENTE NECESIDAD:\r\nLa característica de cada uno de los servicios brindados (en conjunto MULTI-SERVICIOS) es la correcta identificación de la persona y a su vez le permita el consumo directo de alguno de los servicios como si tuviera a disposición de dinero en efectivo sin tenerlo.\r\nSMART CARD soluciona esta necesidad, con todas las características de este tipo de tarjetas, como portabilidad, almacenamiento de memoria, personalización, durabilidad, seguridad, Multi-servicio, libre de mantenimiento.\r\nEl presente proyecto detalla la conveniencia de usar una tarjeta inteligente en comparación con una tarjeta de código de barras o de banda magnética, además como un proceso de negocio “simple” requiere un cambio de actitud en las personas involucradas en la aplicación de la tecnología.",
+  "uuid": "7b935924-c81f-4087-af3c-205cd018635b",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/7096",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7096",
+  "titulo": "Mejora en el proceso de atención de línea telefónica en Telefónica del Perú",
+  "autores": [
+   "Rubiños Montero, Jorge Armando"
+  ],
+  "anio": 2007,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Atención al cliente",
+   "Líneas telefónicas"
+  ],
+  "resumen": "El proceso de atención de las solicitudes de nuevas líneas presenta deficiencias en toda la cadena de atención, registro, asignación de facilidades técnicas, generación del acuerdo de pago e instalación. Encontrando en cada etapa la siguiente problemática;\r\nRegistro. - Pedidos duplicados, dirección mal ingresada en los sistemas, venta en zonas peligrosas o de riesgo, direcciones no normalizadas.\r\nAsignación. - Los pedidos que fueron registrados con dirección no normalizada (estandarizada) hace que el pedido se atendido de forma manual (cantidad de personal insuficiente). La menor cantidad de pedidos son atendidos de forma automática.\r\nGeneración del acuerdo. - Culminado el proceso de registro en los sistemas corporativos, las agencias de venta envían los expedientes a Telefónica donde se valida deuda y datos del cliente, para su posterior pase al área de instalaciones donde se ejecuta la orden. El problema se presenta en los tiempos muertos generados entre la asignación de facilidades técnicas y la generación del acuerdo.\r\nInstalación. - Las contratas no pueden atender la totalidad de solicitudes de los clientes, como consecuencia observan las solicitudes como Cliente ausente, posterga, no desea, etc. Sin visitar a los Clientes.\r\nEn la cadena de atención no se pueden identificar objetivos integrales, solo se observan objetivos por áreas, estos han sido elaborados de manera independiente ocasionado como consecuencia problemas internos entre áreas.",
+  "uuid": "4c4a35f3-fe60-4213-b9c0-eb7b1864298d",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/7142",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7142",
+  "titulo": "Optimización de la disponibilidad de la perforada SKS 12 - REEDRILL en una mina",
+  "autores": [
+   "Torrejón Reyes, Roberto Joel"
+  ],
+  "anio": 2007,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Mantenimiento de bombas",
+   "Empresas mineras"
+  ],
+  "resumen": "El presente trabajo es la aplicación práctica del método de solución de problemas en una empresa minera, específicamente en la flota de perforadoras.\r\nEl problema identificado es el hecho de no alcanzar la meta ofrecida en la disponibilidad de dicha flota, esta situación genérica se lleva a un plano más específico y sobre el cual se tiene el control, es así que a través de data histórica se determina el potencial a mejorar: “Excesivas horas de parada por intervención de Mantenimiento”.\r\nSe conforma un equipo multidisciplinario dentro del área de mantenimiento para analizar las causas, determinar las causas raíces, plantear iniciativas e implementarlas, durante esta etapa se realiza un seguimiento específico para identificar que la iniciativa realmente elimina la causa raíz, para continuar con la iniciativa y las demás de lo contrario se volverá a evaluar las causas raíces.\r\nLas iniciativas se implementaron y se obtuvieron los valores esperados, es una metodología práctica, fácil de aplicar y que fomenta el trabajo en equipo.",
+  "uuid": "2c6da593-8203-4443-b04f-9387f053686a",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/7136",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7136",
+  "titulo": "Reducción del sobre stock de avíos en textil del Valle S.A.",
+  "autores": [
+   "Díaz Huamán, Richard Nery"
+  ],
+  "anio": 2007,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Control integral de stock",
+   "Abastecimiento de avíos"
+  ],
+  "resumen": "El objetivo es minimizar el sobre stock de avíos en una empresa del sector textil: y en el presente trabajo mostraré cual fue el esquema seguido para resolver este problema.\r\nA continuación, muestro un resumen:\r\nEn el CAPITULO I describo la funcionalidad que tiene la empresa en estudio; sus productos de alta calidad, empezando por la materia prima, los clientes exigentes que nos ayudan a ser cada día más competitivos y a la vez exigir a nuestros proveedores un correcto abastecimiento y de excelente calidad e indico nuestro proceso que se integra verticalmente. Asimismo, realizo un diagnóstico mediante la matriz PODA. En cuanto a las fortalezas y debilidades se ha analizado al área de almacén de avíos y en cuanto a las oportunidades y riesgos se ha diagnosticado a nivel del sector textil y confecciones que tiene consecuencias directas en el abastecimiento de los avíos.\r\nEn el CAPITULO II, explicaré todas las acciones efectuadas para resolver el problema dentro de un marco teórico muy práctico, donde muestro un análisis de Paretos que nos ayudarán con el diagnóstico y la subdivisión será clave para analizar la extensa data de los sistemas. Asimismo, se efectuó el análisis causa efecto para visualizar claramente cuáles serían los planteamientos y acciones a llevar a cabo.\r\nCAPITULO III, en este capítulo presentaré el proceso de tomas de decisiones, seleccionando el problema principal y los indicadores nos exigirán metas logradles. Plantearemos acciones concretas que serán efectivas para el cumplimiento de las exigencias establecidas; como son: la reasignación, control abastecimiento, venta externa de avíos no reasignables, explosión de avíos por pedidos, reestructuración de los sistemas de inventarios y requisiciones.\r\nEn el último CAPITULO IV, se mostraré los resultados satisfactorios que se están generando con una efectiva reducción del sobre stock y una adecuada gestión desde PCP Avíos. Se plantearon, además, algunas acciones de garantía, con el único fin de concienciar al personal y a la planta en que en el almacén nada sobra.\r\nEl problema se encuentra ubicado en el almacén de avíos donde se generan las requisiciones que posteriormente son enviadas al área logística, para su gestión de compra.\r\nEs en el almacén, donde sin considerar información valiosa, como el programa de producción, programa de embarque, lead time de compras de avíos, mínimos de compra; se generaban requisiciones que en muchos casos son compras adelantadas y sin un programa gradual de abastecimiento.\r\nEs importante señalar que el sistema “Control Integral de Avíos” (CIA) no permitía visualizar un horizonte de compromisos de avíos sin importar el cliente según programa de embarque. Es decir, existen avíos que son utilizados por diferentes clientes y este sistema no me permitía consolidar la cantidad a requerir sin importar el cliente, con el fin de poder generar una mejor requisición y programar mejor un abastecimiento.\r\nOtro punto importante es que los stocks de Avíos, de clientes con los cuales la empresa ya no tiene relaciones comerciales, no se estaban siendo reasignados a otros pedidos de clientes con los que actualmente se están trabajando; ocasionando stocks inmovilizados.\r\nCon el fin de garantizar el abastecimiento del avió para un pedido determinado, se ha reestructurado el sistema CIA; colocándole cierres tanto de asignación de Avíos y cierres de consumos.",
+  "uuid": "e28f0f5c-86e2-4c7c-ac01-e9f05fba8b19",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/272",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/272",
+  "titulo": "Reorganización del almacén de moldes para optimizar la gestión de abastecimiento al área de producción en una empresa de fabricación de bombas",
+  "autores": [
+   "Hinostroza García, Jhony Andres",
+   "Flores Paucar, Elisban"
+  ],
+  "anio": 2007,
+  "tipo": "Tesis",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Bombas centrífugas",
+   "Almacenamiento de combustibles",
+   "Gestión de empresas"
+  ],
+  "resumen": "El presente proyecto de tesis busca contribuir con los distintos sectores empresariales, dando a conocer herramientas para desarrollar una óptima gestión de abastecimiento al área de producción, así como también busca contribuir al conocimiento en general acerca de la teoría general de control de almacenes y el método científico, herramienta práctica en la solución de problemas y en el desarrollo de proyectos de mejora continua dentro de una organización. \r\nEl proyecto ha sido elaborado tomando en cuenta el método científico, partiendo de la identificación del problema de investigación el cual radica en la gestión de abastecimiento al área de producción, el que se propone solucionar con la reorganización del almacén de moldes. En el Capítulo II se da a conocer el método que utilizaremos en la investigación para luego en el Capítulo III dar a conocer el marco teórico y conceptual. En el Capítulo IV se hace la presentación, análisis e interpretación de datos recolectados para finalmente en el Capítulo VI presentar el análisis económico del escenario propuesto evaluando la factibilidad del proyecto. \r\nFinalmente, este proyecto se presenta con un enfoque práctico, un sustento teórico y basado en un objetivo, el de solucionar el problema principal \"De qué manera la reorganización del almacén de moldes, optimizará la gestión de abastecimiento al área de producción en una empresa de fabricación de bombas”, durante el periodo Junio 2006-Enero 2007.",
+  "uuid": "d0932ce2-e89a-485c-a16c-a6c5ebfc7517",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/7153",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7153",
+  "titulo": "Mejora continua en el sistema de gestión de logística de la planta NNA Lima (Alicorp S.A.A.)",
+  "autores": [
+   "Lambruschini Valdez, Vanessa Kelly"
+  ],
+  "anio": 2008,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Sistema de gestión de calidad",
+   "Sistema de mejora continua",
+   "Alimento balanceado para mascota"
+  ],
+  "resumen": "La Planta Nutrición Animal Lima no cuenta con un responsable exclusivo para la Gestión Logística de las materias primas, insumos, envases e ingredientes que son necesarios para su producción.\r\nLa naturaleza de las operaciones que en ella se realizan hacen que la carga de trabajo mal distribuida nos lleve a problemas de desabastecimiento de stock y/o fallas de oportunidad para su adquisición, conduciendo esto a tener que realizar paradas imprevistas y/o reprocesos de la línea (horas hombre, materiales, fallas de equipo, etc.)\r\nEn los últimos dos años nuestros requerimientos de volúmenes de Producción han aumentado en alto porcentaje, tanto en el mercado local (Perú) como las ventas a nivel exterior Ecuador, y con proyectos en Colombia y Bolivia.\r\nEl considerar un eslabón débil en la cadena del negocio el área de Logística es que la preocupación recae en poder fortalecer las actividades que se realizan y poder implementar un sistema de control de inventarios y mejora continua para una mejor fluidez de la información entre las áreas de Planeamiento, Almacenes y Producción.\r\nLa Mejora Continua implica tanto la implantación de un Sistema, como así también el aprendizaje continuo de la organización, el seguimiento de una filosofía de gestión, y la participación activa de todo el personal.",
+  "uuid": "443ac260-27a3-46a4-89eb-3c9de8d081b7",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/7163",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7163",
+  "titulo": "Mejora de procesos locales para la importación en la empresa Siemens",
+  "autores": [
+   "Ortiz Bosmans, Cristian Alejandro"
+  ],
+  "anio": 2008,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Mejora de procesos",
+   "Empresa Siemens",
+   "Importación"
+  ],
+  "resumen": "El presente trabajo contiene el planteamiento de la solución de un problema empresarial, el cual es el incumplimiento en los plazos de entrega de los productos ofertados a los clientes por efectos de un proceso local de importaciones inadecuado y se desarrolla dentro de la compañía Siemens en Perú.\r\nSiemens es una de las compañías de ingeniería de eléctrica y electrotecnia más grande del mundo, provee tecnologías innovadoras y brinda know how a sus clientes en más de 190 países. Fue fundada en el Perú en 1968 y confirma el crecimiento que ha venido mostrando año tras año y amplía su presencia en el país abriendo una oficina de ventas en Trujillo. Siendo una compañía cuya estructura organizativa se basa en un modelo matricial, posee más de 10 giros de negocio donde encontramos al área de Automatización y Control (A&C) la cual ofrece sistemas, soluciones y servicios para la automatización industrial y de edificios; división sobre la cual se basa la problemática y solución propuesta.\r\nDentro de los principales efectos que encontramos debido a este proceso son las penalizaciones adquiridas; las pérdidas de ventas tanto por cancelación de órdenes como por ventas futuras, mayores costos incurridos para traer la mercadería por medios más veloces y mayores cargas de trabajo para solucionar las emergencias.\r\nPara poder hallar las causas del problema principal se procedió a utilizar el método gráfico de Causa Efecto donde se presentaron diversas causas y se atacaron cada una de ellas. Como primera causa se encontró el diseño del proceso; y para plantear una solución se elaboró un diagrama del proceso actual (/As Is) donde se observaron diversos errores y posibles mejoras (establecimiento de responsables, procesos que podrían realizarse con antelación o en paralelo, actualización de lista de precios), procediéndose luego a proponer un proceso como debería ser {Should Be). Como segunda causa tenemos el seguimiento; por lo que se planteó como solución el establecimiento de hitos de seguimiento, así como informes estadísticos que permitirán la mejora continua del proceso. Como tercera causa tenemos los recursos utilizados, donde hemos incluidos a los proveedores; con estos se propuso un mejor sistema de evaluación mediante la utilización de listas de chequeo y reevaluaciones. Como cuarta causa tenemos el personal; sobre el cual se propuso un sistema de incentivos por comisiones según el resultado de los proyectos.\r\nSe evaluó el proyecto para el periodo de un año, valorizándose las mejoras encontradas las cuales Dieron como resultado una tasa interna de retorno del 29% mensual y una mejora que es pagada en su totalidad al quinto mes de implementada la misma. Como podemos analizar la solución cumple con lo planteado y sería recomendable implementarla a la brevedad posible.",
+  "uuid": "3ef9a671-4a35-47c0-b5d1-bebfa113376d",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/6830",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/6830",
+  "titulo": "Implementación de Lean Manufacturing en la zona de cambio de moldes en una empresa fabricadora de neumáticos.",
+  "autores": [
+   "Torres Quique, Janet Evelyn"
+  ],
+  "anio": 2009,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Implementación de la mejora continua",
+   "Administración de la producción"
+  ],
+  "resumen": "El presente informe tiene como objetivo presentar una propuesta de mejora al proceso de cambio de moldes y bladders en el área de Vulcanización de una empresa fabricadora de neumáticos mediante la implementación de Lean Manufacturing, buscando incrementar el Perfect Turn de prensas y reducir los Tiempos Perdidos por cambios de molde.\r\nLa filosofía de gestión Lean Manufacturing busca que un proceso se enfoque en realizar aquellas actividades que agregan valor y por lo cual el cliente estaría dispuesto a pagar. El resto de actividades son consideradas como desperdicio o muda. Lean Manufacturing ha identificado 7 desperdicios que son: sobreproducción, inventario, espera, movimientos innecesarios, transporte, reproceso y tratamiento.\r\nLa implementación de Lean Manufacturing en la Zona de Cambio de Moldes permitió la reducción de personal, tener una zona de trabajo más ordenada, un proceso más rápido y flexible, con un personal más comprometido con sus labores. Todo lo descrito contribuyó a mejorar la rentabilidad de la empresa y a seguir buscando cada día nuevos objetivos de mejora para el proceso de producción",
+  "uuid": "2c251fc8-8e3e-41b5-92d5-65be6ff4b9f6",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/6929",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/6929",
+  "titulo": "Mejora de tiempos de entrega en la empresa de confecciones Alpama S.A.",
+  "autores": [
+   "Duran Alca, Jose Wilfredo"
+  ],
+  "anio": 2009,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Mejora de procesos",
+   "Control de carga"
+  ],
+  "resumen": "Los tiempos de entrega cada vez más cortos de un producto se ha convertido hoy en día en una estrategia para ser cada vez más competitivos y permanecer en el mercado, Alpama S.A esta comprometido en ofrecer un mejor servicio a sus clientes con respecto a tiempos de entrega y es el objetivo de este informe.\r\nActualmente la empresa de confecciones Alpama S.A. tuvo un incremento en sus ventas por lo que el tiempo de entrega se volvió bien critica, según el indicador en lo que va el año es de 0.3, es decir 30 cumplidas por cada 100,\r\nUn año antes este indicador marcaba 0.8, a medida que aumentaba los pedidos comenzaron a incrementarse los tiempos de espera en cada proceso, lo que ocasionaba que en los últimos procesos se esté apagando constantemente incendios para despachar en la fecha comprometida pero muchas veces no se logra.\r\nEl 70% de la producción es tercerizada, por lo que el tiempo de entrega depende mucho de la buena gestión que se haga con los talleres.\r\nLos retrasos en los talleres son muy frecuentes y muchas veces los directivos no tienen en claro por qué, mencionan muchos problemas, pero no logran identificar cuáles son las causas principales.\r\nAdemás, no se dispone de tiempos históricos de cada proceso ni mucho menos de tiempos y actividades estandarizadas, al no disponer de estos datos la planificación de los tiempos del producto por cada proceso se hace empíricamente y el control es visual es decir el jefe de producción se presenta en cada proceso para ver que ordenes están en cola y priorizar.\r\nPara dar solución a los problemas, el presente informe propone mejorar el sistema de planeamiento, control de la producción y gestión de los talleres, implementando en principio el área de ingeniería para la estandarización de las actividades y tiempos de cada proceso, en segundo lugar, la implementación del área de gestión de talleres que permitirá hacer una buena planificación, control y seguimiento de los pedidos en los servicios externos.\r\nY para una mejor utilización de la información y tomar decisiones más efectivas se propone la implementación de un software de producción.\r\nLa solución planteada permitirá eliminar las principales causas raíces que generan el incumplimiento de los tiempos de entrega, lo que originara asegurar la entrega de los productos en la fecha pactada con nuestros clientes y a la vez tener la oportunidad de ofrecerles tiempos de entrega cada vez más cortos que la competencia.",
+  "uuid": "49231678-7e86-4854-9895-839296c1d957",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/7075",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7075",
+  "titulo": "Optimización del proceso de compras en una organización sin fines de lucro ASPERSUD",
+  "autores": [
+   "Pacheco López, Benedicto Santiago"
+  ],
+  "anio": 2009,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Gestión de inventario",
+   "Procesos de compras"
+  ],
+  "resumen": "El presente informe presenta la optimización del proceso de Compras para una organización sin fines de lucro, para fines de presentación se realizará dicho estudio en la organización ASPERSUD que es la razón social del servicio administrativo de la Iglesia de Jesucristo de los Santos de los Últimos Días.\r\nEnfocaré mi trabajo en el proceso de compras internacionales donde actualmente se tiene un bajo índice de satisfacción al cliente y donde los tiempos de atención no son adecuados. Presentaré los procesos actuales, identificaremos las actividades que generan y no generan valor agregado para luego encontrar mejoras en dichas áreas.\r\nSe utilizarán herramientas como Diagrama de Pareto y Lote Económico para optimizar el proceso de compras. Se comparará los resultados actuales con los propuestos usando un Análisis de Costo - Beneficio y finalmente se presentarán la mejora de lo proceso de compras obteniéndose una mayor efectividad en la atención de la cadena de suministros respetando las políticas de la empresa.\r\nAl final se presentarán algunas conclusiones y recomendaciones que surgen de los cambios propuestos.",
+  "uuid": "5dcd9593-5c0b-4489-89f4-d437124e1b39",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/6497",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/6497",
+  "titulo": "Administración de Backlog de mantenimiento aplicando Six Sigma en una operación minera.",
+  "autores": [
+   "Sanca Aguilar, Neptali"
+  ],
+  "anio": 2010,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Operaciones mineras",
+   "administración de Blackog"
+  ],
+  "resumen": "Minera Barrick Misquichilca S.A., empresa que pertenece al sector minero con 13 años de presencia en Perú.\r\nNuestro centro de atención en el presente proyecto es el área de mantenimiento de equipo pesado, donde nos enfocaremos en el proceso backlog u órdenes de trabajo pendiente de mantenimiento. Backlog de mantenimiento es una orden de trabajo de mantenimiento preventivo; el proceso involucra a taller de mantenimiento, ingeniería de mantenimiento y logística. Este proceso actualmente tiene un ciclo de vida de 60 días, por lo que hay una desviación sobre los 30 días o 2 mantenimientos preventivos que debería ser el promedio del ciclo del proceso backlog.\r\nEl problema es la mala administración en el proceso lo cual está generando:\r\nDeficiente programación de backlogs; actualmente existen sólo un 50% de backlogs ejecutados por mantenimiento.\r\nLa no ejecución del backlog en el tiempo planificado crea un “almacén paralelo” de repuestos no visible. El inventario valorizado a Setiembre 2008 de los backlogs no ejecutados se estima en  US $ 4 millones.\r\nNo hay control de la edad de los backlogs ni el tiempo de su proceso de generación. La edad actual de backlogs es de 60 días.\r\nLos backlogs que no llegan a tiempo generan paradas por falla lo cual disminuye la disponibilidad de los equipos.\r\nNuestro objetivo es:\r\nReducir la edad del Backlog a no más 30 días o su equivalente a 2 mantenimientos.\r\nPara lograr nuestro objetivo hemos planteado 2 alternativas de solución:\r\nAlternativa 1.-Rediseño de proceso para el backlog de mantenimiento.\r\nAlternativa 2.-Aplicación de la metodología Six Sigma para la mejora del proceso Backlog.\r\nHemos elegido la alternativa 2 que se adapta mejor al proceso, nos brinda herramientas que permiten medir mejor el proceso para tomar decisiones de mejora además esta metodología permite su implementación en corto plazo, entre 4 y 5 meses. El desarrollo de la metodología enfoca 5 etapas: definir, medir, analizar, mejorar y controlar el proceso.\r\nLos resultados que hemos logrado:\r\nEliminación de actividades que no agregan valor.\r\nMejora del proceso.\r\nMejor planificación del backlog.\r\nReducción de la vida del backlog rápidamente bajando a 40 días en los 3 primeros meses, actualmente el promedio es inferior a 30 días. \r\nEjecución de backlog al 90%.",
+  "uuid": "391b0ec6-6de2-4431-b2d4-3e6b81460a38",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/6950",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/6950",
+  "titulo": "Facturación digital para la optimización del proceso de facturación en una empresa de las telecomunicaciones",
+  "autores": [
+   "Dueñas Vargas, Oscar Iván"
+  ],
+  "anio": 2010,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Facturación",
+   "Facturación digital",
+   "Optimización de los procesos"
+  ],
+  "resumen": "El presente informe de suficiencia describe el proceso de análisis e implementación de una alternativa de solución óptima, utilizando metodologías y técnicas adecuadas, frente a un problema en la emisión, impresión y distribución de facturas a los clientes de una empresa del sector de las telecomunicaciones; todo esto dentro de un marco de calidad y bajo la supeditación de entidades reguladores.\r\nLa alternativa elegida corresponde a la implementación de facturas digitales en reemplazo de las facturas tradicionales impresas en papel lo cual permitirá reducir no solamente costos por la impresión y distribución sino también apoyar a la conservación del medio ambiente, así como también estar acorde a las nuevas tendencias de las tecnologías de la información y telecomunicaciones mejorando la calidad en la atención al cliente y por ende la satisfacción del cliente.\r\nEl enfoque metodológico utilizado plantea prescripciones aplicables a diferentes tipos de requerimientos relacionados con la optimización empresarial, en lo referente tanto a nuevos procesos manuales, como a nuevos procesos automatizados (Reingeniería de Procesos de Negocios, Desarrollo de Sistemas de Información, Mejoramiento Continuo de la Calidad, Planeamiento Estratégico de Sistemas de Información, Automatización de Oficinas, Racionalización de Procedimientos Manuales, entre otros), tomando como marco principal la metodología del MEGÓN (Marco Estratégico de Gestión Orientado al Negocio), sobre este marco se referenciarán los entregables y las fases metodológicas.\r\nComo resultado final se obtiene una factura en formato digital la cual sustituye a la factura impresa, la misma que llega por medio del correo electrónico al cliente o es visualizado por el canal de Atención al Cliente en la página \\web de la empresa.",
+  "uuid": "c921cc18-ff43-42cb-978a-208880e02b46",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/6782",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/6782",
+  "titulo": "Implementación del sistema Justo a Tiempo en una planta embotelladora de gaseosas para el área de distribución.",
+  "autores": [
+   "Arauco Nava, Luis Alberto"
+  ],
+  "anio": 2010,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Gestión de calidad",
+   "Administración de almacenes"
+  ],
+  "resumen": "Para el presente trabajo se abordó como problema principal el entorno actual de la distribución del producto terminado hacia los Centros de distribución autorizados de la empresa embotelladora de gaseosas, el tema central es la logística-distribución enfocado con la carga y descarga de las unidades (tráileres), los cuales se encargan de proporcionar el producto terminado, lo que involucra también los cambios actuales como el crecimiento y cambio de operaciones en la planta.\r\nComo objetivo principal es optimizar los tiempos de atención de las unidades encargadas de transportar el producto terminado a los centros de distribución autorizados, con ello también se mejorará de manera paralela los costos de almacenamiento sustancialmente lo que llevara a un ahorro en lo que respecta a almacenaje; así mismo buscamos llegar de manera inmediata a nuestros clientes haciendo más fluida la cadena de abastecimiento, para ello es necesario desarrollar dichos cambios ya que la empresa busca mejorar su productividad. Las unidades que ingresan a ser descargadas (envases vacíos) y cargadas (producto terminado) deben realizarse en el menor tiempo posible.\r\nDentro del panorama manejado la distribución actual presenta inconvenientes en el tema de carga ya que su tiempo de atención es mayor a 45 minutos y si contamos con Colas de unidades esto se incrementa, otro punto crítico para las unidades que son atendidas para llevar producto terminado a provincia por la ruta y ventanas horarias de las atenciones en el destino final, distribuir a provincia es vital para la empresa ya que buscamos fidelizar clientes y capturar mercado.\r\nDentro de las soluciones propuestas están la aplicación de conceptos Just In Time, que consistirá en la aplicación de mejorar los tiempos de atención y además de tener el producto terminado en el momento oportuno ya que por temas de reducción de espacio del almacenamiento y también incremento de nuevas líneas de producción será necesario que el producto terminado sea retirado de manera consecutiva de las líneas de producción y que los almacenes (Centros de Distribución Autorizados) cuenten con el producto en su debido tiempo para evitar roturas de stocks.\r\nParte de las soluciones planteadas serán las modificaciones de las posiciones de distribución de las unidades si antes contábamos con unidades en paralelo ahora la posición será de unidades consecutivas en línea, esto se mostrará en los planos que serán planteados como se muestran en las figuras 8 y 9, además de los cambios de posición de almacenamiento, tal como indica en el anexo (plano de final de distribución).\r\nComo resultados tendremos primero mejora en tiempos de atención para las unidades esto implica tener un tiempo promedio de 15 minutos que una unidad puede estar dentro de planta y también que los centros de distribución cuenten con el producto terminado en el momento oportuno.",
+  "uuid": "91d87841-454d-4340-bf65-9b0082a191c8",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/3201",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/3201",
+  "titulo": "Modelo de sistema de mantenimiento para una empresa de transporte urbano",
+  "autores": [
+   "Camizán Lozano, Gleiser Oscar",
+   "Pinto Zegarra, Alberto Augusto"
+  ],
+  "anio": 2010,
+  "tipo": "Tesis",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Bancos comerciales",
+   "Gestión del mantenimiento",
+   "Vehículos",
+   "Mantenimiento preventivo"
+  ],
+  "resumen": "El presente trabajo de investigación muestra el diseño del sistema de mantenimiento en una empresa de transporte urbano, como parte de la iniciativa de esta empresa por mejorar la gestión del mantenimiento, reducir las fallas técnicas en sus vehículos e incrementar sus beneficios. \r\nLas empresas reconocen la necesidad del mantenimiento para conservar operativos sus equipos, sin embargo, aún no entienden la magnitud real de los costos de la falta de mantenimiento y cómo afecta a la calidad de los procesos. \r\nLa metodología propuesta se centra en elaborar el método de planeamiento y programación del mantenimiento, complementado con procedimientos de automantenimiento; para ello se trabajó con información histórica de los componentes. Asimismo, se realizaron evaluaciones para obtener los puntos más débiles de la gestión del mantenimiento actual. \r\nEl resultado muestra los procedimientos, programas de acción y criterios de evaluación para implementar un programa de mantenimiento planificado, que mejore la productividad operativa, también la implementación de tareas de automantenimiento que complementen el sistema de mantenimiento; también se justifica la implementación de este sistema mediante resultados XV obtenidos por medio de la simulación del programa de mantenimiento planificado y calculando las mejoras en los índices operativos para la flota de vehículos.",
+  "uuid": "c8e87316-8c81-44a8-bb1e-2c3f37c4156e",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/6721",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/6721",
+  "titulo": "Optimización de la gestión de compras locales en una empresa de venta de vehículos pesados.",
+  "autores": [
+   "Palomino Muñoz, Pablo César"
+  ],
+  "anio": 2010,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Gestión de negocios",
+   "Venta de vehículos pesados"
+  ],
+  "resumen": "El tema del presente informe es la propuesta de para optimizar la gestión de compras locales de cómo solución al continuo desabastecimiento por temas de tiempos de entrega y calidad en los servicios de parte de los proveedores y la no disponibilidad de información adecuada para esta gestión.\r\nCAPÍTULO I PENSAMIENTO ESTRATEGICO.\r\nIncluye la información general de la empresa, definiéndose su estrategia, su mercado, y su organización.\r\nCAPITULO II: MARCO TEÓRICO Y METODOLÓGICO.\r\nEn esta sección muestra los conceptos teóricos de gestión de compra y evaluación de proveedores para ser usados en el presente informe.\r\nCAPITULO III: PROCESO DE TOMA DE DECISIONES\r\nA partir de las alternativas de solución planteadas, se selecciona la que según criterios de costo y tiempo nos permite obtener los resultados de optimizar la gestión de compra. \r\nCAPÍTULO IV: ANÁLISIS BENEFICIO - COSTO.\r\nSe realiza el análisis de los resultados obtenidos al implementar las acciones para optimizar la gestión de compra en función del costo incurrido en este proceso.",
+  "uuid": "6c98c05f-9664-4095-ae22-b95dc1691401",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/7031",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7031",
+  "titulo": "Planeamiento estratégico para la gestión de un centro de cómputo en una universidad pública",
+  "autores": [
+   "Biza Llenque, Melina Etelvina"
+  ],
+  "anio": 2010,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Centros de computo",
+   "Gestión universitaria",
+   "Toma de decisiones"
+  ],
+  "resumen": "El centro de cómputo e informática de la FCA -UNAC, fue implementado con todo lo referente a maquinas computadoras Corel dúo, cada una debidamente configurada con Windows XP, Office 2007, antivirus panda e Internet, Servidor, cableado eléctrico, instalación inalámbrica para internet, aire acondicionado, proyector multimedia para las clases, seguridad, mobiliario, y otros equipos, quedando todo listo para su uso.\r\nComo se sabe todo centro de cómputo además de los equipos también se trabaja con personal es decir Recursos Humanos, que son los que darán marcha en el buen funcionamiento de dicho centro de cómputo.\r\nEl presente informe tiene como objetivo la implementación de un nuevo sistema para la gestión administrativa, para ello se contratará un analista de sistemas y programador a tiempo completo, que se encargara de toda la reorganización del área administrativa, asimismo capacitará al personal administrativo para que se adecúe a los sistemas que se vayan implementado, y así poder lograr los objetivos trazados.\r\nSe logro un ligero aumento en los recursos financieros, mejora en la atención de los clientes y/o usuarios, disminución en los tiempos de entrega de los documentos que se dan tramite de cuatro días a solo un día o menos de 24 horas, mayor participación del cliente y/o usuario, en los diversos cursos de computación que se imparten y sobre todo satisfacción del usuario y/o cliente.",
+  "uuid": "388939fc-e989-4a97-89c9-a5ee342a78b0",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/7010",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7010",
+  "titulo": "Proyecto de selección e implementación de la nueva plataforma de desarrollo de integración de sistemas en la Corporación E. Wong",
+  "autores": [
+   "Roca Miock, Guillermo Leonardo"
+  ],
+  "anio": 2010,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Corporación E. Wong S.A.C",
+   "Gestión de procesos",
+   "Automatización de procesos"
+  ],
+  "resumen": "El área de sistemas de la corporación tiene por política contar con una plataforma de integración de sistemas como parte de sus estrategias para dar un buen servicio a sus diversas áreas usuarias. La plataforma de integración es el conjunto de herramientas que permite generar procesos automatizados que puedan leer la información de un sistema, transformarla y enviarla a otro sistema.\r\nLa primera plataforma se evaluó e implemento con éxito en el año 2002, como una parte de las actividades de implantación del sistema ERP - SAP en la corporación. Se basaba en el producto Microsoft Biztalk Server 2002. Esta primera plataforma estuvo vigente hasta el año 2008, cuando se presentaron los primeros síntomas de que no podría cumplir con las expectativas de rendimiento y funcionalidad requeridas para el crecimiento de la corporación.\r\nLa situación problema se definió como “Un deficiente nivel de servicio proporcionado a la corporación”, y el nivel de servicio esperado como; culminar los procesos en el horario comprometido y sin errores de procesamiento.\r\nEsta situación problema se ubicaba dentro del área de desarrollo de integración de sistemas, por lo que esta área plantea un proyecto para solucionarlo, el cual fue aprobado y encargado a esta misma área. El proyecto planteado fue:\r\n“Implementación de una nueva plataforma de desarrollo de integración de sistemas, para optimizar la calidad de servicio de entrega de información a la corporación”\r\nEste proyecto tenía por objetivo:\r\nSeleccionar e implementar una nueva plataforma de desarrollo de integración que permita crear procesos confiables, eficientes y administrables, que minimice los tiempos y la complejidad de los desarrollos, y que sea escaladle desde el punto de vista de la operación diaria y desde el punto de vista de administración de los desarrollos manejando el crecimiento permanente.\r\nPara cumplir el objetivo se diseñó y ejecutó el proyecto de renovación en 2 etapas.\r\nLa primera etapa tenía fue la de seleccionar la plataforma más adecuada, para lo cual se definieron y evaluaron 3 alternativas, se seleccionó la mejor de ellas y se le aplicó una prueba de concepto. La prueba de concepto permitiría confirmar en un ambiente de laboratorio, que la funcionalidad de la alternativa elegida cumplía con los objetivos del proyecto.\r\nLa segunda etapa tuvo por objetivo implementar la plataforma seleccionada, es decir, ponerla en producción y desarrollar como primer proceso el de “Captura de ventas de cajas”.\r\nComo resultado de la evaluación de la plataforma, se eligió el producto SAP Pl un módulo de SAP especializado en desarrollo de procesos de integración.\r\nComo parte de la implementación se eligió la consultoría de la empresa SAP Perú para que implementara el producto y desarrollara el primer proceso de manera conjunta con el personal de sistemas de la corporación. Se diseñó el proceso, en este caso se determinó fuera el proceso de la captura de ventas, también se planificó el cronograma de desarrollo y puesta en producción. El proceso se llevó a cabo y los resultados fueron ampliamente satisfactorios ya que se completó el proyecto en un tiempo bastante corto, se redujeron los tiempos del proceso diario de la captura de ventas y se le añadió funcionalidad adicional, reduciendo los problemas presentados y también la necesidad de intervención manual por parte de los operadores, mejorando la calidad y oportunidad de la información para el negocio.",
+  "uuid": "e8cc82c6-3164-4c57-99cd-b84d56102e5f",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/6838",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/6838",
+  "titulo": "Rediseño e implementación de un sistema de planeamiento y control de las operaciones en una empresa metalmecánica.",
+  "autores": [
+   "Yui Huamán, José Luis"
+  ],
+  "anio": 2010,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Control de operaciones",
+   "Planeamiento de la producción"
+  ],
+  "resumen": "El presente informe tiene como propósito rediseñar e implementar un sistema de planeamiento y control de las operaciones en una empresa metal mecánica para lograr de esta manera incrementar la eficiencia operativa que garantice un óptimo abastecimiento de los recursos para cumplir las entregas programadas.\r\nDebido a que la organización es una empresa que trabaja bajo una elaboración de ingeniería del producto y su producción es bajo pedido con una política de cero inventarios, las fechas de entrega tienen varios condicionantes, como son el cumplimiento en las fechas de fin de diseño, elaboración de planos; cumplimiento de las fechas pactadas de llegadas de materiales y por último el cumplimiento de la carga de producción de acuerdo a prioridades de trabajo.\r\nEl diagnostico funcional indica que la organización a través de la amplia gama de productos que ofrece al mercado a logrado satisfacer una demanda creciente para sectores claves del país mediante tecnología de proceso, diseño y buen servicio al cliente con soluciones integrales, también tenemos que la organización no cuenta con una estructura que garantice el cumplimiento de la programación y seguimiento de la orden de trabajo.\r\nEl diagnostico estratégico indica que la organización por no tener un sistema de gestión integrado de planeamiento y control de las operaciones tiene un alto índice de incumplimiento en las fechas de entrega.\r\nPara desarrollar este sistema vamos a tener en consideración métodos técnicas y herramientas como es la gestión por procesos, la programación tipo proyectos utilizando los diagramas Gantts así también la metodología Pert.\r\nPara finalmente presentar un modelo óptimo de programación que mejore la eficacia logrando incrementar los índices en el cumplimiento de las entregas.",
+  "uuid": "40ab503f-37d3-42e8-aa83-a4173f20c643",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/6616",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/6616",
+  "titulo": "Diseño e implementación de un programa para mejorar el clima laboral en una empresa comercial.",
+  "autores": [
+   "Rodriguez Villavicencio, Jessica Jannet"
+  ],
+  "anio": 2011,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Clima laboral",
+   "Cultura organizacional de una empresa comercial"
+  ],
+  "resumen": "El presente informe se desarrolló en una empresa comercial de capital nacional en pleno proceso de crecimiento y expansión, la empresa pertenece a un grupo empresarial cuyo negocio es mejorar la calidad de vida de las personas mediante la producción y comercialización de productos para acabados de la construcción.\r\nLa gerencia de la empresa muestra un especial compromiso por brindar a los colaboradores un grato ambiente de trabajo, es por ello que desde el año 2006 la empresa participa de estudios externos anuales de clima laboral con el objeto de evaluar la percepción de los colaboradores e implementar las mejores necesarias que le permitan convertirse en el mediano plazo en una empresa con un excelente clima laboral.\r\nLos estudios realizados en los años 2006, 2007 y 2008 mostraron índices de satisfacción generales de 75%, 78% y 80% respectivamente, a pesar de las intervenciones realizadas anualmente en las áreas que requerían mejoras en materia de clima laboral, los incrementos anuales no eran los esperados.\r\nLuego de realizar un análisis de la situación presentada, se estableció que el problema era la falta de un programa de gestión de clima laboral que le permita a la empresa mejorar el clima laboral y asegurar la sostenibilidad en el tiempo de dichas mejoras.\r\nEn la búsqueda de la solución al problema identificado, se evaluaron tres posibles alternativas de solución. La primera alternativa consistía en contratar una empresa consultora especializada en la gestión de clima organizacional, la segunda alternativa comprometía al equipo interno de Recursos Humanos en el diseño e implementación del programa de mejora, y la tercera alternativa implicaba la contratación de un asesor externo de clima laboral.\r\nLuego de realizar una evaluación entre las alternativas planteadas, se seleccionó la segunda alternativa, en este sentido el equipo de Recursos Humanos diseñó e implementó un Programa para mejorar el Clima Laboral interno de la empresa, que permitió superar las debilidades identificadas en el estudio externo de clima laboral del 2008 y cumplir con las metas propuestas por la gerencia para el año 2009; además de ello la empresa logró un importante reconocimiento a nivel nacional por los resultados obtenidos en la gestión del clima laboral.",
+  "uuid": "0f6a0d21-22bb-47b1-a58f-3a3cb71a13ec",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/3277",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/3277",
+  "titulo": "Mejora de procesos para asegurar el abastecimiento de moldes de bolas de acero en una fundición limeña",
+  "autores": [
+   "Teruya Nishihira, Rocío Miriam"
+  ],
+  "anio": 2011,
+  "tipo": "Tesis",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Fundición de acero",
+   "Ingeniería industrial"
+  ],
+  "resumen": "En los últimos años la minería ha presentado un notable crecimiento y consecuentemente el consumo de bolas de acero para la molienda ha aumentado, generando una demanda insatisfecha en el mercado. Ante esta coyuntura la fundición limeña a la cual se ha llamado \"ZXY\", la cual es productora de bolas, se encuentra con el reto de aumentar su producción, pero para ello tiene que establecer las condiciones necesarias que le permitan satisfacer esta demanda. Una condición necesaria es Asegurar el Abastecimiento de Moldes de Bolas a la línea de fabricación de bolas. La presente investigación muestra el desarrollo de la implementación de mejoras a los procesos involucrados para asegurar dicho abastecimiento.\r\nInicialmente se ha realizado un diagnóstico para detectar las causas del problema principal, siguiendo con un proceso de levantamiento de información hasta implementar mejoras en diferentes procesos de forma gradual y secuencial.\r\nTerminando con el análisis de resultados adoptando la técnica de la comparación del pre y post tratamiento, siguiendo con el respectivo análisis económico utilizando la herramienta del indicador Beneficio - Costo.\r\nConcluyendo que la implementación del programa MEPROFUL ha asegurado el abastecimiento de moldes de bolas con la entrega de 1200 piezas mensuales siendo esta cifra la meta propuesta.",
+  "uuid": "0844c701-55e4-4d3a-80cb-845a0da7778c",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/6322",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/6322",
+  "titulo": "Mejoramiento del proceso de planificación del abastecimiento en la implementación de SAP.",
+  "autores": [
+   "Mori Solsol, Jharold"
+  ],
+  "anio": 2011,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Industria farmacéutica",
+   "Productos farmacéuticos"
+  ],
+  "resumen": "El presente trabajo trata el tema de la planificación del abastecimiento de una empresa farmacéutica que tiene su casa matriz en Basilea Suiza, denominada Novartis, en Perú tiene cuatro líneas de negocio, Pharma (productos de venta con receta médica), OTC (productos de venta sin receta médica). Sandez (productos genéricos) y vacunas.\r\nEl objetivo del presente informe es desarrollar un procedimiento para mejorar el proceso de planificación del abastecimiento, esto con la finalidad de resolver el principal problema en el proceso que se viene desarrollando de forma poco eficiente y que no vincula las demás áreas el Enterprise Resource Planning (SAP), donde están soportados todos los demás procesos de la compañía, para automatizar algunas de las actividades que forman parte del proceso de abastecimiento.\r\nEl procedimiento de mejora está fundamentado en la parametrización del módulo logístico del SAP, el mismo que consiste en configurar campos del maestro de materiales, crear los BOM (bill of materials) de los materiales, crear los registros de información (info records), listas fuentes (source list) que contribuyan a agilizar y mejorar el proceso. Con esta implementación agruparemos algunas actividades que darán como resultado una explosión de materiales de empaque, órdenes de compra y ordenes de trabajo.",
+  "uuid": "34655cd1-0906-47c0-a6fc-3a65615348d5",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/6393",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/6393",
+  "titulo": "Diseño de un modelo de administración de un almacén temporal para la ejecución de un proyecto en la empresa de soluciones integrales.",
+  "autores": [
+   "Gonzáles Remigio, Christian John"
+  ],
+  "anio": 2012,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Administración de materiales",
+   "Ejecución de proyecto"
+  ],
+  "resumen": "El presente trabajo trata el tema de la administración de los materiales que se compran para la ejecución de proyectos, y que se envían a un almacén temporal que está estratégicamente cerca de la ejecución del proyecto; el proyecto en referencia pertenece al sector Infraestructure & Cities de la empresa, esta empresa es una transnacional de capital alemán, y que dependiendo del servicio y segmento el proyecto se encuentra en uno de los 4 sectores que tiene la empresa (Industry, Infraestructura & Cities, Heaitcare y Energy).\r\nEl objetivo del presente informe es desarrollar un modelo de administración de los materiales que se envían en un almacén temporal; esto con la finalidad de tener una mayor respuesta de atención, contar con una trazabilidad de los materiales, brindar inventarios actualizados, de tal forma que permita minimizar costos en compras innecesarias de materiales, reducir costos de almacenaje en sobrantes de proyectos.\r\nLa administración de los materiales está fundamentada en los conceptos de administración de almacenes, donde permite una recepción, rotulación, ubicación y entrega del material que permita una correcta trazabilidad del material, así como preparar un correcto inventario actualizado.",
+  "uuid": "5ef88c43-4b1b-492c-ab62-c19bced43b90",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/6314",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/6314",
+  "titulo": "Modelo de gestión para mejorar la etapa de almacenamiento en la cadena logística de una planta envasadora de aceite de Soya.",
+  "autores": [
+   "Ramos Zenteno, Miguel David"
+  ],
+  "anio": 2012,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Acondicionamiento de espacios",
+   "Matriz de insumo-producto"
+  ],
+  "resumen": "El presente informe, desarrolla un modelo de gestión que va a permitir mejorar la etapa de almacenamiento en la cadena logística de una planta envasadora de aceite vegetal para consumo humano, esta empresa industrial fue adquirida a fines del 2,010 por una de las compañías norteamericanas más grandes en el procesamiento de soya, maíz, trigo y cocoa del mundo, y que opera en Perú desde el año 2,000, con tres (03) empresas encargadas en; commodities, comercialización de productos envasados importados desde la planta en Solivia, y la administración financiera y contable de los negocios.\r\nLa implementación de esta mejora, responde a un nuevo desafío para la planta envasadora de aceite este 2,012; que es el de administrar el almacenamiento de productos terminados de manera eficiente, con controles adecuados y cuidando la integridad del producto, esta función la venia realizando nuestro socio comercial a través de su departamento logístico.\r\nConociendo los reducidos espacios en planta, el incremento de los niveles de envasado y la administración total de las existencias, se buscaron alternativas para el almacenamiento de productos finales, una de ellas era aprovechar el espacio libre en planta (aproximadamente 7,000 m2), acondicionar el espacio necesario para guardar estratégicamente los stocks de seguridad y los productos destinados a los centros de acopio de gran volumen y la otra parte, almacenarlos en un operador logístico, es decir manejar un mix de almacenamiento, como segunda alternativa se analizó la opción de almacenar la totalidad de los productos terminados en un operador logístico, para el estudio, analizamos las variables de; control de existencias, optimización de los procesos en planta, mantenimiento de los productos, costo, y atención al cliente, el análisis indico que sería beneficioso manejar un mix de productos almacenados en planta y en el operador logístico, teniendo resultados favorables en temas de ahorros, administración de las existencias y optimización del proceso logístico.",
+  "uuid": "c412258e-477b-4732-b6ca-649ad46212b0",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/6272",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/6272",
+  "titulo": "Optimización del proceso de adquisición de ítems clase a para la mejora de inventarios en una empresa minera.",
+  "autores": [
+   "López Rodríguez, Ricardo"
+  ],
+  "anio": 2012,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Diagnótico organizacional",
+   "Empresas minerales"
+  ],
+  "resumen": "La gestión de adquisiciones propiamente dicha suele ser un factor preponderante dentro de cualquier empresa, sin embargo en las compañías mineras no le dan la importancia que se requiere ya que tienen alta rentabilidad y se ven incólumes ante las deficiencias de sus procesos internos, es por eso que en algunos casos se tiene un stock desproporcionado y es este difícil de gestionar si no se tienen los recursos para sostenerlo, razón a la cual se plantea el problema de cómo hacer fácil y flexible la gestión de inventarios a fin de reducir sus niveles y hacer que los efectos en la empresa se vean disminuidos.\r\nSi bien es cierto, el nivel de inventario, para las empresas mineras está ligada directamente a la producción y a la gestión del mantenimiento, el presente trabajo tendrá como objetivo exponer acciones tomadas en la empresa en lo relacionado a “Ítems Mayores” o como es conocido en logística ítems clase “A\".\r\nDespués de un análisis de factores ver entre las alternativas que se plantean cual es la que nos conviene para reducir el nivel del inventario.\r\nUna vez elegida la opción más satisfactoria se analizará el estado después de la mejora a fin de brindar las conclusiones y recomendaciones.",
+  "uuid": "bebe44c8-ae6f-48d6-a25d-ad83be174d5d",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/6386",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/6386",
+  "titulo": "Optimización del sistema de abastecimiento de materiales del área de mantenimiento de la sede administrativa de una empresa estatal.",
+  "autores": [
+   "Rodríguez Damián, Cinthia Mercedes"
+  ],
+  "anio": 2012,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Administración de materiales",
+   "Empresas petrolíferas"
+  ],
+  "resumen": "El presente trabajo trata el tema de la planificación del abastecimiento de materiales para el área de mantenimiento del edificio de oficina principal de una empresa del Estado, denominada PETROPERU.\r\nEl objetivo del presente informe es desarrollar un programa de abastecimiento para mejorar su planificación, esto con la finalidad de resolver la demora en la atención de Órdenes de Trabajo.\r\nEl proceso de mejora está fundamentado en la identificación de los materiales recurrentes en mantenimiento de tal manera que se pueda proponer su adquisición con anticipación, de esta manera lograr precios más competitivos, en condiciones más favorables para la empresa y que haga posible la atención oportuna a nuestros clientes.",
+  "uuid": "1cca1080-aa96-42c6-91bb-0212b111ab4f",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/3698",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/3698",
+  "titulo": "Rediseño de procesos para la mejora del control, optimización de la productividad y reducción de los costos en el área del mantenimiento en la empresa de gases industriales AGA S.A.",
+  "autores": [
+   "Calderón Oscanoa, Patricia del Pilar",
+   "Espichán Zegarra, Diana Carolina"
+  ],
+  "anio": 2012,
+  "tipo": "Tesis",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Mejora de procesos",
+   "Gases industriales",
+   "Industria del gas"
+  ],
+  "resumen": "La presente tesis tiene como objetivo conocer en qué medida un Rediseño  de Procesos mejorará el control, optimizará la productividad y reducirá los costos en el Área de Mantenimiento de Envases de la Empresa de Gases Industriales AGA S.A.; ésta propuesta surgió como resultado de un diagnóstico realizado a dicha área, la cual presentaba una gran cantidad de reclamos de los clientes de la empresa debido a retrasos en la entrega del producto, ya que no existía una trazabilidad consistente del producto y servicios asociados, originada a su vez por un mal diseño y un mal sistema de comunicación de la información a todos los stakeholders.\r\nEl enfoque que se utilizará para abordar la problemática expuesta es el Rediseño de Procesos, con el cual se ha identificado que el área crítica en la empresa es el Mantenimiento de Envases, haciendo uso de las herramientas: Diagrama de Operaciones y Estudio de Tiempos, las cuales permitieron comprender el proceso y con ello mejorar sus tiempos e implementar indicadores.\r\nLa propuesta plasmada en la presente tesis, busca brindar alternativas que hagan frente a los problemas individuales del Área de Mantenimiento de Envases, con el fin de mejorar el proceso de forma integral, lo que incluye tanto al factor humano como al factor máquina. Estos resultados se verán reflejados en una reducción de costos, optimización de la productividad y un mejor control de los envases.",
+  "uuid": "4474c462-280c-41d0-a108-cbaed3e2e3e4",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/5429",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/5429",
+  "titulo": "Automatización de los procesos del centro de distribución a través de la implementación de un sistema de gestión de almacenes",
+  "autores": [
+   "Silva Quispe, Johnny"
+  ],
+  "anio": 2013,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Automatización de procesos",
+   "Industria láctea",
+   "Canales de distribución"
+  ],
+  "resumen": "La competitividad en nuestro entorno se hace cada vez mayor, los clientes tienen mayor variedad en la elección de productos, así como información de los mismos, por lo cual solicitan un mejor servicio las cuales involucra una mejor calidad, tiempos de entrega más cortos, mejor tecnología y menores costos.\r\nEn consecuencia, las empresas deben de emprender la búsqueda de mejorar sus procesos, implementar mejores prácticas y estar a la vanguardia en tecnología que permita soportar las operaciones más eficientes y efectivas.\r\nLa empresa apuesta a mejorar sus procesos manuales organizados a procesos más sistematizados que le permitan mejorar y ampliar el control sobre la complejidad que trae consigo el crecimiento sostenido",
+  "uuid": "c2ee89a5-8fb1-45ef-a3b7-13702a5b9d4e",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/5751",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/5751",
+  "titulo": "Implementación de un sistema de control basado en estándares de consumo de combustible en una empresa ferroviaria",
+  "autores": [
+   "Colqui Jurado, Juan Modesto"
+  ],
+  "anio": 2013,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Modelo de gestión",
+   "Combustible diésel"
+  ],
+  "resumen": "El presente Informe de Suficiencia tiene por objetivo, determinar una metodología efectiva para un adecuado control del uso de combustible en una empresa ferroviaria. Dentro del proceso continuo de mejoramiento, PERURAIL contempló la implementación del área de control en su Modelo de Gestión de uso de combustible. Uno de sus procesos de esta organización es la planeación y coordinación del transporte de carga de la planta productora de los clientes hacia los almacenes de los mismos, contando con diferentes tipos de rutas para la distribución del producto, flota de unidades ferroviarias con dos diferentes marcas y modelos. Dada estas características, el resultado del rendimiento obtenido por cada unidad es complejo, debido principalmente al movimiento de los vagones carga que, debido a la agresividad del terreno, son desplazados por diferentes locomotoras para hacer llegar los productos a los almacenes.\r\nLa estrategia seleccionada fue que se incorporara a una persona con dependencia directa del área corporativa del negocio y dentro de sus principales funciones fueron el monitorear, medir, controlar y mejorar el rendimiento de Diesel a través de la aplicación de herramientas de análisis que permitan detectar y corregir inmediatamente las desviaciones a los rendimientos establecidos por ruta y locomotora. Esta estrategia se enfoca específicamente en mejorar el rendimiento de combustible y detectar las desviaciones para aplicar acciones conjuntamente con otras áreas de la\r\nempresa, que permitan mejorar continuamente el proceso y los logros se verán reflejados en la reducción del costo más importante de la organización y el aumento del rendimiento en el consumo de combustible.",
+  "uuid": "78b9b799-3e20-4b76-ac28-fd089df2a696",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/5776",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/5776",
+  "titulo": "Implementación del Sistema de Gestión de Calidad ISO 9001:2008 en los procesos de emisión de licencia de edificación C y verificación catastral en un gobierno local",
+  "autores": [
+   "Llatas Carranza, Judith Cesi"
+  ],
+  "anio": 2013,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Sistema de gestión de calidad",
+   "Norma ISO 9000:2008",
+   "Norma ISO 9001:2005"
+  ],
+  "resumen": "El presente informe tiene como objetivo desarrollar la implementación del Sistema de Gestión de Calidad ISO 9001:2008 en los procesos de Licencia de Edificación Modalidad C y Verificación Catastral a Solicitud de Parte en la Municipalidad de San Isidro.\r\nTodos los ciudadanos se relacionan a diario de una u otra manera con los gobiernos locales (municipios). No hay ninguna actividad del “día a día” que no tenga que ver con las labores que realizan las municipalidades; desde la limpieza de las calles y avenidas, hasta las licencias y autorizaciones que permiten la construcción y/o funcionamiento del comercio.\r\nSe han realizado diferentes estudios respecto a la atención que brindan los gobiernos locales a los ciudadanos, resaltándose las realizadas por la institución CAD Ciudadanos Al Día, que ubican a la Municipalidad de San Isidro por debajo del promedio respecto a la satisfacción del ciudadano en la atención de los trámites (tiempos de espera en plataforma, costos y demora en la emisión del acto administrativo).\r\nEn marco de este contexto se utilizó la metodología del Sistema de Gestión de Calidad, específicamente los requisitos de la Norma ISO 9001:2008, dando así cumplimiento a lo establecido en el Plan Estratégico de la Entidad, se capacitó al personal, documentó los procesos, estableció y evaluó indicadores de seguimiento, con lo cual se logró como resultado mejorar el servicio a los administrados en los procesos de Licencia de Edificación Modalidad C y Verificación Catastral a Solicitud de Parte, a través de la mejora en la satisfacción de los ciudadanos, disminución de los tiempos de espera en la plataforma de atención, reducción de tiempos para la emisión del acto administrativo y reducción del costo del trámite.",
+  "uuid": "5bc4313b-fe30-4f79-bce9-1f7a4dfd9da9",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/7344",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7344",
+  "titulo": "Implementación del mantenimiento productivo total, en una línea de procesamiento de vidrio",
+  "autores": [
+   "Escalante Torres, Omar Enrique"
+  ],
+  "anio": 2013,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Implementación de herramientas de mejora de procesos",
+   "Mantenimiento autónomo, preventivo y planificado"
+  ],
+  "resumen": "En el presente informe se pretende lograr la implementación de un modelo de mantenimiento productivo total (TPM), en el área de arquitectura de la empresa Corporación Miyasato con el objetivo de incrementar la productividad en las líneas de producción. Ya que actualmente se tienen altos tiempos de paradas no programadas, gran cantidad de reposiciones de piezas, lo que ocasiona tener altos tiempos de entrega de los pedidos en comparación con la competencia.\r\nEn Corporación Miyasato actualmente se atienden las órdenes de pedido con un tiempo de entrega de 12 días, a partir de la realización del pedido; procesando una cantidad diaria aproximada de 1300 m^ de vidrio templado. Cuando los pedidos aumentan superando los 1300 m^, se cubre esta demanda realizando sobretiempos, pero si a pesar de ello se incrementan los retrasos en las entregas, se tendrá que aumentar los tiempos de entrega a más de 12 días (tabla de carga diaria de producción en anexo 2). Lo que trae consigo la disconformidad por parte de los clientes por la demora en la entrega de sus pedidos. Esto a su vez ocasiona el incremento de la cantidad de productos no conformes, desperdicios y mayores tiempos de parada de máquina. Por lo que es necesario adoptar herramientas de mejora en los procesos que permitan la reducción de tiempos de parada de máquina, aumentar de la calidad del producto en cada proceso para evitar las reposiciones y mermas.\r\nPara lograr la implementación TPM es necesario que se le preste la atención y asesoría necesaria, debido a que su implantación son procesos a largo plazo y pueden llegar a demorar entre 3 a 5 años. Este proceso constara de 4 fases: preparación, introducción, implantación y consolidación. Para la fase de implantación se usará la técnica de las 5'S (clasificar, ordenar, limpiar, planificación y autodisciplina) en todos los procesos de la empresa y se involucrará a todo el personal de la empresa en las múltiples tareas que se deriven de los programas del TPM.\r\nAl final de la implantación del TPM se espera aumentar la productividad de manera significativa para que la empresa pueda ser más competitiva en el mercado debido a menores tiempos entrega y reducción en los costos de producción. La empresa podrá ser económicamente más rentable ya que tendrá la capacidad de procesar mayor metraje de vidrio, usando el personal adecuado, reduciendo la cantidad de piezas repuestas, merma y accidentes.",
+  "uuid": "1a30d53e-f61c-4a7c-a578-b26baf2c7a7f",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/6336",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/6336",
+  "titulo": "Mejora de la gestión de mantenimiento de equipos electromecánicos de una empresa bancaria.",
+  "autores": [
+   "Huanqui Aroni, Julio César"
+  ],
+  "anio": 2013,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Mantenimiento preventivo",
+   "Gestión del mantenimiento"
+  ],
+  "resumen": "El presente informe de suficiencia muestra cómo mejorar el cronograma de mantenimiento de equipos electromecánicos de una empresa bancada, como parte de la iniciativa de la Gerencia de Mantenimiento es reducir las frecuencias de anomalías, averías y fallas de los equipos electromecánicos que brindan el soporte operativo a la red de agencias bancadas para mejorar el confort operativo hacia los clientes internos y externos.\r\nLa metodología propuesta se centra en elaborar el método de planeamiento y programación de mantenimiento preventivo y predictivo, complementando con procedimientos, políticas de cambios de renovación de equipos, mediante evaluación de indicadores de desempeño operativo (MTBF, MTTR).\r\nEl resultado nos ayudará a optimizar la gestión de activos de los equipos electromecánicos para prolongar su vida útil hasta el mantenimiento oportuno del reemplazo.",
+  "uuid": "16b3b892-930a-47b5-89ed-5af8d2616ee4",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/5871",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/5871",
+  "titulo": "Mejora del sistema de gestión logística en los almacenes de una empresa concretera",
+  "autores": [
+   "Sánchez Jamanca, Danny Mitchel"
+  ],
+  "anio": 2013,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Administración de almacenes",
+   "Gestión de lógistica",
+   "Indicadores de gestión"
+  ],
+  "resumen": "El crecimiento del sector construcción es sostenido presionando a las empresas a ser más eficientes, actualmente la Gestión Logística es un tema vital en el mundo de los negocios, que está tomando un lugar primordial en nuestro país. Con mercados cada vez más competitivos, debemos de tener un uso de recursos muy eficiente, sobre todo en los procesos que gestionan más del 85% de los principales recursos en una empresa (materiales, personas e inversión en activos), orientados a satisfacer los requerimientos de los clientes.\r\nEn principio debo decir que los términos “micro”, “pequeño”, “mediano” y “grande” no son útiles para clasificar a las empresas. Hoy ya no hay espacio para la división en base al tamaño de la facturación o de la cantidad de trabajadores. Lo coherente con la nueva realidad es medir a las empresas por su liderazgo en la innovación estratégica y en la gestión.\r\nEsta es la razón por la cual Apple con un activo 2.84 veces menor que el de Exxon Móvil tiene un valor de mercado 40% superior y un retorno sobre activos que es casi el doble que la segunda. Por eso que la gestión es una ciencia y como tal se rige por principios. Uno de estos es la universalidad, es decir, lo que se expone en este informe es aplicable a cualquier tipo de empresa, ya sea “grande” o “pequeña” o ya sea si pertenece al sector privado o público.\r\n“Así, todo buen árbol da buenos frutos, pero el árbol malo da frutos malos. No puede el buen árbol dar malos frutos, ni el árbol malo dar frutos buenos.” (Mateo 6; 17-18). Entonces, la clave para que fluyan estrategias innovadoras es enfocarse en el árbol que lo genera y éste es el proceso de gestión. Esto es más necesario cuando el proceso de gestión no funciona. Al respecto. Cristo dijo “Todo árbol que no da buen fruto, es cortado y echado en el fuego. Así que, por sus frutos los conoceréis”.\r\nDesde esta perspectiva, este informe pretende dar respuesta a las demandas de muchos usuarios que traten de impulsar y mejorar el Sistema de Gestión Logística de almacenes, con el fin de que se puedan implementar indicadores en posiciones estratégicas que reflejen un resultado óptimo en el mediano y largo plazo, mediante un buen sistema de información que permita medir las diferentes etapas del proceso logístico. Se basó en el principio de orden, que indica disponer de una secuencia ordenada, obliga a elegir un punto de inicio y los demás pasos consecutivos siguientes. En base a esto la gestión comprende una trinidad de funciones interactivas; planificar, ejecutar y controlar.\r\nPara obtener información sobre el desarrollo del informe, nos apoyamos en normas, libros, manuales entre otras; además de observaciones directas y entrevistas no estructuradas, con el personal que labora en el área de estudio, con esto se logró implementar los procedimientos e indicadores de gestión sirviendo como guía al jefe de Logística y jefe de almacén a dirigir y controlar los procesos logísticos en los almacenes de forma efectiva.\r\nEl presente informe, está estructurado de la siguiente manera; el primer capítulo contiene referencias generales de la empresa en estudio, en el segundo capítulo representa el marco teórico que fue utilizado como base para la realización de proyecto, el tercer capítulo muestra el planteamiento del problema y la propuesta formulada de la mejora del sistema de Gestión Logística, el cuarto capítulo contiene la estimación de los costos necesarios para la evaluación de propuestas y resultado de la solución planteada, por último, se muestran las conclusiones y recomendaciones que fueron obtenidas a través del análisis de los objetivos programados, finalizando con las bibliografías indagadas y anexos que contemplan el proyecto.",
+  "uuid": "233540cb-fd3c-4225-b7d0-45293c924f18",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/6952",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/6952",
+  "titulo": "Modelo de gestión basado en Balanced Scorecard para mejorar la efectividad operativa en el centro de distribución élite de un operador logístico",
+  "autores": [
+   "Díaz Ynocente, Yanilú Melissa"
+  ],
+  "anio": 2013,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Balanced Scorecard",
+   "Administración logística",
+   "Administración de almacenes"
+  ],
+  "resumen": "En el presente informe se diseña un modelo de gestión de almacenes para un centro de distribución del operador logístico DINETPERÚ SA, una empresa que ofrece servicios de tercerización de operaciones logísticas que administra en forma integrada la cadena de abastecimiento de sus clientes.\r\nEl objetivo general del informe es mejorar la efectividad de los procesos en el Centro de Distribución Elite del operador logístico que permitirá principalmente elevar el Registro de Exactitud de Inventario, para el cual se ha realizado el análisis de las actividades críticas de los procesos del Centro de Distribución en función a la identificación de las cuatro perspectivas tradicionales del Balanced Scorecard para establecer un adecuado direccionamiento estratégico en el que se implementen indicadores de gestión que permitan medir el desarrollo empresarial y establecer una cultura de mejora continua en todos los procesos.\r\nCon el Modelo de Gestión propuesto se estructura un óptimo sistema de gestión de almacenes, en el que se eliminen las debilidades del sistema actual y/o problemas en el servicio ofrecido a nuestro cliente que permitirá cambiar la administración tradicional por “gestión estratégica”.",
+  "uuid": "8db9340e-f145-4859-a76a-50675f31c657",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/6423",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/6423",
+  "titulo": "Propuesta de un modelo de organización y control de almacén en una MYPE del rubro metal mecánico.",
+  "autores": [
+   "Grandez Mendoza, Cinthia Anali"
+  ],
+  "anio": 2013,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Empresa metalmecánica",
+   "Administración de almacenes"
+  ],
+  "resumen": "El presente informe ha sido realizado en una empresa pequeña (MYPE), su nombre es M&G Construcciones S.A.C.\r\nDicha empresa del rubro metalmecánico es una empresa joven dedicada al suministro, fabricación y montaje de estructuras metálicas, la cual viene incrementando sus operaciones debido a su participación en cada vez más proyectos en un promedio de 6 proyectos a la vez en diferentes distritos del departamento de Lima.\r\nSe presenta una problemática en el área de almacén debido a los incumplimientos y demora en el proceso de despacho de los requerimientos de consumibles, herramientas, máquinas y equipo tanto de los requerimientos de taller (dentro del local) como de los requerimientos de obra (fuera del local), además de acuerdo al análisis de información histórica existe pérdidas de herramientas y máquinas, todo ello se presenta por la deficiente gestión del almacén, al no presentar una organización y control del mismo.\r\nEl presente informe propone un modelo de organización y control del almacén, con el fin de que puedan implementarlo y lograr mejoras considerables en la gestión del almacén, el cual comprende una clasificación de inventario, catalogación de los ítems, layout del almacén y codificación de ubicación, incluyendo un sistema de control del almacén.",
+  "uuid": "79af2919-adce-4c14-b58a-a4af2c303692",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/6425",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/6425",
+  "titulo": "Rediseño de la cadena de abastecimiento en la cuenta LG ELECTROTECNIAS Perú en Dinet PERÚ para la mejora de la productividad.",
+  "autores": [
+   "Taipe Punil, Ana Mariella"
+  ],
+  "anio": 2013,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Cadena de suministros",
+   "Productividad"
+  ],
+  "resumen": "El Informe realizado, presenta el rediseño aplicado en una Cadena de Abastecimiento, siguiendo los lineamientos del modelo de Gestión de la Calidad, según la norma ISO 9001:2008; para el mismo, se ha tomado un caso real, con los siguientes detalles:\r\nLa Empresa donde se aplica el rediseño es, un Operador Logístico: DINET PERU, perteneciente al Grupo Sandoval de capital peruano.\r\nLa Cadena de Abastecimiento que se ha rediseñado corresponde a la Cuenta LG ELECTRONICS PERÚ en el Centro de Distribución (CD) Líder de la empresa.\r\nLos lineamientos de la Coordinación SGC de DINET PERÚ, son los que serán tomados en cuenta para el presente Informe\r\nLa Norma ISO 9001:2008 ha sido aplicada en los procesos de la Cadena de Abastecimiento de la Cuenta LG ELECTRONICS PERÚ, contenidos en el Manual de Operaciones del CD Líder para la Auditoría ISO9001:2008 de la Gerencia de Operaciones, realizada por la Certificadora “Bureau Veritas” para la renovación de su certificación.\r\nLuego de haber presentado los puntos principales, se darán a conocer los capítulos a tratar en la estructura del Informe, tales son los siguientes:\r\nPensamiento Estratégico, Marco Teórico, Proceso de Toma de Decisiones para elegir una alternativa de Solución al Problema Elegido, Desarrollo de la Alternativa de Solución elegida (Rediseño), Presentación de los Resultados, Conclusiones y Recomendaciones, Bibliografía y Anexos.\r\nFinalmente, el objetivo de este Informe es: llegar a ser un material de utilidad para, poder visualizar una aplicación práctica y con resultados de alta performance, del SGC aplicado al SCM en un caso real de una empresa peruana, para aquellas personas que lean esta publicación.",
+  "uuid": "074ba1be-7ec2-426c-bd79-7dbe4194b5a0",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/6048",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/6048",
+  "titulo": "Automatización de la facturación de servicios de traslado interprovincial de valores a nivel nacional",
+  "autores": [
+   "Barrios Reátegui, Ronald Dégmar"
+  ],
+  "anio": 2014,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Transporte terrestre",
+   "Automatización de procesos"
+  ],
+  "resumen": "El objetivo del presente informe es presentar una solución al problema de los errores en la facturación de servicios de traslado de valores foráneos en una empresa que realiza dichos servicios de traslado y que comprende el traslado de dinero, de joyas, documentos y cualquier otro tipo de ítem que necesite contar con una gran medida de seguridad en su traslado. El nombre de la empresa en cuestión es Hermes Transportes Blindados S.A. \r\nLa metodología empleada será esquematizar la geografía de rutas utilizada en el proceso de facturación en base a un modelo de redes y desarrollar un algoritmo de investigación de operaciones en base a dicho modelo. \r\nLa solución desarrollada automatiza el proceso de facturación para que la realice íntegramente un sistema informático que evita la carga manual de datos. \r\nLos resultados que se esperan de la implementación de la solución son la disminución de los reclamos de clientes, disminución de las facturas o Comprobantes Servicios no conformes detectados durante los procesos, disminución de la carga de trabajo en la digitación manual, revisión, emisión de documentos de ajuste y re facturación.",
+  "uuid": "16678b91-108d-49af-b6dd-f7f142602323",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/7565",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7565",
+  "titulo": "Implementación de mejores prácticas en procesos para mejorar la planificación de mantenimiento en una empresa minera",
+  "autores": [
+   "Quiñones Torres, Fiorella Vanessa"
+  ],
+  "anio": 2014,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Empresas mineras",
+   "Mantenibilidad (Ingeniería)"
+  ],
+  "resumen": "El presente Informe de Suficiencia tiene como objetivo desarrollar un proyecto de mejora en la gestión de la planificación del mantenimiento mediante la elaboración e implementación de una guía con las mejores prácticas bajo el enfoque de gestión de procesos y el apoyo de algunas transacciones del ERP SAP en el módulo de mantenimiento. El área encargada del proyecto es Planeamiento Mantenimiento Mecánico de la Planta Concentradora que después de realizar el diagnóstico situacional, se obtuvo como principal problema las demoras en la planificación de trabajos de mantenimiento debido a varios factores entre ellos, la ausencia de estándares de trabajo en la planificación, la falta de tiempo para analizar información y emitir reportes y la falta de controles en los procesos de planificación.\r\nComo parte de la mejora continua, se lanzó el proyecto de Implementación de Mejores Prácticas para la Planificación del Mantenimiento, que consiste en la aplicación de mejores formas de trabajo en actividades puntuales definidas como críticas en el área de Planificación y que contribuya a un mejor desempeño de los procesos del área\r\nEs importante mencionar los notables resultados obtenidos de la implementación de buenas prácticas utilizando SAP; la mejora del tiempo en la generación del programa semanal y la atención de requerimientos de mantenimiento, la facilidad en generar reportes, la disponibilidad de información a tiempo real sobre stock de repuestos, estado de órdenes de trabajo, estado de órdenes de compra, entre otras.",
+  "uuid": "a6e051ad-708e-41da-b80d-cc42da15279d",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/4393",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/4393",
+  "titulo": "Implantación de la metodología de automatización de procesos de negocio (BPA) para la gestión de modelos de riesgo e impacto de la calidad en una entidad financiera",
+  "autores": [
+   "Solis Acharte, Gisella Rebeca"
+  ],
+  "anio": 2015,
+  "tipo": "Tesis",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Flujo de trabajo",
+   "Automatización de procesos",
+   "Gestión de riesgos",
+   "Entidad financiera"
+  ],
+  "resumen": "El presente trabajo es una investigación aplicada que busca implementar una solución tecnológica de WORKFLOW, con la finalidad de contar con una herramienta que acompañe el trabajo de los Modeladores en una secuencia ordenada de pasos; para dicho fin; se explora las funcionalidades, el costo, las ventajas y desventajas del NINTEX, INFOPATHY SHAREPOINT. El estudio utiliza la metodología de la Gestión y la Automatización por Procesos de Negocio, para lo cual se realizaron sesiones de entrevistas y levantamiento de la información de los Procesos del \"Servicio de Metodologías y Modelamiento para la Gestión. de Riesgo\" {MGR), además en coordinación con el Área de Tecnologías de la Información del BCP se exploró las funcionalidades y se verificó la licencia de la herramienta NINTEX para desarrollar el WORKFLOW.\r\nLa Metodología de Construcción de Modelos de Riesgo, se puede estandarizar en una secuencia ordenada de pasos, estandarizar los entregables finales (Nombres y Contenido de la Documentación), automatizar las comunicaciones con usuarios internos y externos, mitigar el riesgo operativo disminuyendo las incidencias en la Documentación (contenido incorrecto y mal versionamiento) y en consecuencia mejorar et tiempo de respuesta, la calidad del modelo de riesgo y la satisfacción del usuario interno y externo.\r\nEl despliegue del workflow de construcción en el servicio de MMGR, ha sido realmente favorable debido a la facilidad y el uso intuitivo de la herramienta. Los modeladores han ido gestionando sus proyectos con el workflow y se han obtenido indicadores de avance sin retraso en comparación con lo planificado, debido a que se disminuyeron los re-procesos en un50%. (Ver cuadro 14)\r\nSe han logrado indicadores de Calidad del modelo de 95% de cumplimiento logrando minimizar la sobreestimación o subestimación del riesgo, colocando los créditos de una manera más eficiente. (Ver cuadro 18 y 19) La satisfacción del cliente interno (usuarios del negocio, áreas de validación y auditoría interna) se ha visto incrementada debido al logro de modelos de calidad, a una adecuada organización y gestión de los entregables finales a través de la herramienta y a tiempos de respuesta más cortos. (Ver cuadro· 26)\r\nLa rentabilidad mínima pretendida por el inversor es de S/ 707 523. Además, el análisis beneficios costo indica que por cada 'Sol invertido se obtiene 2,38 So1es de ganancia; Y la tasa interna de retorno es de 56%. (Ver cuadro 33).\r\nPalabras Clave: Automatización de Procesos, Modelos de riesgo, Impacto de calidad.\r\n \r\nindicadores de avance sin retraso en comparación con lo planificado,debido a que se\r\ndisminuyeron los re-procesos en un50%. (Ver cuadro 14)\r\n\r\nSe han logrado indicadores de Calidad delmodelo de 95% de cumplimiento logrando minimizar la sobreestimación o subestimación del riesgo,colocando los créditos de una manera más eficiente. (Ver cuadro 18 y 19)\r\nLa satisfacción del cliente interno (usuarios del negocio, áreas de validación y auditoría interna) se ha visto incrementada debido al logro de modelos de calidad, a una adecuada organización y gestión de los entregables finales a través de la\r\n·herramienta y atiempos -de-respuesta ·más cortos. ·{Ver cuadro· 26)\r\n\r\nLa rentabilidad mínima pretendida por el inversor es de S/ 707 523. Además el análisis\r\n\r\nbeneficios costoindica que por cada 'Sol invertido:se-obtiene 2,38\"Soles de ganancia; Y la tasa interna de retorno es de 56%.(Ver cuadro 33).",
+  "uuid": "330d669b-e3fc-47b0-9cba-3cd2c9d6ccc5",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/5600",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/5600",
+  "titulo": "Propuesta de manual de procedimientos para la ejecución del plan anual de contrataciones de la Oficina de Infraestructura Penitenciaria",
+  "autores": [
+   "Bustamante Icochea, Juan Pablo"
+  ],
+  "anio": 2015,
+  "tipo": "Informe de suficiencia",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Contratos administrativos",
+   "Adquisiciones (Administración pública)",
+   "Manual de procedimientos"
+  ],
+  "resumen": "El presente Informe tiene la finalidad de desarrollar un Manual de Procedimientos para la Ejecución del Plan Anual de Adquisiciones de la Oficina de Infraestructura Penitenciaria, de conformidad con lo establecido en el Artículo 6º de la Ley de Contrataciones del Estado, que señala: Cada Entidad establecerá en su Reglamento de Organización y Funciones u otros instrumentos de organización, el órgano u órganos responsables de programar, preparar, ejecutar y supervisar los procesos de contratación hasta su culminación, debiendo señalarse las actividades que competen a cada funcionario, Los funcionarios y servidores que formen parte del órgano encargado de las contrataciones de la Entidad\r\nLa metodología propuesta, se centra en elaborar un documento que establezca una sucesión cronológica de actividades relacionadas entre sí, y determinar de manera específica y detallada, el cómo se transforman los requerimientos en metas realizadas, identificando los procesos, las actividades, los cargos y unidades orgánicas que intervienen en el procedimiento precisando su responsabilidad y participación, con el propósito de describir paso a paso las actividades que realizan la áreas involucradas dentro de cada proceso de la institución; determinando responsables, roles y plazos, tiempos de ejecución o\r\nindicadores.\r\nSu aplicación, ayudara a optimizar la gestión para la ejecución eficiente, ordenada y sistemática del Plan Anual de Adquisiciones de la Entidad, bajo un enfoque funcional y enfoque de procesos; alineándolas a los objetivos de la institución de acuerdo a las políticas establecidas en el Plan Operativo Institucional.\r\n El resultado de este desarrollo, tiene por objetivo una mejor manera para enfrentar a los exámenes especiales que realiza el Órgano de Control Institucional, reducir el número de modificaciones tanto de inclusión o exclusión de los procesos de selección del Plan Anual de Contrataciones.",
+  "uuid": "9b124c1a-9516-45fb-a09a-c4fcdd2e11d1",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/5898",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/5898",
+  "titulo": "Proyecto de creación y autorización de funcionamiento del Instituto de Educación Superior Tecnológico Privado CEPEBAN-Tarapoto",
+  "autores": [
+   "Herrera Pimpincos, Oscar Segundo"
+  ],
+  "anio": 2016,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Métodos",
+   "Análisis organizacional",
+   "Rentabilidad"
+  ],
+  "resumen": "Se presenta el Informe de Suficiencia Profesional para optar el Título de Ingeniero Industrial, en referencia al “Proyecto de Creación y Autorización de Funcionamiento del Instituto de Educación Superior Tecnológico Privado Cepeban – Tarapoto”, y que fue presentado también ante el Ministerio de Educación para conseguir su aprobación.\r\nEste Informe de Suficiencia Profesional es una clara demostración de cómo los conocimientos adquiridos en la Carrera de Ingeniería Industrial nos permiten a los egresados realizar todo tipo de proyectos para empresas industriales y de servicios, en este caso particular la formación de empresas educativas, para que éstas puedan contribuir al crecimiento y desarrollo sostenido de nuestro país. \r\nLos métodos de la Ingeniería Industrial permiten usar herramientas pertinentes para realizar el diagnóstico situacional, el estudio de mercado, el análisis organizacional. Asimismo, metodologías para determinar la rentabilidad de la inversión para la implementación de los planes de estudio de la Carrera Profesional Técnica propuesta, acorde con el desarrollo de la ciencia, la tecnología, los negocios y la exigencia del mercado laboral.",
+  "uuid": "ce096828-59bb-4010-a4ad-dae308a5ffb7",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/10135",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/10135",
+  "titulo": "Lean Six Sigma Logistics para la mejora de la productividad del servicio de almacenamiento de un operador logístico",
+  "autores": [
+   "Huertas Alhuay, Carlos Iván",
+   "Tello Lumbre, Daniela"
+  ],
+  "anio": 2017,
+  "tipo": "Tesis",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Lean Six Sigma Logistics",
+   "Productividad",
+   "Simulación"
+  ],
+  "resumen": "La presente tesis tiene como objetivo determinar el impacto de la aplicación de Lean Six Sigma Logistics – LSS Logistics, en la mejora de la productividad del servicio de almacenamiento de un operador logístico. Dicho impacto en productividad es desagregado en la reducción de tiempos de operación, mejora de la calidad y reducción de costos operativos. \r\nSe desarrolla el ciclo de mejora continua DMAIC que comprende las etapas definir, medir, analizar, mejorar y controlar. Cada etapa del DMAIC agrupa técnicas tales como el Value Stream Mapping – VSM, Diagrama de Pareto, Análisis de Capacidad, Análisis de Muda, Diagrama de Ishikawa, simulación de procesos, entre otros. Estas técnicas son aplicadas en la presente tesis con la finalidad de encontrar las causas raíces que merman la productividad y desarrollar propuestas de mejora. \r\nComo consecuencia de la implementación simulada de LSS Logistics en el servicio de almacenamiento, se logra una reducción de más del 50% del tiempo de operación de picking, así como 30% del tiempo de operación de acomodo. Esta reducción de tiempos impacta directamente en la productividad al también reducir costos manteniendo el nivel de calidad. Asimismo, se concluye que la implementación de LSS Logistics resulta rentable para el operador logístico.",
+  "uuid": "cb60ea71-197a-4780-8a5d-6e2100a57633",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/5393",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/5393",
+  "titulo": "Modelo de gestión R&J basado en las herramientas de Lean Manufacturing para mejorar la eficiencia y productividad en el proceso de producción de una empresa que produce y comercializa envases de vidrio",
+  "autores": [
+   "Jaque Marcatinco, Javier",
+   "Rodas Poccorpachi, Martín"
+  ],
+  "anio": 2017,
+  "tipo": "Tesis",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": null,
+  "palabras_clave": [
+   "Manufactura esbelta",
+   "Mapa de flujo de valor",
+   "Eficiencia general de los equipos"
+  ],
+  "resumen": "En el presente trabajo se describe el Modelo de Gestión R&J basado en Lean Manufacturing que tiene como finalidad mejorar la eficiencia y productividad del proceso de producción de una empresa dedicada a la fabricación de envases de vidrio durante el periodo 2014-2016.\r\nEn esta investigación se inicia con el diagnóstico de la empresa, marco metodológico y marco teórico para poder definir el problema a solucionar, así como la situación actual de la empresa. Luego se desarrolla la metodología y la implementación del modelo R&J en la línea piloto seleccionada, y establecer una propuesta de cambio tecnológico. Posteriormente, se desarrolla la evaluación económico financiero; en la presente investigación se realiza un estudio experimental y descriptivo, con un método diagnóstico y analítico, cuyo diseño desarrollado corresponde al diseño de pre prueba y post prueba.\r\nLa implementación del modelo R&J logra un incremento en la producción del 38.31%, generando un ingreso de S/. 589,602 anuales por un ahorro en la reducción de productos no conformes en 30.53%, reducción de las horas por cambio de producto en 40% y reducción de las horas de paradas no programadas en 33.88%. A continuación, se realiza el análisis económico financiero de la propuesta, mediante la evaluación costo – beneficio; dando un TIR de 54.18%, indicando la viabilidad del proyecto.\r\nPalabras Claves: Manufactura Esbelta, Mapa de Flujo de Valor, Eficiencia General de los Equipos, Eficiencia y Productividad",
+  "uuid": "de38731f-df07-4d5f-8c3d-1cca10f8dcc6",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/17688",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/17688",
+  "titulo": "Mejora de procesos en el área de control de producción de una empresa de neumáticos empleando la metodología DMAIC",
+  "autores": [
+   "Mejía Zamalloa, Stuart"
+  ],
+  "anio": 2018,
+  "tipo": "Tesis",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": [
+   "Kala Bejar, Lourdes Cristina",
+   "Cruz Figueroa, Guillermo Roldán"
+  ],
+  "palabras_clave": [
+   "Empresas de neumáticos",
+   "Control de la producción",
+   "Mejora de procesos"
+  ],
+  "resumen": "El presente trabajo de tesis trata del análisis y mejora de procesos empleando la metodología DMAIC para una mejor toma de decisión a nivel gerencial de manufactura.\r\nSegún la metodología DMAIC, en la etapa de definición se identifica el problema principal en el área de manufactura, se identifican las variables críticas y se planifica la toma de decisiones.\r\nPalabras claves: toma de decisiones, competitividad, eficiencia, productividad y rentabilidad.\r\nFinalmente, se mejora la efectividad en el proceso de toma de decisiones en el área de manufactura utilizando los criterios de costo, calidad, confiabilidad en la información online y la flexibilidad.",
+  "uuid": "b928f266-1e6e-4811-aa08-a1d38c2d7f20",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/15797",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/15797",
+  "titulo": "Modelo planificado de mantenimiento para aumentar la disponibilidad en las aeronaves",
+  "autores": [
+   "Camayoc Lambert, Juan Miguel",
+   "Jara Choque, Martín"
+  ],
+  "anio": 2018,
+  "tipo": "Tesis",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": [
+   "Huamán Ureta, Peñafort Luis",
+   "Zúñiga Mercado, Antonio"
+  ],
+  "palabras_clave": [
+   "Mantenimiento de aeronaves",
+   "Aeronaves"
+  ],
+  "resumen": "Dada la demanda de aeronaves de vuelos no comerciales en el Perú, cada vez se vuelve imprescindible la disponibilidad de las mismas para poder fidelizar al cliente y posicionarse en el mercado; para ello, las empresas realizan mantenimiento preventivo basado en mayor medida en los manuales de fabricantes de helicópteros; sin embargo, debido a las condiciones de trabajo y diversidad geográfica resulta insuficiente el uso único de estos manuales, lo que ocasiona un aumento en la frecuencia de fallas; por ello, el fin de la presente tesis es establecer un Modelo Planificado de Mantenimiento para aumentar y garantizar la disponibilidad de las aeronaves.\r\nEl modelo planificado de mantenimiento propuesto recoge data de las operaciones de la flota Bell 212 por un periodo de tres años y gestiona las fallas encontradas en la línea (mantenimiento correctivo), las cuales fueron clasificadas considerando la frecuencia y severidad para luego ser analizadas en su modo de falla. En base a estas se desarrollan acciones preventivas que eviten que la aeronave reitere la no disponibilidad.\r\nDe esta manera se presenta un modelo planificado que permite minimizar fallas en la línea e implementar medidas preventivas para aumentar la disponibilidad de las aeronaves.",
+  "uuid": "3c58efd3-266c-4025-9d0c-b16f3886f570",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/22826",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/22826",
+  "titulo": "Implementación de un sistema de planeación de materiales en el estudio de ingeniería de un proyecto de inversión industrial pesquero",
+  "autores": [
+   "Ramos Angeles, Christian René"
+  ],
+  "anio": 2021,
+  "tipo": "Tesis",
+  "nivel": "Doctorado",
+  "grado": "Doctor en Ingeniería Industrial",
+  "programa": "Doctorado en Ingeniería Industrial",
+  "jurados": [
+   "Ponce Sánchez, Carlos Fidel",
+   "Álvarez Merino, José Carlos Daniel",
+   "Espinoza Haro, Pedro Celino",
+   "Morales Cuellar, Mery Noemi"
+  ],
+  "palabras_clave": [
+   "Toma de decisiones",
+   "Proyectos de inversión",
+   "Sistema de planeación de materiales",
+   "Pronósticos de la demanda",
+   "Optimización"
+  ],
+  "resumen": "La presente tesis doctoral tiene como objetivo implementar un sistema de planeación de materiales que mejore la toma de decisiones en un proyecto de inversión industrial pesquero. El sistema de planeación de materiales considera modelos de pronósticos de la demanda, plan agregado de producción, programa maestro de producción y el plan de requerimientos de materiales dentro de una plantilla de MS Excel®. El proyecto de inversión tiene tres escenarios. El ESCENARIO 1 contiene un sistema de planeación de materiales y el modelo de pronóstico de descomposición de series de tiempo aditivo estacional para la demanda. El ESCENARIO 2 también tiene el mismo sistema de planeación de materiales, pero utiliza datos reales en la proyección de la demanda y el ESCENARIO 3 no tiene el sistema de planeación de materiales, pero utiliza el modelo de tendencia lineal para los pronósticos de la demanda de conservas de pescado. El plan agregado de producción y el plan de requerimientos de materiales se optimizaron con el OpenSolver y el indicador de evaluación del proyecto para realizar las pruebas de hipótesis estadísticas fue el valor actual neto. Las pruebas estadísticas confirman que se mejora la toma de decisiones en la inversión del proyecto implementando un sistema de planeación de materiales.",
+  "uuid": "9c42ce82-ff93-4178-bd6b-5dc8f6b91d38",
+  "acceso": "open.access",
+  "pdf_local": "pdf_acceso_abierto/2021_Implementacion_de_un_sistema_de_planeacion_de_materiales_en_el_estudio.pdf"
+ },
+ {
+  "id": "20.500.14076/22392",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/22392",
+  "titulo": "Revestimiento interior anticorrosivo con plástico reforzado en fibra de vidrio, para tanques vagón ferroviarios que transportan ácido sulfúrico débil",
+  "autores": [
+   "Rodríguez Hinostroza, Werner Abel"
+  ],
+  "anio": 2021,
+  "tipo": "Trabajo de suficiencia profesional",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": [
+   "Huamán Ureta Peñafort, Luis",
+   "Agüero Mauricio, Alfredo Rolando"
+  ],
+  "palabras_clave": [
+   "Cadena de suministros",
+   "Corrosión",
+   "Problemas socioambientales",
+   "Revestimiento interior anticorrosivo",
+   "Plástico reforzado en fibra de vidrio"
+  ],
+  "resumen": "El presente informe de Suficiencia trata del Revestimiento Interior Anticorrosivo, utilizando una tecnología moderna basada en la aplicación del material compuesto, PLÁSTICO REFORZADO EN FIBRA DE VIDRIO, como alternativa de solución a los problemas de corrosión por contacto con ácido sulfúrico débil en tanques vagón, los mismos que transportan ácido sulfúrico débil a través de la vía férrea, para una empresa del sector minero peruano.\r\nPara la aplicación de un revestimiento con este material compuesto se ha tenido como referencia: La norma ASME RTP-1-2007 “Equipos Resistentes a la corrosión en plásticos termoestables reforzados”, la norma ASTM C582 “Especificación estándar para laminados plásticos termoestables reforzados, moldeados por contacto, para equipos resistentes a la corrosión” y las recomendaciones de los fabricantes de resina (plástico), así como los requerimientos del cliente, resultando en los siguientes pasos:\r\n1)\tInstalación de varillas de anclaje que asegure la fijación del revestimiento a la plancha de metal.\r\n2)\tPreparación superficial que garantice la adherencia entre el metal y el PRFV (Perfil de rugosidad de 1.0 a 2.0 mils).\r\n3)\tRevestimiento interior con PRFV de los tanques y accesorios que estén en contacto con la solución ácida.\r\nAplicar este Revestimiento ha contribuido en:\r\n\r\n4)\tBrindar una alternativa de recubrimiento y protección para una nueva flota de tanques vagón. Este recubrimiento con P.R.F.V., evitará problemas de corrosión por contacto con ácido sulfúrico débil y tendremos un traslado seguro, de este insumo, desde fundición a mina.\r\n5)\tGarantizar la continuidad de la nueva operación de transporte de ácido sulfúrico débil a través de la vía férrea, para abastecer con este insumo, la producción de cobre mediante el proceso de lixiviación. Una medida preventiva para garantizar la cadena de suministros.\r\n6)\tReducir el riesgo potencial de problemas socio ambientales, por efectos de derrames a través de perforaciones en los tanques vagón.\r\n7)\tReducir el riesgo de incrementar los costos operativos en el transporte de ácido sulfúrico débil por la necesidad de recurrir a otro medio de transporte.\r\n8)\tPalabras Clave: Revestimiento Interior Anticorrosivo, Plástico Reforzado en fibra de vidrio, cadena de suministros, corrosión, problemas socio, ambientales, vida útil, mantenimiento.",
+  "uuid": "8816fb52-97d4-4f06-9ffd-4051e5544aec",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/24525",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/24525",
+  "titulo": "Aplicación de una metodología de gestión de riesgos para disminuir los incidentes en el proceso de acarreo en la empresa minera de cielo abierto",
+  "autores": [
+   "Cantorin Gonzales, Evelyn Rubila"
+  ],
+  "anio": 2022,
+  "tipo": "Tesis",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": [
+   "Flores Cisneros, Ernesto Robinson",
+   "Cruz Figueroa, Guillermo Roldán"
+  ],
+  "palabras_clave": [
+   "Gestión de riesgos",
+   "Proceso de acarreo de mineral",
+   "Gestión de riesgos ECAN"
+  ],
+  "resumen": "El presente trabajo de investigación aborda la aplicación de la metodología de Gestión de Riesgos ECAN en el proceso de acarreo de mineral en una empresa minera a tajo abierto. En ese sentido, durante el desarrollo se establecen pautas que hacen de la gestión de riesgos un proceso estructurado y sistemático, además se define la estructura organizacional para un adecuado gobierno del riesgo.  \r\nLa metodología, los parámetros y herramientas que se emplean en la identificación, análisis, evaluación, monitoreo, revisión y control de riesgos, así como en la comunicación, tiene por objetivo disminuir los impactos frente a un evento de alto potencial, además asegurar el desarrollo de controles preventivos y mitigantes frente a la materialización de los Riesgos Críticos. \r\nSe considera la presente metodología como una herramienta estándar para la gestión de riesgos en la organización y se utilizará en los procesos de alto riesgo, por ello se establece la asignación como dueño de riesgo a un líder de cada Gerencia a fin de que el cumplimiento de inspecciones y porcentaje de observaciones positivas sean constantes y favorables en el tiempo, además se asignen recursos económicos para el desarrollo de controles de mayor complejidad.  \r\nAl final del presente trabajo se propondrá soluciones y recomendaciones a fin de que la Metodología propuesta sea sostenible en el tiempo.",
+  "uuid": "d74a9a92-6d8b-44f6-9820-f9785fe74a0b",
+  "acceso": "restricted"
+ },
+ {
+  "id": "20.500.14076/28326",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/28326",
+  "titulo": "Mantenimiento centrado en la confiabilidad aplicado a la industria cementera peruana para incrementar la rentabilidad",
+  "autores": [
+   "Chambi Estrada, Michael Adrian"
+  ],
+  "anio": 2024,
+  "tipo": "Tesis",
+  "nivel": "Maestría",
+  "grado": "Maestro en Ciencias con Mención en Ingeniería Industrial",
+  "programa": "Maestría en Ciencias con Mención en Ingeniería Industrial",
+  "jurados": [
+   "Egúzquiza Figueroa, María Enerina",
+   "Ponce Sánchez, Carlos Fidel",
+   "Contreras Silva, Carlos Enrique",
+   "Oria Chavarría, William"
+  ],
+  "palabras_clave": [
+   "Mantenimiento centrado en la confiabilidad (RCM)",
+   "Gestión de mantenimiento",
+   "Industria cementera",
+   "Criticidad de activos",
+   "Análisis de fallos"
+  ],
+  "resumen": "La investigación que se propone estudiará la problemática de disminución de la producción e incremento de costos de mantenimiento, debido a paradas no programadas de los sistemas críticos de producción de las empresas cementeras. Actualmente los desafíos que afrontan las empresas del sector obligan a incrementar la disponibilidad y confiabilidad de los sistemas productivos para satisfacer la creciente demanda, cumpliendo los requisitos de calidad, seguridad y medio ambiente.\r\nPara solucionar el problema descrito se propone adaptar el Mantenimiento Centrado en Confiabilidad (RCM por sus siglas en inglés Reliability Centered Maintenance) a la gestión de mantenimiento de las empresas, con el fin de analizar el impacto de las fallas en los sistemas productivos, mejorar el plan de mantenimiento y minimizar  las  paradas  no  programadas,  de  este  modo  se  reducirán  costos operativos reduciendo la ocurrencia de fallos.\r\nLa solución que se propone está basada en la aplicación de los conceptos y técnicas de RCM, en el estudio de normas vigentes que establecen criterios para la aplicación de RCM y RCM Power Plant en investigaciones y casos de éxito elaborados por diversos autores.\r\nSe desarrollará un caso de aplicación en una empresa del sector con importante participación en el mercado peruano, se integrará RCM a los procesos de mantenimiento y formularán mejoras a los planes de mantenimiento, permitiendo incrementar la disponibilidad, productividad y rentabilidad de la compañía.",
+  "uuid": "22349ba9-a172-4587-8e35-635b593e8c20",
+  "acceso": "open.access",
+  "pdf_local": "pdf_acceso_abierto/2024_Mantenimiento_centrado_en_la_confiabilidad_aplicado_a_la_industria_cem.pdf"
+ },
+ {
+  "id": "20.500.14076/28640",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/28640",
+  "titulo": "Modelo Lean para mejorar la efectividad de los procesos en una empresa de cosméticos",
+  "autores": [
+   "Amao Arellanos, Mirella Geraldine"
+  ],
+  "anio": 2025,
+  "tipo": "Tesis",
+  "nivel": "Título Profesional",
+  "grado": "Ingeniero Industrial",
+  "programa": "Ingeniería Industrial",
+  "jurados": [
+   "Lau Carrillo, Carmen Ivonne",
+   "Osorio Marujo, Bilma Elizabeth"
+  ],
+  "palabras_clave": [
+   "Metodología Lean",
+   "Mejora continua",
+   "Eficiencia industrial",
+   "Industria cosmética",
+   "Gestión de procesos"
+  ],
+  "resumen": "La presente tesis aborda la aplicación de la metodología Lean y su influencia en la efectividad de los procesos en una importante empresa de cosméticos. En ese sentido, tiene como objetivo determinar en qué medida el modelo Lean mejora la efectividad de los procesos del área Desarrollo de Marca en la empresa mencionada durante los meses de mayo a diciembre del año 2023. \r\nPara lograr el objetivo se diseñó el modelo Lean, cuyo enfoque es cuantitativo, de nivel causal, de tipo aplicada y diseño cuasiexperimental. Este modelo estuvo compuesto por las diferentes herramientas aplicables al problema principal, entre estas tenemos la metodología de 5S para eliminación de actividades que no generen valor final, la estandarización de procesos para las actividades a realizar y el sistema Kaizen para la mejora continua en el tiempo. Todas estas herramientas tienen como enfoque el impacto positivo en la eficiencia y eficacia del área tanto en términos de recursos humanos, físicos y tiempo en cuestión, aumentando así la productividad. \r\nCon el modelo se consiguió una mejora en el desempeño de los colaboradores, contribuir al cumplimento de los objetivos estratégicos de la dirección de Marcas y aportar en el crecimiento de la empresa.",
+  "uuid": "afc30b53-ccf1-42fe-a7b1-efafa6e3a203",
+  "acceso": "open.access",
+  "pdf_local": "pdf_acceso_abierto/2025_Modelo_Lean_para_mejorar_la_efectividad_de_los_procesos_en_una_empresa.pdf"
+ }
+]

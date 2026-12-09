@@ -1,0 +1,49 @@
+{
+  "id": "20.500.14076/6525",
+  "uuid": "03e34654-82a4-4559-ab70-1ad0f765896b",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/6525",
+  "titulo": "Mejora del proceso de delivery por cambio de equipo celular + chip en un operador telefónico.",
+  "autores": [
+    "Padilla Cuadros, Leonardo"
+  ],
+  "anio": 2015,
+  "asesor": {
+    "nombre": "Monzón Fernández, Jorge Felipe",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Informe de suficiencia",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Servicio al cliente",
+    "Compras por delivery"
+  ],
+  "resumen": "El presente trabajo tiene por objetivo mejorar el proceso de delivery por cambio de equipo celular y chip en un operador telefónico del país, logrando con ello agregar valor a sus clientes, esto se consigue simplificando el proceso y modificando el orden de las actividades, permitiendo al usuario de la línea quien solicita el cambio de equipo celular y el chip, mantener su línea con servicio durante todo el proceso de delivery; a diferencia del proceso inicial, en el cual se interrumpe el servicio del usuario mientras espera la entrega del equipo celular y chip nuevos (dicha pérdida puede tomar todo un fin de semana). La mejora indicada permite al operador telefónico reducir la pérdida de ingresos y los gastos, generando beneficios económicos por más de S/.850 mil en los próximos 5 años, con lo cual se recomienda a las empresas gestionar la mejora de procesos como una práctica continua en sus operaciones.",
+  "abstract_en": null,
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Simplifica y reordena actividades del proceso de delivery para agregar valor.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Mejora de procesos",
+  "sector_empresa": "Telecomunicaciones",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "padilla_cl.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/aaa72a44-2aa8-4268-968c-9f551317da82/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-11-29",
+  "archivo_json": "tesis/2015_Padilla_Cuadros_6525.json"
+}

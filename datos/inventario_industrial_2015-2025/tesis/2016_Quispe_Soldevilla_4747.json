@@ -1,0 +1,49 @@
+{
+  "id": "20.500.14076/4747",
+  "uuid": "395ce15d-9cd4-4c4e-8c2d-573304747013",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/4747",
+  "titulo": "Reducción de plazos de producción e incremento de la productividad mediante aplicación de herramientas Lean Manufacturing en una empresa metalmecánica",
+  "autores": [
+    "Quispe Soldevilla, Katrin"
+  ],
+  "anio": 2016,
+  "asesor": {
+    "nombre": "Huamaní Huamaní, Gloría Teresita",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Empresa metalmecánica",
+    "Optimización de producción"
+  ],
+  "resumen": "La presente tesis se realizó en una empresa metalmecánica mediana dedicada a la fabricación de productos metálicos, de aluminio, plástico y melamine o fórmica. La producción se realiza a pedido del cliente/make to order y cada orden de compra presenta variedad en los productos, tanto en los tipos como en las cantidades. Debido a que el sistema de producción se comporta de manera poco flexible y a debilidades en el planeamiento de la producción, se cuenta con una tasa de incumplimiento elevada y numerosas quejas de los clientes quienes presentan reclamos debido al incumplimiento de los plazos de entrega, por un lado, y al lead time ofrecido para sus órdenes el cual consideran elevado, por el otro. Por otra parte, debido a los diferentes despilfarros observados en planta, la productividad se ve afectada negativamente. \r\nCon el propósito de darle una mayor flexibilidad al sistema de producción y de utilizar las inversiones realizadas en capacitaciones, se optó por emplear herramientas de Lean Manufacturing apoyadas por la experiencia positiva de aplicación de 5S” en secciones piloto. El Mapeo de la Cadena de Valor/Value stream maping (VSM) se utilizó como herramienta de diagnóstico y, a partir de éste, se detectaron las oportunidades de mejora, una de las cuales fue la aplicación de SMED. \r\nEn una sección piloto: Plegado,  se realizó la aplicación de SMED con el propósito de reducir los tiempos de set-up diarios, alcanzando una reducción del 49% del tiempo de máquina parada. Asimismo, con una mayor cantidad de tiempo disponible para producir, la productividad aumenta.  \r\nPALABRAS CLAVES: Lead time, despilfarros, Lean Manufacturing, 5S, Value Stream Mapping-VSM, SMED, set-up",
+  "abstract_en": "The present thesis was elaborated in a medium metal mechanical business which is dedicated to manufacture metal products, aluminium products, plastic products and products made from melamine or formica. The production is made to order and each client order presents variety of products in types and quantities. Due to the production, system behaves in a little flexible way and due to planning production weaknesses, the business has a high delay rate and numerous client complaints. On one hand, clients claim because of delay on due dates; on the other hand, they consider that lead-time for orders is too long. Besides, because of different wastes in the floor production, productivity is affected in a negative way. \r\nWith the purpose of giving the production system more flexibility and utilizing the previous investments made in enabling, it was chosen to utilize Lean Manufacturing tools supported by the positive experience of 5S application in pilot sections. The Value Stream Mapping (VSM) was utilized as a diagnosis tool and, since it, were detected improvement opportunities, being one of them the application of SMED. \r\nIn a pilot section:  the folding area, it was realized the application of SMED with the purpose of reducing daily set-up times, reaching a reduction of 49% of non-working machine time. With more available time to produce, productivity increases. \r\nKEY WORDS: Lead time, waste, Lean Manufacturing, 5S, Value Stream Mapping, SMED, set-up.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Herramientas Lean Manufacturing para reducir plazos e incrementar productividad.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Lean Manufacturing",
+  "sector_empresa": "Metalmecánica",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "quispe_sk.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/9717d694-79be-40cc-a204-c8e034b6baed/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-09-13",
+  "archivo_json": "tesis/2016_Quispe_Soldevilla_4747.json"
+}

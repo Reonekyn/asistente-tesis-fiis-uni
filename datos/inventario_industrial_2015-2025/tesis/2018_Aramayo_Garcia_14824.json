@@ -1,0 +1,56 @@
+{
+  "id": "20.500.14076/14824",
+  "uuid": "ec2deba7-1df0-4586-b1e7-537b9d6e036a",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/14824",
+  "titulo": "Modelo de fijación de precios de venta al minorista para optimizar la rentabilidad y la demanda en una empresa de la industria de bebidas no alcohólicas",
+  "autores": [
+    "Aramayo García, César Gabriel",
+    "Tumpay Mellado, Juan Diego"
+  ],
+  "anio": 2018,
+  "asesor": {
+    "nombre": "Miranda Torres, César Aurelio",
+    "orcid": null
+  },
+  "jurados": [
+    "Falconi Vásquez, Rodolfo Elías",
+    "Fukuda Kagami, Nancy Elena"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Planta embotelladora",
+    "Fijación de precios"
+  ],
+  "resumen": "Las estrategias de pricing en las empresas están enmarcadas en un aura de hermetismo particular, que resulta inusual en una era de globalización y difusión de buenas prácticas. Sin embargo, aún hoy las empresas se resisten a adoptar un perfil metodológico al momento de fijar precios, incluso en el sector de consumo masivo donde se conocen mejor los insights del cliente.\r\nArca Continental Lindley, embotelladora líder de bebidas no alcohólicas en Perú, maneja una metodología en relación con precios al consumidor final. Sin embargo, detectó un gap a nivel de precios al detallista, y ahora busca sistematizar la captura de valor a través de la adecuada gestión de precios de ventas con miras al detallista. En este sentido, la presente tesis tiene como finalidad proponer un modelo de fijación de precios, de manera que se maximice la rentabilidad del negocio, evitando generar un impacto significativo en el volumen de ventas preestablecido.\r\nSe mejorará las condiciones financieras del negocio, cuyo margen operativo fue de 7.6% sobre las ventas en el 2014, a través de una metodología de modelamiento del comportamiento de la demanda de una muestra representativa de bodegueros en función a cambios de precios de lista de determinadas presentaciones del variado portafolio de productos, usando herramientas como mapa de valor, mapa de ventajas competitivas, método de Van Westerdorp, elasticidad precio- demanda, elasticidad- canibalización, elasticidad precio- competencia y programación lineal.\r\nLos resultados se evidenciarán en un aumento de EBITDA actual de la empresa, con una variación del margen ofrecido al minorista con una variación poco significativa en volumen. El presente trabajo es de tipo experimental.",
+  "abstract_en": "Since decades pricing strategies within organizations have been framed up by a particular secrecy, which results unusual bearing in mind that nowadays we live in an age of globalization, and spread of good practices. Nevertheless, companies are still resilient to adopt a methodological profile and favor pragmatism when it comes to price fixing, even in consumer goods sector, where customer insights are widely known.\r\nArca Continental Lindley Corporation, leading bottler of non-alcoholic beverage in Peru, detected this gap and need to put value capture in place systematically through a tailored management of trade Price in a way that it maximizes business profitability, without compromising the preset sales volume.\r\nBusiness conditions are meant to be improved financially, whose operating margin on sales was 7.6% in 2014, through a methodology for modeling the purchase behavior (demand) of retailers according to changes on trade prices of the different products of the sales portfolio. For this, tools like value mapping, competitive advantages mapping, Van Westerdorp's approach, elasticity and cannibalization were applied on a representative sample of retailers. \r\nThe outcomes will be noticed by a growth in sales, in the EBITDA, as well as a shrink on the retailer margin and negligible variation of the sales volume. The current thesis work is an experimental type.",
+  "linea_investigacion": {
+    "linea": "Desarrollo de mercados, productos y marcas",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Modelo de fijación de precios al minorista para rentabilidad y demanda.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Fijación de precios",
+  "sector_empresa": "Alimentos y bebidas",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "aramayo_gc.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/4d891d59-a14e-4a3f-9bcb-6ccc6d667089/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2018-11-06",
+  "archivo_json": "tesis/2018_Aramayo_Garcia_14824.json"
+}

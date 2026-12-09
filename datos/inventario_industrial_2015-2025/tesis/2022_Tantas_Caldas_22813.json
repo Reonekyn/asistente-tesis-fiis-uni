@@ -1,0 +1,61 @@
+{
+  "id": "20.500.14076/22813",
+  "uuid": "d9488c35-0903-46c5-a421-bca58dfc4e70",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/22813",
+  "titulo": "Aplicación del balance de línea para la reducción del costo de conversión en el proceso de envasado en una empresa de manufactura de productos de higiene doméstica y cosméticos",
+  "autores": [
+    "Tantas Caldas, Edgar Alejandro"
+  ],
+  "anio": 2022,
+  "asesor": {
+    "nombre": "Lau Carrillo, Carmen Ivonne",
+    "orcid": "https://orcid.org/0000-0003-3807-1931"
+  },
+  "jurados": [
+    "Egúzquiza Figueroa, María Enerina",
+    "Morillo Rojas, Daniel"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Balance de linea",
+    "Análisis y diagnóstico",
+    "Análisis costo-beneficio",
+    "Productividad",
+    "Envasado",
+    "Productos cosméticos"
+  ],
+  "resumen": "El presente trabajo de investigación tiene como objetivo la implementación del “Balance de Línea” en las líneas de envasado de una empresa manufacturera, la cual fabrica y envasa productos cosméticos y de higiene doméstica.\r\nMediante un análisis previo de las estaciones de trabajo en el área de envasado se observó que los operarios eran ubicados al azar y según hacía falta en la línea de producción. Esta situación fue determinante para la aplicación de un balance de línea y como resultado se obtuvo que esta herramienta era la mejor opción para poder disminuir los altos costos que conllevan el envasado de los productos anteriormente mencionados, y mediante la cual se pueden optimizar varios puntos de la producción, entre los cuales se tiene el aumento de las unidades producidas por hora, así como la disminución del personal en las líneas de envasado.\r\nMediante la aplicación de esta herramienta, se logró definir la correcta asignación de los recursos requeridos por línea de envasado, lo cual permite un equilibrio en minimizar los costos, mantener la calidad de los productos y usar el tiempo eficientemente.\r\nDe esta manera, gracias a la implementación del balance de línea se logró un ahorro económico del 27.65% en productos de higiene doméstica y un 23.48% en productos cosméticos, referente al costo de mano de obra directa.",
+  "abstract_en": "The objective of this research is to implement the “Line Balance” in the packaging lines of a manufacturing company, which manufactures and packages cosmetics and domestic hygiene products.\r\nThrough a previous analysis of the work stations in the packaging area, it was observed that the operators were randomly located and as needed in the production line. This situation was decisive for the application of a line balance and as a result it was obtained that this tool was the best option to be able to reduce the high costs involved in the packaging of the aforementioned products, and by means of which several production points can be optimized, among which the increase of the units produced per hour as well as the decrease of personnel in the packaging lines.\r\nThrough the application of this tool, it was possible to define the correct allocation of the resources required by the packaging line, which allows a balance in minimizing costs, maintaining the quality of the products and using time efficiently.\r\nIn this way, thanks to the implementation of the line balance, savings of 40,773% in domestic hygiene products and 42,687% in cosmetic products were achieved, referring to the cost of direct labor.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Balance de línea para reducir costo de conversión en envasado.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Balance de línea",
+  "sector_empresa": "Química",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "tantas_ce.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/d1ebfc38-757f-4459-afea-a8fd18f64db0/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": [
+    "tantas_ce(acta).pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2022-10-05",
+  "archivo_json": "tesis/2022_Tantas_Caldas_22813.json"
+}

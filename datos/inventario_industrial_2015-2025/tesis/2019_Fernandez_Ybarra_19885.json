@@ -1,0 +1,56 @@
+{
+  "id": "20.500.14076/19885",
+  "uuid": "57129afe-c32f-4617-8e23-fd718bddc7eb",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/19885",
+  "titulo": "Aplicación de la norma ISO 29110-5 para la mejora del proceso de implementación de software en una empresa de plásticos",
+  "autores": [
+    "Fernández Ybarra, Felicita Nancy"
+  ],
+  "anio": 2019,
+  "asesor": {
+    "nombre": "Huarcaya Junes, Alejandrina Nelly",
+    "orcid": "https://orcid.org/0000-0002-2520-6545"
+  },
+  "jurados": [
+    "Antaurco Trujillo, Jesús Walter"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Análisis de requisitos de software",
+    "Arquitectura y diseño de Software",
+    "Construcción de Software",
+    "Integración y prueba de Software"
+  ],
+  "resumen": "El presente trabajo de investigación tiene como objetivo presentar la propuesta y ejecución de mejora de los procesos de Implementación de Software del Área de Tecnología de la Información en una empresa de plásticos Peruplast.\r\nLa mejora de los procesos de Implementación de Software se logra en base a la adopción de un modelo de Procesos de software de la Norma Estándar Internacional Ingeniería de Software ISO/IEC 29110 parte 5: Perfil Básico la cual propone lineamientos de acuerdo a estándares y prácticas internacionales para el desarrollo de software, donde incluye las actividades de análisis, diseño, construcción, integración y pruebas hasta la entrega del producto. Con la aplicación de la Norma ISO 29110-5 se obtiene mayor calidad del producto software en el área de Tecnología de la Información y esto repercute en la mayor eficiencia de las aplicaciones de la empresa para \r\nque logre mayor competitividad y rentabilidad económica.\r\nEl aporte de este trabajo de investigación es que sirve como guía para futuros trabajos de implementación de software en todo tipo de empresas.",
+  "abstract_en": "objective of this research work is to present the proposal and execution of improvement of the Software Implementation processes of the Area Information Technology in a Peruplast plastics company.\r\nThe improvement of Software Implementation processes is achieved based on the adoption of a Software Process model of the International Normative Software Engineering Standard ISO / IEC 29110 part 5: Basic Profile which proposes guidelines in accordance with standards and practices \r\nfor the development of software, which includes the activities of analysis, design, construction, integration and testing until the delivery of the product. With the implementation of the Normative ISO 29110, greater quality of the software product is obtained in the area Information Technology and this affects the greater efficiency of the company's applications so that it achieves \r\ngreater competitiveness and economic profitability.\r\nThe contribution of this research work is that it serves as a guide for future software implementation work in all types of companies.",
+  "linea_investigacion": {
+    "linea": "Sistemas de información",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Norma ISO 29110 para mejorar el proceso de implementación de software.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Desarrollo de software",
+  "sector_empresa": "Manufactura",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "fernandez_yf.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/3702e61d-f699-49a4-ba2f-cf256247c4ec/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2021-02-25",
+  "archivo_json": "tesis/2019_Fernandez_Ybarra_19885.json"
+}

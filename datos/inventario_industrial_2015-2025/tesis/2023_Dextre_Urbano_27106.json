@@ -1,0 +1,61 @@
+{
+  "id": "20.500.14076/27106",
+  "uuid": "eb4bd5b2-9a8d-480c-9dc7-69ad5f84e9b7",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/27106",
+  "titulo": "Implementación de herramientas de manufactura esbelta para obtener un sistema de producción competitivo en una empresa del sector construcción",
+  "autores": [
+    "Dextre Urbano, Jaime Alexander"
+  ],
+  "anio": 2023,
+  "asesor": {
+    "nombre": "Krajnik Stulin, Franco Luciano",
+    "orcid": "https://orcid.org/0000-0003-3378-9370"
+  },
+  "jurados": [
+    "Huamaní Huamaní, Gloría Teresita",
+    "Leyton Díaz, Víctor Adolfo"
+  ],
+  "tipo_trabajo": "Trabajo de suficiencia profesional",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Manufactura esbelta",
+    "5S",
+    "Kaizen",
+    "Sistemas de producción"
+  ],
+  "resumen": "El presente Trabajo de Suficiencia Profesional trata sobre el impacto que tiene la aplicación de las herramientas o metodologías de uno de los nuevos sistemas de gestión de la producción conocida como \"Manufactura Esbelta” o \"Lean Manufacturing”, cuyo principal objetivo es posicionarse como una empresa competitiva del sector construcción no tradicional basado en que el cliente demanda cada vez un menor precio y menor tiempo de respuesta del producto, pero manteniendo un alto nivel de calidad. Para lograr esto necesita incrementar su capacidad de gestión de la producción mediante el aumento de su productividad y la necesidad de la mejora continua en cada uno de sus procesos.\r\nPara el desarrollo del proyecto se definieron cuatro etapas:\r\n1.\tDiagnóstico de la Operación y oportunidad de mejora.\r\n2.\tEntrenamiento del personal, creación de hábitos y cambio de mentalidad.\r\n3.\tAplicación de aquellas herramientas y/o metodologías Manufactura Esbelta que se adapten al negocio.\r\n4.\tAnálisis del impacto de la mejora continua y la optimización del sistema de producción.\r\nLa primera etapa consiste en identificar los puntos críticos del proceso y \r\nlos controles establecidos por la organización en función al despliegue de objetivos y estrategias de la empresa; la segunda etapa consiste en un cambio mentalidad del personal mediante la implementación del sistema 5s como base de la mejora continua de los procesos; la tercera etapa consiste en elaborar una propuesta solución a los puntos críticos del proceso de manufactura mediante la utilización de una colección de herramientas y/o metodologías (5'S, Kaizen y SMED),que permita lograr las 2 características básicas del sistema de producción Lean: elimine toda aquella actividad que no agrega valor al producto entendido como \"desperdicio” y se logre \"flexibilidad” ya sea en el producto, proceso y puestos de trabajo; finalmente, la cuarta etapa consiste cuantificar la mejora continua y optimización de la gestión de la producción mediante la medición de los KPI’s y todos los beneficios colaterales.",
+  "abstract_en": "This Professional Sufficiency Paper deals with the impact of the application of the tools or methodologies of one of the new production management systems known as \"Lean Manufacturing\" or \"Lean Manufacturing\", whose main objective is to position itself as a competitive company in the non-traditional construction sector based on the fact that the client demands a lower price and shorter product response time, while maintaining a high level of quality. To achieve this, it needed to increase its production management capacity by increasing its productivity and the need for continuous improvement in each of its processes.\r\nFour stages were defined for the development of the project:\r\n1.\tDiagnosis of the operation and opportunity for improvement.\r\n2.\tTraining of personnel, creation of habits and change of mentality.\r\n3.\tApplication of those tools and/or Lean Manufacturing methodologies that adapt to the business.\r\n4.\tAnalysis of the impact of continuous improvement and optimization of the production system.\r\nThe first stage consisted in identifying the critical points of the process and the controls established by the organization according to the deployment of objectives and strategies of the company; the second stage contemplated a change of mentality of the personnel through the implementation of the 5s system as a basis for the continuous improvement of the processes; the third stage worked on a proposed solution to the critical points of the manufacturing process through the use of a collection of tools and methodologies (5'S, Kaizen and SMED), the same that allowed to achieve the two basic characteristics of the Lean production system: eliminating all activities that do not add value to the product, understood as \"waste\", and achieving \"flexibility\" in the product, process and workstations. Finally, the fourth stage quantified the continuous improvement and optimization of production management by measuring the KPIs and all the collateral benefits.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Herramientas de manufactura esbelta (5S, Kaizen) en producción.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Lean Manufacturing",
+  "sector_empresa": "Construcción",
+  "acceso": "abierto",
+  "pdf": {
+    "nombre": "dextre_uj.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/f29aa642-cb0e-48c9-ac2f-01bb9081dc90/content",
+    "descargable_sin_login": true
+  },
+  "otros_archivos": [
+    "dextre_uj(acta).pdf",
+    "informe_de_similitud.pdf",
+    "carta_de_autorización.pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2024-05-09",
+  "archivo_json": "tesis/2023_Dextre_Urbano_27106.json"
+}

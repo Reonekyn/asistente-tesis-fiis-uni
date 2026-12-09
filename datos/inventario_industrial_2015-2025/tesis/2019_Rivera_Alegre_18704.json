@@ -1,0 +1,56 @@
+{
+  "id": "20.500.14076/18704",
+  "uuid": "959b9de4-cd89-4c65-a2dd-626dc70d9dd3",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/18704",
+  "titulo": "Identificación y aplicación de indicadores de gestión para la sostenibilidad de los centros comerciales en el Perú",
+  "autores": [
+    "Rivera Alegre, Alexander"
+  ],
+  "anio": 2019,
+  "asesor": {
+    "nombre": "Falconi Vásquez, Rodolfo Elías",
+    "orcid": "https://orcid.org/0000-0003-2355-8958"
+  },
+  "jurados": [
+    "Leyton Díaz, Víctor Adolfo",
+    "Ponce Sánchez, Carlos Fidel"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Indicadores de gestión",
+    "Centros comerciales",
+    "Análisis de oferta y demanda"
+  ],
+  "resumen": "En los últimos quince años se ha evidenciado un rápido crecimiento de los centros comerciales en el Perú; sin embargo, sólo algunos centros comerciales inaugurados han logrado las metas esperadas y vienen realizando continuos esfuerzos por mejorar sus ingresos. Ante esta coyuntura, algunos desarrolladores de centros comerciales se han visto obligados a reformular sus estrategias de diversas formas: ampliando su área arrendable, modificando su mix comercial, mejorando su infraestructura, brindando mejor experiencia a sus visitantes o inclusive vendiendo sus activos.\r\nEl presente trabajo investigará si la canibalización de mercado, las preferencias cambiantes de los consumidores, u otros factores relevantes están afectando el éxito de los centros comerciales en el Perú. En ese sentido, se diseñará una herramienta integral de gestión que permita asegurar la continuidad operativa y sostenibilidad económica del negocio.",
+  "abstract_en": "In the last fifteen years, there has been a rapid growth of shopping centers in Peru; However, only some of the malls opened have achieved the expected goals and are making continuous efforts to improve their income. Given this situation, some developers of shopping centers have been forced to reformulate their strategies in different ways: expanding their leasable area, modifying their commercial mix, improving their infrastructure, providing better experience to their visitors or even selling their assets.\r\nThe present work will investigate if the cannibalization of the market, the changing preferences of the consumers, or other relevant factors are affecting the success of the shopping centers in Peru. In this sense, a comprehensive management tool will be designed to ensure the operational continuity and economic sustainability of the business.",
+  "linea_investigacion": {
+    "linea": "Emprendimiento e innovación, producción, competitividad y desarrollo empresarial",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Indicadores de gestión para sostenibilidad y competitividad de centros comerciales.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Indicadores de gestión",
+  "sector_empresa": "Retail / Comercio",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "rivera_aa.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/2b9c2cd9-e5c7-44ee-85ad-881dad543810/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2019-10-18",
+  "archivo_json": "tesis/2019_Rivera_Alegre_18704.json"
+}

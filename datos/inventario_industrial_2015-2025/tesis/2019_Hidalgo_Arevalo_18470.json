@@ -1,0 +1,56 @@
+{
+  "id": "20.500.14076/18470",
+  "uuid": "b4b18515-a1b6-4c99-a9f2-d9d7e0a6f0f3",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/18470",
+  "titulo": "Aplicación de la metodología seis sigma para aumentar la exactitud de registro de inventario en una empresa de elaboración de bebidas",
+  "autores": [
+    "Hidalgo Arévalo, Edgar Paolo"
+  ],
+  "anio": 2019,
+  "asesor": {
+    "nombre": "Egúzquiza Figueroa, María Enerina",
+    "orcid": "https://orcid.org/0009-0000-9322-8327"
+  },
+  "jurados": [
+    "Krajnik Stulin, Franco Luciano",
+    "Huaman Sanchez, Alejandro Apolinario"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Metodología seis sigma",
+    "Registro de inventario",
+    "Empresa de elaboración de bebidas"
+  ],
+  "resumen": "El objetivo central de este trabajo de investigación es desarrollar la aplicación de la metodología Seis Sigma para aumentar en la exactitud de registro de inventarios en el almacén de productos terminados de la empresa Backus. Para lograr estos objetivos se propone eliminar los errores de despacho de producto terminado, mejorar el control en el almacén de producto fuera de norma, implementar un control de mermas y estandarizar el proceso de toma de toma de inventario físico. La tesis consta de seis capítulos en los que se desarrollan los distintos tópicos de la tesis.\r\nEl capítulo uno describe los aspectos metodológicos de la investigación llevada a cabo, se detalla la problemática, objetivos, hipótesis, etc.\r\nEl capítulo dos describe el Fundamento Teórico indispensable para la buena interpretación del trabajo.\r\nEl capítulo tres describe la empresa a profundidad para poder brindar conocimiento del objeto en estudio, se realiza un diagnóstico funcional de sus procesos y un diagnóstico estratégico de la compañía.\r\nEl capítulo cuatro describe a detalle la aplicación de los cinco pasos de la metodología Seis Sigma, definir, medir, analizar, mejorar y controlar.\r\nEn el capítulo cinco se efectúa la evaluación beneficio costo de la implementación de las mejoras.\r\nEn el capítulo seis se exponen las conclusiones y las recomendaciones de la tesis.",
+  "abstract_en": "The main objective of this research work is to develop the application of the Six Sigma methodology to increase inventory accuracy in the finished products warehouse of Backus company. In order to achieve these objectives, it is proposed to eliminate errors in the dispatch of the finished product, to improve control in expired product warehouse, implement a waste control and to standardize the process of taking physical inventory count. The thesis consists of six chapters in which the different topics of the thesis are developed.\r\nChapter one describes the methodological aspects of the research carried out, detailing the problems, objectives, hypotheses, etc.\r\nChapter two describes the indispensable theoretical foundation for the good interpretation of the work.\r\nChapter three describes the company in depth in order to provide knowledge of the object under study, a functional diagnosis of its processes and a strategic diagnosis of the company.\r\nChapter four describes in detail the application of the five steps of the Six Sigma methodology, define, measure, analyze, improve and control.\r\nIn chapter five it has been made the cost-benefit evaluation of the implementation of the improvements is made.\r\nChapter six presents the conclusions and recommendations of the thesis.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Seis Sigma para aumentar exactitud de registro de inventarios.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Six Sigma",
+  "sector_empresa": "Alimentos y bebidas",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "hidalgo_ae.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/1a1b68a0-8515-4769-b2cf-25a290467787/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2019-09-13",
+  "archivo_json": "tesis/2019_Hidalgo_Arevalo_18470.json"
+}

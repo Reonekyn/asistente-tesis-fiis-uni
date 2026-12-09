@@ -1,0 +1,51 @@
+{
+  "id": "20.500.14076/10137",
+  "uuid": "84af4387-d0fb-45a8-9f07-63774407ad3b",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/10137",
+  "titulo": "Mejora de procesos del área de almacenes y su influencia en el nivel de servicio al cliente en una empresa de pinturas",
+  "autores": [
+    "Paredes Alvarado, Henry Manuel",
+    "Sánchez Pérez, José Alexánder"
+  ],
+  "anio": 2017,
+  "asesor": {
+    "nombre": "Zárate Otárola, Leónidas Benito",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Lean Six Sigma",
+    "Mejora de procesos",
+    "Almacenes y distribución"
+  ],
+  "resumen": "La presente tesis busca determinar el impacto de la mejora en los procesos dentro del área de almacenes de productos terminados y distribución, en una empresa dedicada a la fabricación de pinturas, en relación con el nivel de servicios que se le brinda al cliente cuando se le entrega sus pedidos. \r\nLas propuestas de mejoras fueron desarrolladas luego de un análisis que consistió en conocer las características de entrega de pedidos más importantes según el cliente y buscar que los procesos sean más eficientes y eficaces respecto a dichas características. \r\nPara alcanzar una mejora en los procesos se aplicaron herramientas de calidad lean six sigma, con lo cual se ayudó a establecer los procesos críticos, actividades que no agregan valor y son innecesarias, y hallar oportunidades de mejoras. \r\nEl lograr mejorar los procesos, significa no solo un aumento en el nivel de servicio sino además un aumento en las productividades y reducciones en mercaderías dañadas, devoluciones y reprogramaciones, así como contar con un ambiente ordenado y seguro. \r\nLa viabilidad de la implementación de las mejoras propuestas es confirmada mediante un análisis económico, en el que las herramientas VAN y TIR resultan favorables. \r\nEste trabajo de investigación culmina con un alcance de lo que se concluye y los aspectos a tomar en cuenta sobre lo analizado.",
+  "abstract_en": "The present thesis aims to determine the impact of the improvement in the processes within the area of warehouses of finished products and distribution, in a company dedicated to the manufacture of paints, in relation to the level of services that is provided to the customer when it is delivered your orders. \r\nThe improvement proposals were developed after an analysis that consisted in knowing the characteristics of delivery of orders more important according to the client and to make that the processes are more efficient and effective with respect to those characteristics. \r\nTo achieve process improvement, lean six sigma quality tools were applied, helping to establish critical processes, activities that do not add value and are unnecessary, and find opportunities for improvement. \r\nImproving processes means not only an increase in the level of service but also an increase in productivities and reductions in damaged goods, returns and reprogramming, as well as an orderly and safe environment. \r\nThe feasibility of implementing the proposed improvements is confirmed by an economic analysis, in which the VAN and IRR tools are favorable. \r\nThis research work culminates with a scope of what is concluded and the aspects to be taken into account about the analyzed.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Mejora de procesos de almacén con Lean Six Sigma para elevar nivel de servicio.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Lean Six Sigma",
+  "sector_empresa": "Química",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "paredes_ah.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/9bfff65f-4120-4257-baa4-d38c7e9e6b29/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2018-04-09",
+  "archivo_json": "tesis/2017_Paredes_Alvarado_10137.json"
+}

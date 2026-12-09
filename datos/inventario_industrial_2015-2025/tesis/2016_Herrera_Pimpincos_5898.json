@@ -1,0 +1,50 @@
+{
+  "id": "20.500.14076/5898",
+  "uuid": "ce096828-59bb-4010-a4ad-dae308a5ffb7",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/5898",
+  "titulo": "Proyecto de creación y autorización de funcionamiento del Instituto de Educación Superior Tecnológico Privado CEPEBAN-Tarapoto",
+  "autores": [
+    "Herrera Pimpincos, Oscar Segundo"
+  ],
+  "anio": 2016,
+  "asesor": {
+    "nombre": "Valdivia Camacho, Gloria Esther",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Trabajo de suficiencia profesional",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Métodos",
+    "Análisis organizacional",
+    "Rentabilidad"
+  ],
+  "resumen": "Se presenta el Informe de Suficiencia Profesional para optar el Título de Ingeniero Industrial, en referencia al “Proyecto de Creación y Autorización de Funcionamiento del Instituto de Educación Superior Tecnológico Privado Cepeban – Tarapoto”, y que fue presentado también ante el Ministerio de Educación para conseguir su aprobación.\r\nEste Informe de Suficiencia Profesional es una clara demostración de cómo los conocimientos adquiridos en la Carrera de Ingeniería Industrial nos permiten a los egresados realizar todo tipo de proyectos para empresas industriales y de servicios, en este caso particular la formación de empresas educativas, para que éstas puedan contribuir al crecimiento y desarrollo sostenido de nuestro país. \r\nLos métodos de la Ingeniería Industrial permiten usar herramientas pertinentes para realizar el diagnóstico situacional, el estudio de mercado, el análisis organizacional. Asimismo, metodologías para determinar la rentabilidad de la inversión para la implementación de los planes de estudio de la Carrera Profesional Técnica propuesta, acorde con el desarrollo de la ciencia, la tecnología, los negocios y la exigencia del mercado laboral.",
+  "abstract_en": null,
+  "linea_investigacion": {
+    "linea": "Creación de negocios innovadores",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Proyecto de creación y funcionamiento de un nuevo instituto tecnológico privado.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Plan de negocio",
+  "sector_empresa": "Educación",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "herrera_po.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/4b976f1b-d88f-4d6d-aebd-7680645deb6d/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-11-13",
+  "archivo_json": "tesis/2016_Herrera_Pimpincos_5898.json"
+}

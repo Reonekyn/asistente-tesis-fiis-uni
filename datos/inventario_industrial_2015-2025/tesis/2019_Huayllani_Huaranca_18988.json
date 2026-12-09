@@ -1,0 +1,56 @@
+{
+  "id": "20.500.14076/18988",
+  "uuid": "20c5c2a4-c000-4763-886e-240fba037acb",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/18988",
+  "titulo": "Diseño de un modelo utilizando la herramienta SMED para reducir el tiempo de preparación de máquina en la línea de producción de ampollas en una empresa de productos de vidrio",
+  "autores": [
+    "Huayllani Huaranca, Lizbet Gaby"
+  ],
+  "anio": 2019,
+  "asesor": {
+    "nombre": "Lau Carrillo, Carmen Ivonne",
+    "orcid": "https://orcid.org/0000-0003-3807-1931"
+  },
+  "jurados": [
+    "Egúzquiza Figueroa, María Enerina",
+    "Lescano Avila, Luis Alberto"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Producción",
+    "Tiempo de preparación",
+    "SMED"
+  ],
+  "resumen": "La presente tesis tiene por objetivo realizar el diseño de un modelo utilizando la herramienta SMED para reducir el tiempo de preparación en la línea de producción de ampollas en la empresa, además dicha reducción de tiempo permitirá mejorar la capacidad productiva de las líneas ampolleteras.\r\nDe acuerdo con el diagnóstico de la empresa analizado, se determina el problema que es objeto de estudio en la presente tesis, luego se procede a describir el objetivo e hipótesis. El diseño del modelo planteado consta de tres fases: Elección de cambio de formato, Uso de herramientas (SMED, checklist, mantenimiento preventivo, Poka-Yoke y control visual) y Sostenibilidad del modelo.\r\nAl realizar la aplicación del modelo diseñado se comprueba la reducción del tiempo de preparación ante un cambio de formato en una línea de producción de ampollas. Por último, para el cambio de formato en estudio, se analiza la relación Beneficio Costo resultando que por cada S/.1.0 invertido se percibe S/. 7.90 de retorno en ventas, resultando viable la propuesta presentada.",
+  "abstract_en": "The current thesis has the aim to do the design of a model using the SMED tool to reduce the time of preparation in the line of ampoules production in the company, also this reduction of time will improve the productive capacity of the lines of ampoules.\r\nAccording to the diagnosis of the company, the main problem of the thesis is determined, then it’s describe the objective and the hypothesis. The design model has three stages: election of format change, use of tools (SMED, checklist, preventive maintenance, poka yoke and visual control) and sustainability of the model.\r\nRealizing the application of the model designed it can prove the reduction of time in the step of preparation before a change of format in the production ampoules line. Finally, for the format change process in investigation, the relation benefit and cost its determined resulting that by each S/. 0.10 invested, the company receive S/.7.9 in sales earnings, resulting this proposal viable",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Modelo SMED para reducir tiempo de preparación de máquinas.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "SMED",
+  "sector_empresa": "Manufactura",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "huayllani_hl.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/b07d1094-1f39-4a72-a40b-b434f478ed1e/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2020-02-25",
+  "archivo_json": "tesis/2019_Huayllani_Huaranca_18988.json"
+}

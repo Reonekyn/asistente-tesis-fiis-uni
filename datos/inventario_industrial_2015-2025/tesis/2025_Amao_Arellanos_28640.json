@@ -1,0 +1,62 @@
+{
+  "id": "20.500.14076/28640",
+  "uuid": "afc30b53-ccf1-42fe-a7b1-efafa6e3a203",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/28640",
+  "titulo": "Modelo Lean para mejorar la efectividad de los procesos en una empresa de cosméticos",
+  "autores": [
+    "Amao Arellanos, Mirella Geraldine"
+  ],
+  "anio": 2025,
+  "asesor": {
+    "nombre": "Valdivia Camacho, Gloria Esther",
+    "orcid": "https://orcid.org/0000-0003-4997-2452"
+  },
+  "jurados": [
+    "Lau Carrillo, Carmen Ivonne",
+    "Osorio Marujo, Bilma Elizabeth"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Metodología Lean",
+    "Mejora continua",
+    "Eficiencia industrial",
+    "Industria cosmética",
+    "Gestión de procesos"
+  ],
+  "resumen": "La presente tesis aborda la aplicación de la metodología Lean y su influencia en la efectividad de los procesos en una importante empresa de cosméticos. En ese sentido, tiene como objetivo determinar en qué medida el modelo Lean mejora la efectividad de los procesos del área Desarrollo de Marca en la empresa mencionada durante los meses de mayo a diciembre del año 2023. \r\nPara lograr el objetivo se diseñó el modelo Lean, cuyo enfoque es cuantitativo, de nivel causal, de tipo aplicada y diseño cuasiexperimental. Este modelo estuvo compuesto por las diferentes herramientas aplicables al problema principal, entre estas tenemos la metodología de 5S para eliminación de actividades que no generen valor final, la estandarización de procesos para las actividades a realizar y el sistema Kaizen para la mejora continua en el tiempo. Todas estas herramientas tienen como enfoque el impacto positivo en la eficiencia y eficacia del área tanto en términos de recursos humanos, físicos y tiempo en cuestión, aumentando así la productividad. \r\nCon el modelo se consiguió una mejora en el desempeño de los colaboradores, contribuir al cumplimento de los objetivos estratégicos de la dirección de Marcas y aportar en el crecimiento de la empresa.",
+  "abstract_en": "This thesis addresses the application of the Lean methodology and its influence on the effectiveness of processes in an important cosmetics company. In this sense, it aims to determine to what extent the Lean model improved the effectiveness of the processes in the brand development area in the company during the months of May to December 2023. \r\nTo achieve the objective, the Lean model was designed, whose approach is quantitative, causal level, applied type and quasi-experimental in design. This model was composed of the different tools applicable to the main problem, among these we have the 5S methodology for eliminating activities that do not generate final value, the standardization of processes for the activities to be carried out and the Kaizen system for improvement. continues in time. All of these tools focus on the positive impact on the efficiency and effectiveness of the area both in terms of human, physical and time resources in question, thus increasing productivity. \r\nWith the model, an improvement in the performance of collaborators was achieved, collaborating with the fulfillment of the strategic objectives of the Brand management and contributing to the growth of the company.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Modelo Lean para mejorar efectividad de procesos.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Lean Manufacturing",
+  "sector_empresa": "Química",
+  "acceso": "abierto",
+  "pdf": {
+    "nombre": "amao_am.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/a4a6505e-4b08-4fc8-8f8c-d5cb65fcc61a/content",
+    "descargable_sin_login": true
+  },
+  "otros_archivos": [
+    "amao_am(acta).pdf",
+    "informe_de_similitud.pdf",
+    "carta_de_autorización.pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2025-11-05",
+  "archivo_json": "tesis/2025_Amao_Arellanos_28640.json"
+}

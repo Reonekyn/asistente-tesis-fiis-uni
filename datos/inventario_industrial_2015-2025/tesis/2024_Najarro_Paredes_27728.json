@@ -1,0 +1,59 @@
+{
+  "id": "20.500.14076/27728",
+  "uuid": "83a200d5-4070-45a8-9ef7-6b713d13b107",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/27728",
+  "titulo": "Aplicación Lean Manufacturing para reducir la merma generada en una empresa que fabrica conductores eléctricos",
+  "autores": [
+    "Najarro Paredes, Freddy"
+  ],
+  "anio": 2024,
+  "asesor": {
+    "nombre": "Zárate Otárola, Leónidas Benito",
+    "orcid": "https://orcid.org/0000-0003-0961-2196"
+  },
+  "jurados": [
+    "Egúzquiza Figueroa, María Enerina",
+    "Cruz Figueroa, Guillermo Roldán"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Lean Manufacturing",
+    "Conductores eléctricos"
+  ],
+  "resumen": "La empresa Elcope se dedica a la fabricación de conductores eléctricos, esta organización presenta hace muchos años un exceso de merma que se genera en sus procesos productivos; Actualmente, la demanda de cables ha aumentado en los últimos años y por consiguiente se incrementó el porcentaje de merma permitido. Por lo expuesto, la presente tesis tiene por objetivo la implementación de un sistema de mejora continua.\r\nEn primer lugar, se analizará los datos de merma obtenida en los años 2020, 2021 y primer trimestre del 2022, para reducir este exceso hasta como mínimo el límite permitido mediante la aplicación de las herramientas de Lean manufacturing.\r\nLos valores luego de la aplicación de las herramientas, fue 4.6% a finales del 2022 logrando reducir la merma de plásticos, el cual equivale en un ahorro de S/. 115,733 en dicho periodo. Finalmente, se concluye los resultados que obtenidos luego de esta implementación nos indica que ha sido eficiente porque ha logrado reducir los valores de porcentaje por debajo de lo permitido por la organización.",
+  "abstract_en": "The company Elcope is dedicated to the manufacture of electrical conductors, this organization presents many years ago an excess of waste that is generated in their production processes; Currently, the demand for cables has increased in recent years and therefore increased the percentage of waste allowed. Therefore, the objective of this thesis is the implementation of a continuous improvement system.\r\nFirst of all, we will analyze the shrinkage data obtained in 2020, 2021 and the first quarter of 2022, in order to reduce this excess to at least the allowed limit through the application of Lean manufacturing tools.\r\nThe values after the application of the tools 4.6% at the end of 2022 managed to reduce the waste of plastics, which is equivalent to a saving of 115,733 soles in that period.finally, we conclude the results obtained after this implementation indicates that it has been efficient because it has managed to reduce the percentage values below the allowed by the organization.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Lean Manufacturing para reducir merma en producción de cables.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Lean Manufacturing",
+  "sector_empresa": "Manufactura",
+  "acceso": "abierto",
+  "pdf": {
+    "nombre": "najarro_pf.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/fb2d7308-22ea-49ec-9181-0b35a80bd955/content",
+    "descargable_sin_login": true
+  },
+  "otros_archivos": [
+    "najarro_pf(acta).pdf",
+    "informe_de_similitud.pdf",
+    "carta_de_autorización.pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2025-02-13",
+  "archivo_json": "tesis/2024_Najarro_Paredes_27728.json"
+}

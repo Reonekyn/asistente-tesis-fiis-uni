@@ -1,0 +1,51 @@
+{
+  "id": "20.500.14076/13278",
+  "uuid": "14397a08-e7a6-4f08-9f46-4221d7aff197",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/13278",
+  "titulo": "Aplicación de la metodología Lean Six Sigma para la reducción de tiempo de despacho de suministros a los centros de mantenimiento de una red de telecomunicaciones",
+  "autores": [
+    "Damián Contreras, Katya",
+    "Huerta Pineda, Max Giancarlo"
+  ],
+  "anio": 2017,
+  "asesor": {
+    "nombre": "Sotelo Villena, Juan Carlos",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Administración industrial",
+    "Metodología Lean Six Sigma",
+    "Control de procesos"
+  ],
+  "resumen": "El presente trabajo de tesis nace con la finalidad de abordar el proceso de despacho del área de logística de operaciones de red que tiene como principal función atender los requerimientos de los centros de mantenimiento a nivel nacional en la empresa de telecomunicaciones Telefónica del Perú S.A., debido a la implicancia que tienen estos sobre los tiempos de para de servicio y garantizar un servicio de calidad sobre el cliente interno y a su vez el usuario final. \r\nEl objetivo del trabajo es proponer mejoras para la reducción de tiempos de atención del proceso de despacho en los requerimientos de emergencia de los centros de mantenimiento, para ello se aplica la metodología lean six sigma en el que se utiliza herramientas de control de procesos y el programa Minitab, así como el análisis del proceso a través de las herramientas de la calidad. \r\nSe inicia la propuesta de mejoras del Lean Six Sigma a través del desarrollo del ciclo DMAIC. Aquí se proponen tres mejoras relacionadas a la Gestión efectiva de almacenes, outsourcing de la operación de recojo y embarque y finalmente la atención continua de los requerimientos; las cuales, al interactuar en conjunto, estas reducen el tiempo de búsqueda en almacén, permitiendo la reducción del proceso de despacho. \r\nSe controla dicho proceso basándose en técnicas estadísticas, como gráficos de control de procesos, capacidad de proceso, entre otros. Asimismo, indicadores de gestión de almacenes como capacidad de almacén, codificación de tarjetas, entre otros. Permitiéndonos evidenciar causas especiales o comunes que alteran los valores permitidos. \r\nPosteriormente se realiza la evaluación económica, analizando la utilidad neta antes y después de la mejora para finalmente realizar el flujo de caja económico. Obteniéndose resultados favorables que hacen de este trabajo un proyecto factible.",
+  "abstract_en": "The thesis work was born with the purpose of approaching the process of dispatching the area of logistics of network operations whose main function is to meet the requirements of maintenance centers nationwide in the telecommunications company Telefónica del Perú SA, due to to the implication that these have on the times of service and guarantee a quality service on the internal customer and in turn the end user. \r\nThe objective of the work is to propose improvements for the reduction of attention times of the dispatch process in the emergency requirements of the maintenance centers, for it is applied the methodology lean six sigma in which is used process control tools and the program Minitab, as well as the analysis of processes through the tools of quality. \r\nInitiation of the Lean Six Sigma improvement proposal through the development of the DMAIC cycle. Here we propose three improvements related to the effective management of warehouses, outsourcing of the collection and shipment operation and finally the continuous attention of the requirements; the stems when interacting together, these reduce the time of search in store, allowing the reduction of the dispatch process. \r\nThis process is controlled based on statistical techniques, such as process control graphs, process capacity, among others. Also, indicators of warehouse xiv \r\nmanagement such as warehouse capacity, card coding, among others. Allowing us to highlight special or common causes that alter allowed values. \r\nSubsequently the economic evaluation is performed, analyzing the net profit before and after the improvement to finally realize the economic cash flow. Obtaining favorable results that make this work a feasible project.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Lean Six Sigma para reducir el tiempo de despacho de suministros.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Lean Six Sigma",
+  "sector_empresa": "Telecomunicaciones",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "damian_ck.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/637d162a-bd2a-4534-a1c2-784266aea125/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2018-08-27",
+  "archivo_json": "tesis/2017_Damian_Contreras_13278.json"
+}

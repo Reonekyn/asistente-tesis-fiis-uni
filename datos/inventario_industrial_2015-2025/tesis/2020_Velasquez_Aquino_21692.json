@@ -1,0 +1,59 @@
+{
+  "id": "20.500.14076/21692",
+  "uuid": "58b2ab7c-8315-4995-a105-c66d2af8c0d4",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/21692",
+  "titulo": "Sistematización de procesos operativos para mejorar la efectividad de los resultados de una organización cultural",
+  "autores": [
+    "Velasquez Aquino, Johan Silver"
+  ],
+  "anio": 2020,
+  "asesor": {
+    "nombre": "Zuloaga Rotta, Luis Alberto",
+    "orcid": "https://orcid.org/0000-0001-9289-3632"
+  },
+  "jurados": [
+    "Leyton Díaz, Víctor Adolfo",
+    "Valencia Napán, Adolfo Eleazar"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Procesos operativos",
+    "Resultados",
+    "Efectividad",
+    "Sistematización"
+  ],
+  "resumen": "La presente investigación surge de la necesidad de profesionalizar la organización cultural sujeta a estudio. La organización desde su inicio ha carecido el uso de herramientas, metodologías y buenas prácticas; no obstante, sus productos tales como talleres (Formación Escénica) y montajes teatrales (Producción Escénica) son de buena calidad técnica por el desempeño del equipo artístico. El desarrollo de los procesos operativos actuales ha afectado la continuidad de la producción de sus productos, es así que los resultados carecen, en mayor o menor medida, de efectividad. En ese sentido, el tipo de investigación es aplicada en la resolución práctica del problema establecido. El estudio comprende el mapeo de los actuales procesos operativos, diagramarlos y mejorarlos, para luego proponer su sistematización, con un sistema de control a través de la gestión de proyectos basándose en la Guía PMBOK del Project Management Institute. Además se proponen indicadores para la medición de los resultados. Es importante mencionar que no existe una estructura organizacional definida, por lo que antes de analizar los procesos, es necesario definir una sólida estructura organizacional que comprenda la misión, visión, valores, objetivos estratégicos, diseño de puestos y organigrama.",
+  "abstract_en": "This investigation arises from the need to professionalize the cultural organization subject to study. The organization since its inception has lacked the use of tools, methodologies and good practices; however, its products such as workshops (Scenic Training) and theatrical productions (Scenic Production) are of good technical quality for the performance of the artistic team. The development of current operating processes has affected the continuity of the production of their products, so the results lack, to a greater or lesser extent, effectiveness. In that sense, the type of research is applied in the practical resolution of the established problem. The study includes the mapping of current operating processes, diagram and improve them, and then propose their systematization, with a control system through project management based on the PMBOK Guide of the Project Management Institute. In addition, indicators for the measurement of results are proposed. It is important to mention that there is no defined organizational structure, so before analyzing the processes, it is necessary to define a solid organizational structure that includes the mission, vision, values, strategic objectives, job design and organization chart.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Sistematización de procesos operativos para mejorar efectividad organizacional.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Mejora de procesos",
+  "sector_empresa": "Servicios",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "velasquez_aj.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/7f2dfdd7-8eb5-4db0-8adb-6e039bcff72f/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": [
+    "velasquez_aj(acta).pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2022-02-21",
+  "archivo_json": "tesis/2020_Velasquez_Aquino_21692.json"
+}

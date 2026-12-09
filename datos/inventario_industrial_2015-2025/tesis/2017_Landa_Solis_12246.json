@@ -1,0 +1,49 @@
+{
+  "id": "20.500.14076/12246",
+  "uuid": "8e343faf-f4dd-4b68-9872-118912a3725f",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/12246",
+  "titulo": "Plan de seguridad y salud en el trabajo para la prevención y protección de los riesgos laborales en un centro de servicios de agua potable y alcantarillado",
+  "autores": [
+    "Landa Solís, Alan Julián"
+  ],
+  "anio": 2017,
+  "asesor": {
+    "nombre": "Lau Carrillo, Carmen Ivonne",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Prevención de accidentes",
+    "Riesgos laborales"
+  ],
+  "resumen": "La presente tesis trata sobre el “Plan de seguridad y salud en el trabajo para la prevención y protección de los riesgos laborales en un centro de servicios de agua potable y alcantarillado”. Así mismo este plan de SST seria herramienta para la implementación del Sistema de Seguridad y Salud en el Trabajo.\r\nEn el desarrollo del presente trabajo, se realizó un diagnostico situacional del Centro de Servicios de Agua Potable y Alcantarillado sede Callao, y se utilizó como instrumento principal la Línea Base o Lista de Verificación del SGSST de la RM. 050-2013-TR, basado en la normativa legal 29783 y su reglamento\r\nD.S.005-2012-TR., se analizó los riesgos laborales, así mismo también se analizó las posibles penalidades de SUNAFIL por incumplimiento de no tener un Plan de Seguridad y Salud en el Trabajo.\r\nAnte esta problemática se elaboró el Plan Anual de Seguridad y Salud en el Trabajo para dar solución a los incumplimientos encontrados en la Línea Base o Lista de Verificación, para los cuales se utilizó los Registros mínimos Obligatorios de la RM.050-2013-TR, propuestas de: política específica de SST, programa\r\nanual de SST, diseño de matriz IPERC, programa de capacitaciones de SST, elaboración de procedimientos y plan de respuesta ante emergencias y lineamientos que exige la ley 29783 y su reglamento D.S.005-2012-TR.",
+  "abstract_en": null,
+  "linea_investigacion": {
+    "linea": "Ciencia tecnológica y medio ambiente",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Plan de seguridad y salud en el trabajo para prevenir riesgos laborales.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Seguridad y salud ocupacional",
+  "sector_empresa": "Servicios",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "landa_sa.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/3a568ae8-f277-40ef-9ea1-ac3a43ca0a73/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2018-06-25",
+  "archivo_json": "tesis/2017_Landa_Solis_12246.json"
+}

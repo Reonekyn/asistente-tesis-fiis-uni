@@ -1,0 +1,56 @@
+{
+  "id": "20.500.14076/19881",
+  "uuid": "e4709f52-9669-451c-86f0-666d4e3719a5",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/19881",
+  "titulo": "La mejora continua para incrementar la efectividad de una planta de producción de galletas ubicada en el distrito de Los Olivos",
+  "autores": [
+    "Pacheco Castillo, Ricardo Manuel"
+  ],
+  "anio": 2019,
+  "asesor": {
+    "nombre": "Zárate Otárola, Leónidas Benito",
+    "orcid": null
+  },
+  "jurados": [
+    "Osorio Marujo, Bilma Elizabeth"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Galletas",
+    "Producción",
+    "Efectividad",
+    "Mejora continua"
+  ],
+  "resumen": "La presente tesis tiene como tema central incrementar la efectividad de una planta de galletas ubicada en el distrito de Los Olivos mediante la implementación de técnicas de mejora continua. El tema nace debido a que la empresa no fue efectiva con sus objetivos operacionales durante 6 meses continuos principalmente por excesivos consumos del recurso de mano de obra y materiales.\r\nPara incrementar la efectividad de la planta de galletas se calculó su efectividad a través de la eficacia y eficiencia mediante indicadores claves de gestión de desviación de consumo de horas hombre, de materiales y el factor productividad. Luego de comprobar las desviaciones se utilizó el diagrama de Ishikawa y encuestas a los actores principales para identificar el problema central de la tesis.\r\nContinuando con la metodología del ciclo de Deming se definen los procesos operacionales para producir obleas Wafer mediante diagramas operacionales, de actividades y de flujo. La etapa de planificación culmina con la selección de la alternativa de solución y la formulación de estrategias para implementarse.\r\nEn la etapa Hacer se realiza la aplicación del estudio del trabajo, balance de masa y la clasificación ABC de materiales para conocer la situación inicial y en base a ello se implementan las técnicas de mejoramiento Just in Time,5”S”, Mantenimiento Autónomo y mejora del proceso de toma física de inventario.\r\nFinalmente, en la etapa Verificar y Actuar, se comprueba la reducción de pérdida de material en 64.15%, la reducción en utilización de horas hombre en 42.35%, el incremento del factor productividad en 114%, el aumento de la producción anual de obleas wafer en 159% y el aumento de la frecuencia de inventarios mensuales en 300%, reflejando que en la evaluación económica realizada a 5 años los indicadores sean favorables indicando que el proyecto es viable.",
+  "abstract_en": "The main theme of this thesis is to increase the effectiveness of a biscuit plant located in “Los Olivos” district through the implementation of continuous improvement techniques. The emergence of the issue begins because the company was not effective with its operational objectives for 6 continuous months mainly due to excessive consumption of labor an materiales \r\nresources.\r\nTo increase the effectiveness of the biscuit plant, its effectiveness was calculated through efficiency and effectiveness through key performance indicators of deviation consumption of man hours, materials and the productivity factor. After validating the deviations, the Ishikawa diagram and surveys of the main actors were used to identify the central problem of the \r\nthesis.\r\nContinuing with the Deming cycle methodology, operational processes are defined to produce Wafer through operational, activity and flow diagrams. The planning stage culminates with the selection of the alternative solution and the formulation of strategies to be implemented. \r\nIn the Do stage, the application of the study of the work, mass balance and the ABC classification of materials is done to know the initial situation and based on it, the improvement techniques called Just in Time, 5\"S\", Autonomous Maintenance and improvement of the physical inventory taking process are executed.\r\nFinally, in the Verify and Act stage is checked, the reduction of material loss in 64.15%, the reduction in use of man hours in 42.35%, the increase in the productivity factor in 114%, the increase in the annual production of wafer in 159% and the increase of monthly inventories in 300% generating that in the economic evaluation carried out at 5 years the indicators are favorable indicating that the project is viable.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Mejora continua para incrementar efectividad de planta de galletas.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Mejora continua",
+  "sector_empresa": "Alimentos y bebidas",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "pacheco_cr.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/df6f8772-7895-4f29-90f4-c2ba61218062/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2021-02-25",
+  "archivo_json": "tesis/2019_Pacheco_Castillo_19881.json"
+}

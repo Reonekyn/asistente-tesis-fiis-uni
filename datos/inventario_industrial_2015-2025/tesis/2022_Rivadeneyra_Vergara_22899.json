@@ -1,0 +1,59 @@
+{
+  "id": "20.500.14076/22899",
+  "uuid": "46704720-7841-4efd-ad8a-40c4d27d409d",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/22899",
+  "titulo": "Diseño y aplicación de un sistema de gestión de la calidad ISO 9001 para el incremento de la productividad en una microempresa panificadora",
+  "autores": [
+    "Rivadeneyra Vergara, Darwin Gustavo"
+  ],
+  "anio": 2022,
+  "asesor": {
+    "nombre": "Zárate Otárola, Leónidas Benito",
+    "orcid": "https://orcid.org/0000-0003-0961-2196"
+  },
+  "jurados": [
+    "Chafloque Elias, Carlos Alberto",
+    "Caicedo Bustamante, Víctor Antonio"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Sistema de Gestión de Calidad basado en ISO 9001:2015",
+    "Calidad",
+    "Productividad",
+    "Micro empresa"
+  ],
+  "resumen": "La presente tesis titulada “Diseño y aplicación de un sistema de gestión de la calidad ISO 9001 para el incremento de la productividad en una micro empresa panificadora” busca demostrar la pertinencia de implementar una herramienta de gestión mundialmente reconocida, ISO 9001 versión 2015, en una micro empresa, y evidenciar su impacto en la productividad de la misma.\r\nEste estudio tiene por hipótesis principal que el sistema de gestión de la calidad ISO 9001:2015 permite incrementar la productividad de una micro empresa panificadora, de acuerdo a ello se determinó por conveniente utilizar un diseño de investigación no experimental, basado principalmente en la observación de la variable productividad antes y después de implementado el sistema de gestión de calidad ISO 9001:2015; los valores de productividad se sometieron a pruebas estadísticas para comprobar si los cambios obtenidos en la productividad son considerados como significativos.\r\nEn este trabajo se presenta el desarrollo práctico de cada uno de los requisitos establecidos en la norma ISO 9001:2015 aplicado a la empresa en estudio, en los que se establecen las políticas, planes, programas, procedimientos y registros. Así también se incluye un análisis económico y financiero para determinar si resulta factible la implementación del sistema de gestión de calidad considerando la inversión requerida y los ingresos que se obtendrían.",
+  "abstract_en": null,
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "SGC ISO 9001 para incrementar productividad en panificadora.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Sistema de gestión de calidad",
+  "sector_empresa": "Alimentos y bebidas",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "rivadeneyra_vd.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/8fbfb94b-4225-4c66-ac90-2c681cf75e45/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": [
+    "rivadeneyra_vd(acta).pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2022-11-07",
+  "archivo_json": "tesis/2022_Rivadeneyra_Vergara_22899.json"
+}

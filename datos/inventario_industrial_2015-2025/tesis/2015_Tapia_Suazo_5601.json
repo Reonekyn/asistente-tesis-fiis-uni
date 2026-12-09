@@ -1,0 +1,50 @@
+{
+  "id": "20.500.14076/5601",
+  "uuid": "eea26741-ea20-425e-9628-eacffab218d8",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/5601",
+  "titulo": "Aplicación de la metodología de solución de problemas de 7 pasos para la reducción del tiempo de recepción en almacén de productos terminados en una empresa siderúrgica",
+  "autores": [
+    "Tapia Suazo, Lenin Enrique"
+  ],
+  "anio": 2015,
+  "asesor": {
+    "nombre": "Lau Carrillo, Carmen Ivonne",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Informe de suficiencia",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Almacenes",
+    "Mejora de procesos",
+    "Gestión de la producción"
+  ],
+  "resumen": "El objetivo del informe es mostrarle al lector como un equipo conformado por personal operativo de producción y logística puede lograr solucionar problemas complejos de procesos con poca inversión (61,400 USO) y obteniendo ahorros importantes (28,200 USO por mes), eso se logra con la formación de un círculo de calidad que aplica la metodología de solución de problemas en siete pasos desde la definición del problema hasta la estandarización de la solución, cada paso esta soportado por herramientas de calidad que facilitan la toma de decisiones, además cuentan con el respaldo y asesoría de la jefatura y área de calidad.\r\nEl informe se desarrolla en una empresa manufacturera de productos derivados del acero en el proceso de recepción de productos desde las plantas productivas, cuyo principal problema identificado es el excesivo tiempo de recepción. Las consecuencias del problema son: inventario excesivo en un proceso intermedio, movimientos adicionales, re procesos e ineficiencia en la utilización de recursos.\r\nPara la solución del problema aprovecharemos la fuerte política de la empresa orientada hacia la mejora continua de los procesos respaldada por la alta dirección. La solución que se plantea es la formación de un círculo de calidad que aplica la metodología de solución de problemas en siete pasos. Las mejoras implementadas minimizaron los desperdicios operativos y se reflejan en los siguientes resultados obtenidos: reducción del tiempo de recepción que paso de 13.9 horas a 0.4 horas; incremento del indicador de recepción en 17% (paso de 82.45% a 99.88%), reducción de inventario inmovilizado en 300 TN y satisfacción del cliente interno.",
+  "abstract_en": null,
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Círculo de calidad con metodología de 7 pasos para reducir tiempos de recepción.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Mejora de procesos",
+  "sector_empresa": "Siderurgia",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "tapia_sl.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/c459aedb-b3e2-48a0-9cae-b574efc4e205/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-10-30",
+  "archivo_json": "tesis/2015_Tapia_Suazo_5601.json"
+}

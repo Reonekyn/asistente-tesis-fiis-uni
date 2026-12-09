@@ -1,0 +1,62 @@
+{
+  "id": "20.500.14076/28643",
+  "uuid": "07870a65-dcbc-4472-84d2-effff7248120",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/28643",
+  "titulo": "Implementar el Sistema de Seguridad y Salud en el Trabajo, bajo los lineamientos de la Norma ISO 45001:2018, en una empresa de servicios",
+  "autores": [
+    "Estela Calixto, Alan Yember"
+  ],
+  "anio": 2025,
+  "asesor": {
+    "nombre": "Ponce Sánchez, Carlos Fidel",
+    "orcid": "https://orcid.org/0000-0002-8105-8233"
+  },
+  "jurados": [
+    "Egúzquiza Figueroa, María Enerina",
+    "Lau Carrillo, Carmen Ivonne"
+  ],
+  "tipo_trabajo": "Trabajo de suficiencia profesional",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Sistemas de gestión",
+    "Seguridad y salud en el trabajo",
+    "Norma ISO 45001:2018",
+    "Empresas de servicios",
+    "Eficacia organizacional"
+  ],
+  "resumen": "El presente trabajo tuvo por objetivo generar un ambiente más seguro y comprometido con la seguridad y salud ocupacional mediante la implantación de un sistema de gestión de Seguridad y Salud en el Trabajo bajo los lineamientos de la norma ISO 45001:2018, por lo que inicialmente se realizó un diagnóstico situacional, con los resultados obtenidos, se procedió a implementar la documentación que cumpla con los criterios de la norma ISO 45001:2018, en cada uno de los procesos determinados, logrando de esta manera un mejor manejo organizacional con respecto a seguridad y salud ocupacional, teniendo en cuanta la importancia de que el sistema nos permite alinear objetivos enfocados en SST, a la organización para cumplir metas en el desarrollo de sus actividades. Como resultado del presente sistema implementado se logró realizar, la validación mediante una auditoría interna y una auditoría externa como proceso de certificación. Se concluye el presente trabajo, que con la implementación completa del sistema de gestión bajo los lineamientos de la ISO 45001:2018 se logró cumplir con el objetivo ya que se logró implementar todos los controles necesarios en materia de SST, así como la concientización al personal reduciendo un 79% de reportes de incidencias laborales y 50% en los accidentes leves referente al año 2022 y 2023 respectivamente.",
+  "abstract_en": "The objective of this work was to generate a safer environment and commitment to occupational safety and health at work, through the implementation of a management system for Occupational Safety and Health under the guidelines of ISO 45001:2018, so initially a situational diagnosis of the service provider company was performed. With the results obtained, we proceeded to implement the documentation; that meets the criteria of ISO 45001:2018, in each of the processes determined, thus achieving better organizational management concerning occupational safety and health, taking into account the importance that the system allows us to align objectives focused on OSH, to the organization to meet goals in the development of its activities. As a result of this implemented system, validation was achieved through an internal audit and an external audit as a certification process. In conclusion the present work, the complete implementation of the management system under the guidelines of ISO 45001:2018; managed to meet the research objective since it was possible to implement all the necessary controls on OSH, as well as awareness to staff, reducing 79% of reports of occupational incidents and 50% in minor accidents referring to the year 2022 and 2023 respectively.",
+  "linea_investigacion": {
+    "linea": "Ciencia tecnológica y medio ambiente",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Sistema de seguridad y salud en el trabajo ISO 45001.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Seguridad y salud ocupacional",
+  "sector_empresa": "Servicios",
+  "acceso": "abierto",
+  "pdf": {
+    "nombre": "estela_ca.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/ec33b522-b553-4a00-8a39-1550d4f88478/content",
+    "descargable_sin_login": true
+  },
+  "otros_archivos": [
+    "estela_ca(acta).pdf",
+    "informe_de_similitud.pdf",
+    "carta_de_autorización.pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2025-11-05",
+  "archivo_json": "tesis/2025_Estela_Calixto_28643.json"
+}

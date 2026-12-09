@@ -1,0 +1,51 @@
+{
+  "id": "20.500.14076/10299",
+  "uuid": "3b7e14bf-47ae-420b-924d-8a5548bb8c0f",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/10299",
+  "titulo": "Modelos de planificación de inventarios y su influencia en el nivel de atención de servicio de repuestos de mantenimiento en una empresa productiva ubicada en Pisco",
+  "autores": [
+    "Aire Artezano, William Ronald",
+    "Córdova Carruitero, Héctor Christian"
+  ],
+  "anio": 2016,
+  "asesor": {
+    "nombre": "Huamaní Huamaní, Gloría Teresita",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Planificación de inventario",
+    "Nivel de servicio",
+    "Índice de rotación de inventario"
+  ],
+  "resumen": "En la presente tesis se propone un modelo de planificación en el nivel de: atención de servicio de repuestos de mantenimiento, dando a conocer la importancia de tener un equilibrio entre los niveles de inventarios y el costo total que estos generan.\r\nPara esto se han descrito distintos modelos de planificación de inventario, de esta manera se podrá mejorar el nivel de servicio teniendo en cuenta un adecuado costo total que comprende los costos de pedido, almacenamiento, adquisición y costo de no tener stock.\r\nPara este propósito se trabajó con la empresa Corporación Aceros Arequipa S.A. en el cual se identificó los problemas que tienen en el inventario. Con ello se desarrolló el análisis correspondiente y se realizó las mejoras pertinentes en la planificación de inventarios, para que finalmente se mida, por medio de indicadores, el nivel de servicio y rotación de inventarios para evaluar en qué medida se mejoró.\r\nPor último, se definió las conclusiones y recomendaciones que se llegaron, el cual se comparte con todos ustedes para su conocimiento y/o aplicac1ón en las empresas manufactureras que hay en el país, esperando que sea de gran utilidad a fin de tener un panorama más amplio de los inventarios dentro de la cadena de suministro.",
+  "abstract_en": "In this thesis, a planning model is proposed in the standard of care service of spare maintenance, showing the importance of a balance between inventory levels and total cost they generate.\r\nFor this, various inventory planning models were described in order to improve the level of service taking into consideration the adequate total cost that includes the costs of ordering, storage, acquisition and cost of not having stock.\r\nFor this purpose, we worked with the \"Corporación Aceros Arequipa SA\" in which we identified the problems they have in their inventory. Thus, we developed the present analysis and relevant improvements were made in the planning of inventories, to finally be measured through indicators the level of service and inventory turnover to assess to what extent improved.\r\nFinally, conclusions and recommendations were defined, which it is shared with all of you for your knowledge and/or application in manufacturing companies in the country, hoping it will be useful to have a broader picture of inventories within the\r\nsupply chain.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Modelos de planificación de inventarios de repuestos para mejorar el nivel de servicio.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión de inventarios",
+  "sector_empresa": "No especificado",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "aire_aw.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/7151bd59-4079-4190-98b4-1b62ca4b468b/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2018-04-12",
+  "archivo_json": "tesis/2016_Aire_Artezano_10299.json"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "20.500.14076/27729",
+  "uuid": "9b6acb0a-2477-4a1a-b66e-bf78140d3261",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/27729",
+  "titulo": "Modelo analítico basado en programación lineal para mejorar la planificación en una empresa de servicios",
+  "autores": [
+    "Villanueva Gonzales, Randy"
+  ],
+  "anio": 2024,
+  "asesor": {
+    "nombre": "Lau Carrillo, Carmen Ivonne",
+    "orcid": "https://orcid.org/0000-0003-3807-1931"
+  },
+  "jurados": [
+    "Flores Cisneros, Ernesto Robinson",
+    "Canelo Sotelo, César Aldo"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Programación lineal",
+    "Empresas de servicios",
+    "Modelo analítico",
+    "Planificación de recursos"
+  ],
+  "resumen": "La presente tesis tiene como objetivo desarrollar un Modelo analítico basado en programación lineal para mejorar la planificación en una empresa de servicios.\r\nEl objetivo principal es determinar en qué medida un modelo analítico basado en programación lineal mejora la planificación en una empresa de servicios, por lo cual, se buscará mejorar la eficiencia operacional, carga trabajo y experiencia del cliente. Para realizar el trabajo se desarrolla una metodología compuesta de 4 etapas para implementar el modelo propuesto. La primera consiste en la fase de desarrollo del modelo analítico, se analiza el tráfico de llamadas, se elabora el forecast, se analiza el dimensionamiento, se elabora los turnos de trabajo, se formula el modelo de programación y se calcula el capacity. La segunda fase consiste en la aplicación, elaborando el modelo to-be del proceso de programación y el cronograma de actividades de implementación a realizar. La tercera fase consiste en la propuesta de control mediante indicadores claves. Finalmente, la cuarta fase consiste en elaborar un plan de riesgo asociado al proceso para obtener el capacity donde se detalla las acciones a tomar frente a la ocurrencia de los riesgos identificados; asimismo, se elabora un cuadro de mando que facilite el seguimiento de desempeño.\r\nCon la implementación de este Modelo analítico basado en programación lineal se logrará mejorar la eficiencia operacional, la carga de trabajo del área y la experiencia del cliente.",
+  "abstract_en": "The objective of this thesis is to develop an analytical model based on linear programming to improve planning in a service company.\r\nThe main objective is to determine to what extent an analytical model based on linear programming improves resource planning in a service company, therefore, it will seek to improve operational efficiency, workload and customer experience.\r\nTo carry out the work, a methodology composed of 4 stages is developed to implement the proposed model. The first consists of the development phase of the analytical model, the call traffic is analyzed, the forecast is prepared, the sizing is analyzed, the work shifts are prepared, the programming model is formulated and the capacity is calculated. The second phase consists of the application, developing the to-be model of the programming process and the schedule of implementation activities to be carried out. The third phase consists of the control proposal using key indicators. Finally, the fourth phase consists of developing a risk plan associated with the process to obtain the capacity, which details the actions to be taken in the event of the identified risks; Likewise, a dashboard is prepared to facilitate performance monitoring. \r\nWith the implementation of this analytical model based on linear programming, operational efficiency, the area's workload and customer experience will be improved.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Programación lineal para mejorar planificación de recursos.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Optimización / Investigación de operaciones",
+  "sector_empresa": "Servicios",
+  "acceso": "abierto",
+  "pdf": {
+    "nombre": "villanueva_gr.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/a5cf01db-c02f-4a0b-af86-fbdf20181024/content",
+    "descargable_sin_login": true
+  },
+  "otros_archivos": [
+    "villanueva_gr(acta).pdf",
+    "informe_de_similitud.pdf",
+    "carta_de_autorización.pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2025-02-13",
+  "archivo_json": "tesis/2024_Villanueva_Gonzales_27729.json"
+}

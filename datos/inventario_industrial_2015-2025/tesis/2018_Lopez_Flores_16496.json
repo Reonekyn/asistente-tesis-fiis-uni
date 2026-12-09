@@ -1,0 +1,59 @@
+{
+  "id": "20.500.14076/16496",
+  "uuid": "7efde14b-29ff-481d-9c41-494ab1533c55",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/16496",
+  "titulo": "Aplicación de la Herramienta S.M.E.D. para la reducción de tiempos de preparación de máquina en una empresa que produce ampollas de vidrio hidrolítico tipo I para el sector farmacéutico",
+  "autores": [
+    "López Flores, Alejandro Miguel",
+    "Ormeño Castañeda, Pablo D'Angello"
+  ],
+  "anio": 2018,
+  "asesor": {
+    "nombre": "Agüero Mauricio, Alfredo Rolando",
+    "orcid": null
+  },
+  "jurados": [
+    "Lau Carrillo, Carmen Ivonne",
+    "Morillo Rojas, Daniel"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Máquinas",
+    "S.M.E.D",
+    "Ahorro de tiempos"
+  ],
+  "resumen": "El crecimiento de las empresas industriales ha originado que estas se expandan sin contar con un soporte adecuado para la toma de decisiones, acompañados con procesos que dejan muchos desperdicios, con tiempos exagerados y no competitivos.\r\nEn el presente documento de investigación, se muestra la aplicación de la herramienta S.M.E.D. en la empresa AMFA VITRUM S.A., herramienta que ayuda a la reducción de tiempos de preparación de maquina en los cambios de formato de las diferentes líneas de producción. Esta reducción de tiempos mejora la productividad, eficiencia y rentabilidad de la empresa haciéndola más competitiva y a su vez brindándole la oportunidad de buscar otros mercados en la región.",
+  "abstract_en": "The growth of industrial companies has caused them to expand without having adequate support far decision-making, accompanied by processes that leave a lot of waste, with exaggerated and non-competitive times.\r\nIn the present research document, the application of the tool S.M.E.D. in the company AMFA VITRUM S.A., tool that helps to reduce machine preparation times in the format changes of the different production lines. This reduction of time improves the productivity, efficiency and profitability of the company, making it more competitive and at the same time giving it the opportunity to look far other markets in the region.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Aplica SMED para reducir tiempos de preparación de máquinas.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "SMED",
+  "sector_empresa": "Manufactura",
+  "acceso": "abierto",
+  "pdf": {
+    "nombre": "lopez_fa.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/d51ac115-a491-4840-a282-ad0194ae688a/content",
+    "descargable_sin_login": true
+  },
+  "otros_archivos": [
+    "carta_de_autorización.pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2019-03-05",
+  "archivo_json": "tesis/2018_Lopez_Flores_16496.json"
+}

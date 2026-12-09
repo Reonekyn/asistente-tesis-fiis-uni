@@ -1,0 +1,49 @@
+{
+  "id": "20.500.14076/5177",
+  "uuid": "8a199f45-5917-45c9-b1fa-de00f91903f9",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/5177",
+  "titulo": "Incremento de la productividad con la aplicación de un sistema de planeamiento y control de la producción en una empresa metalmecánica del cercado de Lima",
+  "autores": [
+    "Zegarra Portuguez, Jorge Armando"
+  ],
+  "anio": 2016,
+  "asesor": {
+    "nombre": "Egúzquiza Figueroa, María Enerina",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Trabajo de suficiencia profesional",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Control de la producción",
+    "Planificación de la producción"
+  ],
+  "resumen": "Este documento presenta una propuesta de sistema de planificación y control de la producción para una empresa metalmecánica especializada en la fabricación de conectores y adaptadores hidráulicos. Esta propuesta tiene por objetivo principal mejorar los indicadores productivos y de costos. \r\nEste sistema mejorado se logró mediante la experiencia adquirida durante la actividad laboral en el área de Planeamiento y Control de la Producción en Strobbe Hnos, ya que pasé por cada puesto del área y de esta forma fui capaz de entender los puntos débiles en cada proceso. \r\nEn el desarrollo del trabajo se observan tres mejoras importantes a la metodología antes usada: el uso de una demanda estimada basada en estadísticas de ventas, el desarrollo de un planeamiento detallado y mejoras en la forma de programación. Cada uno de estos cambios trajo consigo beneficios no solo para la forma de trabajo del área sino también para otras áreas con las que se guarda relación. \r\nComo resultado del análisis se obtuvo: mejoras en el nivel de stock de productos terminados, reducción en los tiempos de entrega e incremento en la productividad. Al final estas mejoras se traducen una reducción de costos de producción. \r\nPalabras Clave: plan maestro, demanda estimada, productividad, costo – beneficio",
+  "abstract_en": "This document presents a proposal for Planning and Production Control system for an engineering company specializing in the manufacture of hydraulic connectors and adapters. This proposal mainly aims to improve production and cost indicators. \r\nThis improved system was achieved through the experience gained during the work activity in the area of Planning and Production Control in Strobbe Hnos, as I went through each position area and thus was able to understand the weaknesses in each process. \r\nIn the development of the Work three major improvements are observed to the methodology used before seen: the use of an estimated demand based on sales statistics, the development of a detailed planning and improvements in the way of programming. Each of these changes brought benefits not only to the way they work area but also for other areas with which relationship is saved. \r\nAs a result of the analysis was obtained: improvements in the level of stock of finished products, reduced delivery times and increased productivity. Eventually these improvements a reduction in production costs result.\r\nKeywords: master plan, estimated demand, productivity, cost - benefit.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Sistema de planeamiento y control de la producción para elevar productividad.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Planeamiento y control de la producción",
+  "sector_empresa": "Metalmecánica",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "zegarra_pj.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/e30afd58-cbaf-4b83-b98c-3ef3dff8f6c0/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-09-29",
+  "archivo_json": "tesis/2016_Zegarra_Portuguez_5177.json"
+}

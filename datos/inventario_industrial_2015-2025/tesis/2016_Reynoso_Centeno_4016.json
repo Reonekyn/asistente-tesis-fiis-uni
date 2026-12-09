@@ -1,0 +1,49 @@
+{
+  "id": "20.500.14076/4016",
+  "uuid": "ee0c5a63-5fb5-4ce5-b061-bef4ffe5c84a",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/4016",
+  "titulo": "Propuesta de mejora del sistema de abastecimiento en una empresa de manufactura mecánica",
+  "autores": [
+    "Reynoso Centeno, Frich"
+  ],
+  "anio": 2016,
+  "asesor": {
+    "nombre": "Huamaní Huamaní, Gloría Teresita",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Sistema de abastecimiento",
+    "Proceso industrial"
+  ],
+  "resumen": "En el presente trabajo se propone la mejora e implementa un Sistema de Abastecimiento para la  empresa en estudio para gestionar la Logística de forma eficiente evitando tanto quiebre como sobrestock; para ello se usa conceptos y herramientas de modelos como el MRP y el Costo de Inventario. Es importante mencionar que en este trabajo el modelo de Sistema de Abastecimiento incluye tanto el Sistema de Planeamiento de Demanda como el de Sistema de Planeamiento de Reposición de los materiales. \r\nAsimismo, este trabajo también  hace  hincapié en el proceso de mejora continua de los procesos de la organización, consciente de que ésta se encuentra en proceso de crecimiento y necesita optimizar y hacer más eficiente sus procesos para que penetre más en el mercado al mismo tiempo que lo hace sostenible. \r\nPalabras claves: Sobrestock, quiebres, MRP, Costo de Inventario",
+  "abstract_en": "This work suggests the enhance and executes a Supply System for the company under study , in order to manage the Logistic efficiently avoiding stock out and overstock , and uses concepts and tools of some models such as MRP\r\nand Inventory Cost that are very useful and according the reality of the company and its environment. It’s important that this work includes both the Demand Planning System and Material Replenishment Planning System.\r\nAlso , this work prioritizes the continuous improvement of the process of the organization , aware of it is in the process of growth and needs to optimize and makes its processes efficient in order to enter more to the market and becoming\r\nsustainable.\r\nKey words: Overstock, stock out, MRP, Inventory Cost",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Mejora del sistema de abastecimiento con MRP y costos de inventario.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión logística",
+  "sector_empresa": "Metalmecánica",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "reynoso_cf.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/a4d223e6-a1f8-445b-9e8e-03c1640071b3/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-08-01",
+  "archivo_json": "tesis/2016_Reynoso_Centeno_4016.json"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "20.500.14076/3210",
+  "uuid": "d9eccb51-7457-459f-b9d4-6cf97762b9e8",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/3210",
+  "titulo": "Análisis y rediseño del método de trabajo para el incremento de la productividad en el proceso de mantenimiento de pallets de una planta industrial",
+  "autores": [
+    "Adauto Aguilar, Yessenia Pamela"
+  ],
+  "anio": 2015,
+  "asesor": {
+    "nombre": "Lau Carrillo, Carmen Ivonne",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Empresas industriales",
+    "Procesos industriales"
+  ],
+  "resumen": "La productividad es un indicador que todas las organizaciones buscan mejorar, sin embargo esta sencilla relación de valores ha ocasionado que se desarrollen una variedad de instrumentos que permitan analizar, medir y mejorar este indicador, siendo uno de los instrumentos más eficaces el estudio del trabajo, el cual tiene como objetivo: examinar sistémicamente la manera cómo se está realizando una actividad, simplificar o modificar el método operativo para reducir el trabajo innecesario o excesivo y fijar el tiempo normal para la realización de esa actividad. En la presente investigación se realizó un estudio del método de trabajo del proceso de mantenimiento de pallets de una planta industrial, donde a través del: estudio de métodos, estudio de tiempos, análisis de la distribución de planta, análisis de las maquinarias y herramientas, mejoras en la mano de obra, mejora de las condiciones de trabajo y con una inversión aproximada de S/ 12,000.00 (doce mil nuevos soles), se logró incrementar la productividad del mantenimiento de pallets por turno de trabajo, reducir considerablemente los tiempos de mantenimiento por lotes de producción y el costo unitario de mantenimiento de pallets, adicionalmente se mejoró el índice de retorno por fallas ya que como parte del estudio se establecieron los estándares de calidad de los productos terminados, lográndose demostrar tangiblemente que a través del rediseño de proceso y el estudio de métodos de trabajo se puede impactar positivamente en la productividad. \r\nPalabras clave: Estudio de trabajo, mantenimiento de pallets, productividad, tiempos, costos unitarios, calidad.",
+  "abstract_en": "The productivity is key performance indicator (KPI) that all organizations seek to improve. However, this simple relation of values has caused people to develop a variety of instruments: to analyze, to measure and improve this KPI. The most important instrument to contribute it is the \"Study of Work\"; the goal of this method is to analyze systematically the way how any activity is done in order to simplify or change the work method, reduce unnecessary work and establish standard time to finish the work. \r\nIn this investigation, I performed a study of work of process pallets maintenance in an industrial plant. Where by study of methods, times, analysis of industrial layout, analysis of machines and tools, improvements in manpower, working conditions and investing S/ 12,000.00 (twelve thousand soles), it was obtained significant increases of productivity of pallets maintenance , and reduction of pallets cost unit maintenance. Studies of methods reduce the failures rate leveraged by better quality standards for finished products; proving that process redesign and study methods work can positively impact productivity. \r\nKeywords: study of work, pallets maintenance, productivity, times, unit cost, quality.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Estudio del trabajo y rediseño de método para elevar la productividad.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Estudio del trabajo",
+  "sector_empresa": "Manufactura",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "adauto_ay.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/f01693f9-3208-4d3c-a190-cfeb125a5449/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-06-12",
+  "archivo_json": "tesis/2015_Adauto_Aguilar_3210.json"
+}

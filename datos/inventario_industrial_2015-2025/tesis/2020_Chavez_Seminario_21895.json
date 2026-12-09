@@ -1,0 +1,60 @@
+{
+  "id": "20.500.14076/21895",
+  "uuid": "fd4eedb5-bfb0-4214-8b41-2fd76ce352f6",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/21895",
+  "titulo": "Uso de la metodología teoría de restricciones, Lean, Seis Sigma - TLS, para mejorar la eficiencia del sistema de gestión de calidad alimentaria en una empresa de Catering Aéreo",
+  "autores": [
+    "Chávez Seminario, Lissette Maribel"
+  ],
+  "anio": 2020,
+  "asesor": {
+    "nombre": "Zárate Otárola, Leónidas Benito",
+    "orcid": "https://orcid.org/0000-0003-0961-2196"
+  },
+  "jurados": [
+    "Osorio Marujo, Bilma Elizabeth",
+    "Krajnik Stulin, Franco Luciano"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Calidad alimentaria",
+    "Inocuidad alimentaria",
+    "Teoría de restricciones",
+    "Lean",
+    "Seis Sigma-TLS"
+  ],
+  "resumen": "El presente trabajo de tesis plantea el uso de una metodología llamada TLS, que es la fusión de elementos de la Teoría de Restricciones, el Lean y el Seis Sigma. La primera teoría nos permite identificar el cuello de botella del proceso, y las dos últimas nos brindan las herramientas para explotar al máximo dicha restricción. \r\nLa zona de trabajo focalizada es el área de desinfección, debido a los resultados que se obtienen según la criticidad de reclamos de calidad, lo que significa que una mejora en dicho sector disminuiría significativamente la criticidad relacionada con las quejas de presencia de vectores y objetos extraños. Asimismo, se considera el impacto reputacional, así como los resultados de las auditorías de calidad, ya que impactan directamente en las sedes de otros países del grupo empresarial. \r\nLa mejora del Sistema de Gestión de Calidad Alimentaria aplicando la metodología TLS, se reflejan en un incremento de la capacidad de procesamiento, mejores resultados en 5S, estimación de reducción de productos no conformes, estimación de reducción de quejas por presencia de objetos extraños y vectores, y una mejora en el cumplimiento de los puntos críticos de control de inocuidad alimentaria - HACCP.",
+  "abstract_en": "This thesis work proposes the use of a methodology called TLS, which is the fusion of elements of Theory of Constraints, Lean and Six Sigma. The first theory allows us to identify the bottleneck of the process, and the last two provide us with the tools to exploit this restriction to the fullest. \r\nThe focused work area is the disinfection area, due to the results obtained according to the criticality of quality claims, which means that an improvement in this sector would significantly reduce the criticality related to complaints of the presence of vectors and foreign objects. Likewise, the reputational impact is also considered, as well as the results of quality audits, as they directly impact the headquarters of other countries of the business group. \r\nThe improvement of the Food Quality Management System applying the TLS methodology is reflected in an increase in processing capacity, better results in 5S, estimation of reduction of non-conforming products, estimation of reduction of complaints due to the presence of foreign objects and vectors, and an improvement in compliance with the critical points of food safety control - HACCP.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "TOC, Lean y Six Sigma para mejorar sistema de calidad alimentaria.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Lean Six Sigma",
+  "sector_empresa": "Alimentos y bebidas",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "chavez_sl.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/1a1ea8c7-0379-49ef-b26a-d205636c63f0/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": [
+    "chavez_sl(acta).pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2022-04-25",
+  "archivo_json": "tesis/2020_Chavez_Seminario_21895.json"
+}

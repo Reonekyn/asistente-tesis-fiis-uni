@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+~$*.docx
+# El trabajo del estudiante puede tener datos confidenciales de la empresa: no se sube salvo que se quite esta línea
+tesis/*
+!tesis/README.md

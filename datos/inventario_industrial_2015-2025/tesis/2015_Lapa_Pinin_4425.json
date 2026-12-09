@@ -1,0 +1,51 @@
+{
+  "id": "20.500.14076/4425",
+  "uuid": "c7ef3a9e-a4fd-42d5-b401-ded1214479f1",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/4425",
+  "titulo": "Desarrollo de un modelo de gestión para empresas de transporte urbano",
+  "autores": [
+    "Lapa Piñin, Juan Edgar"
+  ],
+  "anio": 2015,
+  "asesor": {
+    "nombre": "Leyton Díaz, Víctor Adolfo",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Modelo de gestión",
+    "Transporte urbano",
+    "Optimización",
+    "Calidad"
+  ],
+  "resumen": "El transporte urbano en el Perú es considerado el segundo problema más importante en   la sociedad peruana, evidencia de esto, son las serias deficiencias que existen en el sistema de transporte urbano en la ciudad de Lima. Uno de los elementos que conforma este sistema son las empresas de transporte. Estas operan con muchas limitaciones e materia de gestión empresarial, las cuales tienen como consecuencia una operación ineficiente, un servicio de pésima calidad y la desaprobación de la sociedad limeña.\r\nLa presente investigación analiza la problemática de una empresa de transporte urbano empleando técnicas que permitan hacer un diagnóstico de su situación actual y aplicando herramientas para identificar la causa raíz de sus problemas, con el objetivo de analiza las variables que componen el modelo de gestión actual y sus principales oportunidades de mejora\r\nEl principal objetivo de esta investigación es desarrollar un modelo de gestión para una empresa de transporte urbano que incremente valor a la misma de manera sostenible optimizando el uso de sus recursos, brindando un servicio de calidad y cumpliendo con la normatividad legal vigente.\r\nLa implementación de este modelo de gestión permitirá planear, ejecutar, controlar mejorar de manera sistemática todos los procesos que contribuyan a incrementar el valor de dicha empresa.\r\nPalabras clave: modelo de gestión, transporte, optimización, calidad",
+  "abstract_en": null,
+  "linea_investigacion": {
+    "linea": "Emprendimiento e innovación, producción, competitividad y desarrollo empresarial",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Propone un modelo de gestión empresarial para empresas de transporte urbano.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Modelo de gestión",
+  "sector_empresa": "Logística y transporte",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "lapa_pj.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/cc955d55-2648-4e08-8c1f-4ab420c30698/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-08-30",
+  "archivo_json": "tesis/2015_Lapa_Pinin_4425.json"
+}

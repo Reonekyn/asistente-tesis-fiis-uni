@@ -1,0 +1,49 @@
+{
+  "id": "20.500.14076/12163",
+  "uuid": "9b852ed7-1d2b-4478-b74d-c3799c647705",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/12163",
+  "titulo": "Aplicación de la metodología Six-Sigma para el incremento de la eficiencia en una empresa agroexportadora",
+  "autores": [
+    "Uchima Flores, Cristhian Hugo"
+  ],
+  "anio": 2017,
+  "asesor": {
+    "nombre": "Egúzquiza Figueroa, María Enerina",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Incremento de eficiencia",
+    "Pensamiento Lean"
+  ],
+  "resumen": "El presente trabajo de investigación tiene por objetivo la aplicación de la metodología  Six Sigma  en los procesos involucrados, los resultados serán manifestados  en el  incremento de la eficiencia  del sistema productivo.  \r\nPara ello se utilizará la metodología  Six Sigma  en el horizonte espacial que es la empresa  LA NUEZ S.R.L, que está ubicada en el distrito de Cercado de Lima. \r\nEl aporte del trabajo  es  aplicar una serie de herramientas  comprendidas en  la metodología Six Sigma  para el correcto control de la calidad  y optimización  de procesos industriales que se suscitan en el área de producción. \r\nEl alcance del trabajo se verá reflejado en el aumento de la  productividad,  la reducción de productos con fallas; asimismo disminuirá  el costo de fabricación, incrementando  así  nuestro volumen de venta. \r\nal final del proyecto se propondrá soluciones y recomendaciones en base a la Metodología otorgando soluciones viables en el plazo determinado siendo el control de la humedad nuestro principal factor a controlar.",
+  "abstract_en": null,
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Aplica Six Sigma para incrementar la eficiencia del sistema productivo.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Six Sigma",
+  "sector_empresa": "Agroindustria",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "uchima_fc.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/3135baac-fbbd-440c-85b7-902dde64eddf/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2018-06-21",
+  "archivo_json": "tesis/2017_Uchima_Flores_12163.json"
+}

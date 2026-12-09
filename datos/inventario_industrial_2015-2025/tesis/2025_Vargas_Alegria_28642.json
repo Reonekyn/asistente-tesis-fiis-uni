@@ -1,0 +1,63 @@
+{
+  "id": "20.500.14076/28642",
+  "uuid": "1cf09016-3411-4e90-a8da-251cc4499c8c",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/28642",
+  "titulo": "Rediseño del control de accesos basado en la transformación digital para reducir colas y mejorar la trazabilidad en un almacén aduanero",
+  "autores": [
+    "Vargas Alegria, Sandra Gabriela"
+  ],
+  "anio": 2025,
+  "asesor": {
+    "nombre": "Sotelo Villena, Juan Carlos",
+    "orcid": "https://orcid.org/0000-0003-1449-6505"
+  },
+  "jurados": [
+    "Zuloaga Rotta, Luis Alberto",
+    "Medina Aquino, Luis Felipe"
+  ],
+  "tipo_trabajo": "Trabajo de suficiencia profesional",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Modelo de gestión por procesos",
+    "Procesos empresariales",
+    "Transformación digital",
+    "Trazabilidad",
+    "Control de accesos (Informática)",
+    "Depósitos aduaneros"
+  ],
+  "resumen": "El presente trabajo aborda un proyecto de transformación digital de los controles de acceso que se aplican a la carga de un almacén aduanero, dicha propuesta surge debido a que se generan colas internas y externas por los transportistas de carga para ingresar y salir de las instalaciones de la empresa ya que el transportista debe pasar por varios puntos de control en los que se realizan registros manuales de sus datos y del servicio que están brindando a los clientes; adicionalmente, ante una necesidad de recupero de información, sea por una auditoría o alguna investigación del estado, toma mucho tiempo la búsqueda para demostrar el control de todos los movimientos que realizan los transportistas una vez que ingresan a las instalaciones.\r\nPara el desarrollo del proyecto se definieron 4 etapas:\r\n1. Modelamiento AS IS.\r\n2. Medición y Análisis.\r\n3. Modelamiento TO BE.\r\n4. Implementación de la solución\r\nLa primera etapa, modelamiento AS IS, consiste en identificar el proceso y los controles establecidos por la organización; la segunda etapa, Medición y Análisis, consiste en hacer mediciones en campo, elaborar reportes estadísticos de movimientos y tiempos para analizarlos y determinar los puntos críticos del proceso, los cuellos de botella e identificar las mejoras en el proceso; la tercera etapa consiste en elaborar una propuesta solución a las colas con la digitalización del proceso, dicha solución propuesta se evalúa mediante la simulación del escenario propuesto y finalmente, en la cuarta etapa consiste en el diseño, la construcción del sistema y la implementación en campo de la solución propuesta.",
+  "abstract_en": "This professional proficiency project outlines a digital transformation initiative for the access control systems used in the loading process at a customs warehouse. The proposal was developed in response to the internal and external queues created by freight transporters waiting to enter and exit the company’s premises. This issue arises because transporters must pass through several control points where their data and the services, they provide to customers are manually recorded. Additionally, when information is needed for an audit or state investigation, it takes a considerable amount of time to track all the movements of the transporters once they enter the premises.\r\nThe project is divided into three stages:\r\n1.  AS IS Modeling\r\n2.  Measurement and Analysis\r\n3.  TO BE Modeling\r\n4.  Solution Implementation\r\nThe first stage, AS IS Modeling, involves identifying the process and the controls established by the organization. The second stage, Measurement and Analysis, \r\nincludes conducting field measurements, preparing statistical reports on movements and timings, analyzing them, and determining the critical points of the process, bottlenecks, and opportunities for improvement. The third stage involves developing a proposed solution to address bottlenecks through process digitization. This proposed solution is evaluated using a simulation of the proposed scenario. Finally, the fourth stage involves designing, building the system, and implementing the proposed solution in the field.",
+  "linea_investigacion": {
+    "linea": "Sistemas de información",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Transformación digital del control de accesos y trazabilidad.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Transformación digital",
+  "sector_empresa": "Logística y transporte",
+  "acceso": "abierto",
+  "pdf": {
+    "nombre": "vargas_as.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/dadbe7e1-45c8-43ba-890f-cf055b2e66af/content",
+    "descargable_sin_login": true
+  },
+  "otros_archivos": [
+    "vargas_as(acta).pdf",
+    "informe_de_similitud.pdf",
+    "carta_de_autorización.pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2025-11-05",
+  "archivo_json": "tesis/2025_Vargas_Alegria_28642.json"
+}

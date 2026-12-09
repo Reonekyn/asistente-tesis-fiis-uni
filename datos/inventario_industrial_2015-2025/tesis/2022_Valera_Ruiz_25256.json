@@ -1,0 +1,58 @@
+{
+  "id": "20.500.14076/25256",
+  "uuid": "184d70db-88f6-4711-a85c-9bd86f44d099",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/25256",
+  "titulo": "Aplicación de la mejora continua para incrementar la cobertura de ventas en una distribuidora de consumo masivo",
+  "autores": [
+    "Valera Ruiz, Marlon Roldan"
+  ],
+  "anio": 2022,
+  "asesor": {
+    "nombre": "Egúzquiza Figueroa, María Enerina",
+    "orcid": "https://orcid.org/0009-0000-9322-8327"
+  },
+  "jurados": [
+    "Lau Carrillo, Carmen Ivonne",
+    "Krajnik Stulin, Franco Luciano"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Mejora continua",
+    "Atención al cliente",
+    "Ventas"
+  ],
+  "resumen": "El objetivo de la tesis es plantear mejoras a la atención de clientes (bodegas) de una distribuidora de alimentos para incrementar la Cobertura de ventas dentro del territorio de Lima Norte. Este pilar del negocio permite asegurar la presencia y visibilidad de los productos en el punto de venta y mantener la satisfacción del cliente (bodeguero) y consumidor final, que son vitales para el crecimiento en el mercado de la empresa y su proveedor al mediano y largo plazo. \r\nPara ello se aplica la metodología de los Siete pasos de mejora continua, que permite evaluar la situación inicial de los procesos involucrados, definir los objetivos y actividades a desarrollar, analizar las causas principales para luego implementar las acciones de mejora y hacer la medición de los indicadores durante la ejecución, determinando su impacto. \r\nTodo ello generará un trabajo estandarizado de la Fuerza de ventas, los supervisores de campo y el equipo Backoffice, incrementará el volumen de ventas y el alcance territorial de la distribuidora en Lima Norte, así como contribuirá a mejorar la rentabilidad y la satisfacción sus clientes.",
+  "abstract_en": "The objective of the thesis is to propose improvements to customer service (stores) of a food distributor to increase sales coverage within the territory of North Lima. This pillar of the business ensures the presence and visibility of the products at the point of sale and maintains the satisfaction of the client (store owners) and final consumer, which are vital for the market growth of the company and its supplier in the medium and long term. \r\nFor this, the methodology of the Seven steps of continuous improvement is applied, which allows evaluating the initial situation of the processes involved, defining the objectives and activities to be developed, analyzing the main causes and then implementing the improvement actions and measuring the indicators during execution, determining their impact. \r\nAll of this will generate standardized work for the sales force, field supervisors and the Backoffice team, will increase the sales volume and the territorial scope of the distributor in North Lima, as well as contribute to improving profitability and customer satisfaction.",
+  "linea_investigacion": {
+    "linea": "Desarrollo de mercados, productos y marcas",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Mejora continua orientada a incrementar cobertura de ventas y clientes.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Mejora de procesos",
+  "sector_empresa": "Retail / Comercio",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "valera_rm.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/7a284ebe-3ee4-413e-b046-c70200892080/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": [
+    "valera_rm(acta).pdf"
+  ],
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2023-06-28",
+  "archivo_json": "tesis/2022_Valera_Ruiz_25256.json"
+}

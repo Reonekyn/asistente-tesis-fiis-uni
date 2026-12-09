@@ -1,0 +1,49 @@
+{
+  "id": "20.500.14076/6523",
+  "uuid": "a50bc97b-b7b2-4b4a-9adf-7a4058101b27",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/6523",
+  "titulo": "Plan de implementación de una PMO alineada al PMBOK en una empresa del rubro construcción",
+  "autores": [
+    "Longobardi Chávez, Juan Carlos"
+  ],
+  "anio": 2015,
+  "asesor": {
+    "nombre": "Arce Solís, Teófila Irene",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Informe de suficiencia",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Construcción",
+    "Gestión de proyecto"
+  ],
+  "resumen": "El presente informe propone un Plan de Implementación de una Oficina de Administración de Proyectos (PMO) con el fin de brindar métodos, herramientas y plantillas a la Gerencia de Producción de una empresa del rubro construcción, para que pueda gestionar de manera eficiente costos, tiempos, riesgos y comunicaciones, a fin de aumentar la eficiencia en todos los proyectos de LA EMPRESA.\r\nLA EMPRESA realiza sus proyectos bajo métodos y procedimientos adoptados de las empresas matrices habiendo obtenido buenos resultados en los primeros años y con pocos proyectos. Como consecuencia del crecimiento en las inversiones de infraestructura en el Perú, actualmente el número de proyectos que se manejan es bastante alto. Esta situación ha generado frecuentes incumplimientos en los cronogramas, sobrecostos para la empresa y una mala gestión de riesgos y comunicaciones.\r\nPara resolver esta situación se ha desarrollado un plan de implementación de una PMO. Dicha PMO se implementará de acuerdo a las buenas prácticas de Gestión de Proyectos delineadas por el PMI a través del PMBOK.\r\nCon la implementación se espera aumentar la utilidad de cada proyecto reduciendo los sobrecostos en un 20%, cumplir el cronograma consiguiendo tener una mejor imagen ante los clientes, aprender a gestionar los riesgos a fin de poder adelantarse, reducirlos e incluso eliminar algunos y mejorar las comunicaciones dentro de la empresa.",
+  "abstract_en": null,
+  "linea_investigacion": {
+    "linea": "Emprendimiento e innovación, producción, competitividad y desarrollo empresarial",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Plan de implementación de una PMO basada en PMBOK.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión de proyectos",
+  "sector_empresa": "Construcción",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "longobardi_cj.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/57cbc572-4573-4746-93f0-eea287d9d9eb/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-11-29",
+  "archivo_json": "tesis/2015_Longobardi_Chavez_6523.json"
+}

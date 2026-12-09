@@ -1,0 +1,56 @@
+{
+  "id": "20.500.14076/16411",
+  "uuid": "e4207b8d-2761-4e8e-b146-8b9599d6a3ab",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/16411",
+  "titulo": "Aplicación de la metodología SMED para el incremento de la eficiencia de una máquina empacadora de esponjas y paños en una empresa productora de artículos para el cuidado y limpieza del hogar",
+  "autores": [
+    "Morales Ramos, Edson Rubén"
+  ],
+  "anio": 2018,
+  "asesor": {
+    "nombre": "Sotelo Villena, Juan Carlos",
+    "orcid": "https://orcid.org/0000-0003-1449-6505"
+  },
+  "jurados": [
+    "Parra Osorio, Hernan Julio",
+    "Cieza de León Tuesta, Eduardo José"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Metodología SMED",
+    "Máquina empaquetadora",
+    "Eficiencia"
+  ],
+  "resumen": "La presente investigación se desarrolla en el área de producción de una empresa que fabrica y comercializa productos para el cuidado y la limpieza del hogar, a través del análisis de Pareto en la cantidad de insumos y horas disponibles se identificó que la máquina empacadora produce el 40% de insumos del área de producción.\r\nSe busca mejorar el proceso de producción mediante la reducción de tiempo de cambios de formato a través del análisis de las paradas en el diagrama de Pareto donde se identificó que las paradas más representativas se deben a los tiempo de cambio de formato, por ello la aplicación de la metodología SMED se aplicará para la reducción de los tiempo de cambio de formato con el objetivo de incrementar la disponibilidad de equipo, asimismo se identificó a través del análisis del reporte histórico de calidad que la cantidad de piezas defectuosas era una cantidad representativa por lo cual se aplican diversas mejoras resultantes de los planes de acción de la aplicación de la metodología SMED.\r\nFinalmente, a través del incremento de la disponibilidad y del número de piezas en buen estado se logrará el incremento del indicador OEE dando por consecuencia el aumento de la capacidad de planta, reducción de costos de producción y aumento de la competitividad.",
+  "abstract_en": "This research is developed in the production area of a company that manufactures and markets products for the care and cleaning of the home, through Pareto analysis in the amount of supplies and available hours it was identified that the packing machine produces the 40 % of inputs of the production area.\r\nIt seeks to improve the production process by reducing the time of format changes through the analysis of stops in the Pareto diagram where it was identified that the most representative stops are due to the time of format change, therefore the application of the SMED methodology will be applied for the reduction of the time of change of format in order to increase the availability of equipment, likewise it was identified through the analysis of the historical quality report that the quantity of defective parts was a representative quantity so which apply various improvements resulting from the action plans of the application of the SMED methodology.\r\nFinally, through the increase in availability and the number of parts in good condition, the increase in the OEE indicator will be achieved, resulting in an increase in plant capacity, reduction in production costs and an increase in competitiveness.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Aplica SMED para incrementar eficiencia de máquina empacadora.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "SMED",
+  "sector_empresa": "Manufactura",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "morales_re.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/423aefc3-b45f-4233-8cbd-1bc879d350ef/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2019-03-01",
+  "archivo_json": "tesis/2018_Morales_Ramos_16411.json"
+}

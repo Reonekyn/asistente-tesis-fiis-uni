@@ -1,0 +1,50 @@
+{
+  "id": "20.500.14076/7905",
+  "uuid": "4dd376b9-5443-4b6d-bc54-519d55c359aa",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/7905",
+  "titulo": "Diseño e implementación del modelo Lean Six Sigma Kimyel para la mejora de la competitividad de una empresa del sector farmacéutico",
+  "autores": [
+    "Abad Miranda, Elvis Jhordan",
+    "Ccapatinta Casallo, Kimberly Susannet Annet"
+  ],
+  "anio": 2016,
+  "asesor": {
+    "nombre": "Cieza de León Tuesta, Eduardo José",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Innovación y mejora de procesos",
+    "Control de calidad"
+  ],
+  "resumen": "La presente Tesis pretende demostrar que mediante la implementación de la Metodología KIMYEL se logra la mejora de la competitividad exportadora de la empresa AMFA VITRUM S.A., lo cual deberá verse reflejado en una mayor participación de mercado en la región Latinoamericana; para la consecución de la mejora se diseñó la metodología KIMYEL cuyo método de implementación consta de 12 pasos denominados: “Los 12 pasos hacia la competitividad Global”, la implementación permite la mejora de la empresa en 5 aspectos claves, estos son: Calidad, Costo, Rapidez, Relaciones y la Innovación; para la consecución de la mejora, la metodología se apoya principalmente en las técnicas del Lean Manufacturing y Six Sigma. Así mismo debemos mencionar que la metodología se apoya en los Principios de: Norma ISO 9001: 2015, ISO 15378: 2015, ISO 9187-1: 2010, ISO 8362 - 1:2010, ISO 2859 - 1; y de las buenas prácticas descritas en los manuales BPMM 2012 Mincetur, GUÍA PMBOK 5ta Edición, PENX 2025 y el Manual de Oslo.",
+  "abstract_en": "The present thesis claim to demonstrate that through the implementation of the KIMYEL Methodology, it is possible to improve the export competitiveness of AMFA VITRUM S.A. company, which should be reflected in a greater market share in the Latin American region; for the achievement of the improvement, a method of implementation of the methodology was designed, which is detailed along 12 steps called: \"The 12 steps towards global competitiveness\", the implementation of this method allows the improvement of the company in 5 key aspects, these are: Quality, Cost, Speed, Relationships and Innovation; to achieve the improvement, the methodology is based mainly on Lean Manufacturing and Six Sigma techniques. We must also mention that the methodology is based on the following principles: ISO 9001:2015, ISO 15378:2015, ISO 9187-1: 2010, ISO 8362-1: 2010, ISO 2859-1; and of the good practices described in the manuals: Good Practices of Marketing and Manufacturing BPMM 2012 Mincetur, GUIDE PMBOK 5th Edition, PENX 2025 and the Oslo Manual.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Modelo Lean Six Sigma para mejorar calidad y competitividad.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Lean Six Sigma",
+  "sector_empresa": "Farmacéutica",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "abad_me.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/a4abc47f-57a8-47f1-ad02-32b0ed82e091/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2018-01-19",
+  "archivo_json": "tesis/2016_Abad_Miranda_7905.json"
+}

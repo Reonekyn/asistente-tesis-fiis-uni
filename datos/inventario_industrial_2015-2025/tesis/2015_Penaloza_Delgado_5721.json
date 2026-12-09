@@ -1,0 +1,50 @@
+{
+  "id": "20.500.14076/5721",
+  "uuid": "789e33e5-24cd-4aea-8f99-1bc4abf62cf1",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/5721",
+  "titulo": "Optimización de la nómina del personal agrícola de una corporación agroindustrial",
+  "autores": [
+    "Peñaloza Delgado, Judith Carolina"
+  ],
+  "anio": 2015,
+  "asesor": {
+    "nombre": "Morillo Rojas, Daniel",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Informe de suficiencia",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Personal agrícola",
+    "Módulo SAP HCM",
+    "Gestión de la producción"
+  ],
+  "resumen": "El presente informe tiene como objetivo optimizar la nómina del personal agrícola de una Corporación Agroindustrial. Para ello, el informe se estructura en cinco capítulos. En el primer capítulo se presenta el Diagnóstico Funcional en el que se detallan las empresas que forman parte de la Corporación, sus Grupos de Interés, sus productos, sus procesos de producción, el sector productivo junto con la estructura organizativa de la Corporación; y el Diagnóstico Estratégico en el que se presenta la Misión, Visión y Pilares de la Corporación. De manera adicional se presenta un análisis externo e interno de la misma. En el segundo capítulo, Marco Teórico, se define lo que es Nómina y se describe la importancia de la equidad en las remuneraciones como parte de la satisfacción del personal. En el tercer capítulo. Proceso de Toma de Decisiones, se identifica el problema y se plantean las alternativas de solución. Además, se detallan los pasos a seguir para la implementación de la alternativa seleccionada. En el cuarto capítulo. Evaluación de resultados, se detallan los resultados de la alternativa seleccionada de acuerdo a criterios de evaluación como Eficiencia, Eficacia, Tiempo, Calidad y Costo. También se presenta el análisis beneficio costo de dicha alternativa. Por último, se concluye que para optimizar la nómina es necesario reducir los costos de mantenimiento del sistema, reducir el tiempo de procesamiento e identificar los errores comunes. Así mismo, se recomienda utilizar la metodología ASAP porque permite organizar todas las actividades involucradas en el desarrollo de mejoras en el sistema SAP.",
+  "abstract_en": null,
+  "linea_investigacion": {
+    "linea": "Sistemas de información",
+    "inferida": true,
+    "confianza": "media",
+    "justificacion": "Optimiza la nómina agrícola mediante el módulo SAP HCM.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Implementación ERP",
+  "sector_empresa": "Agroindustria",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "penaloza_dc.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/c1e38cc7-023c-497d-ada1-6ab102b2643a/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-11-08",
+  "archivo_json": "tesis/2015_Penaloza_Delgado_5721.json"
+}

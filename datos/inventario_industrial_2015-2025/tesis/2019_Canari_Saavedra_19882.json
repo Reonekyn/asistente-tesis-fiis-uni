@@ -1,0 +1,56 @@
+{
+  "id": "20.500.14076/19882",
+  "uuid": "17fc7b85-9640-4929-8cca-d2c130b7ac27",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/19882",
+  "titulo": "Aplicación de la metodología de la mejora continua para incrementar la eficacia en una empresa de cerámica",
+  "autores": [
+    "Cañari Saavedra, Jeysson David"
+  ],
+  "anio": 2019,
+  "asesor": {
+    "nombre": "Sotelo Villena, Juan Carlos",
+    "orcid": "https://orcid.org/0000-0003-1449-6505"
+  },
+  "jurados": [
+    "Parra Osorio, Hernan Julio"
+  ],
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": {
+    "codigo": "2.11.04",
+    "nombre": "Ingeniería industrial"
+  },
+  "palabras_clave": [
+    "Metodología de los siete pasos",
+    "Mapa de procesos",
+    "Eficacia",
+    "Mejora continua"
+  ],
+  "resumen": "El presente proyecto muestra la aplicación de la metodología de los siete pasos de mejora continua en la cual se establece un nuevo modelo de control de recuperación de paletas vacías, este modelo será aplicado en la jefatura de transporte y distribución en el área de recuperación de paletas de la empresa Cerámica Lima S.A.\r\nActualmente el conocimiento que se tiene es tácito y no se cuenta con todos los procesos documentados evitando así poder ser estudiados y finalmente mejorados, además originan lentitud en las decisiones que se dan al momento de recuperar las paletas lo cual se resume en perdida de dinero.\r\nEl objetivo del estudio es determinar de qué manera la aplicación de la metodología de los siete pasos de la mejora continua mejorará o incrementará la eficacia en la recuperación de paletas vacías de la empresa Cerámica Lima.\r\nPara ello se considera diversas herramientas de los siete pasos de la mejora continua como mapa de procesos, diagrama Ishikawa entre otros.\r\nLos resultados del estudio mostraran una mejora en la eficacia del proceso de recuperación de paletas vacías, lo cual permitirá brindar un mejor servicio al cliente, además del ahorro por la no compra de paletas nuevas ya que al mes se despacha más de 35000 paletas con cerámico.",
+  "abstract_en": "This project shows the application of the methodology of the seven steps of continuous improvement in which a new empty pallet recovery control model is established, this model will be applied in the transport and distribution headquarters in the pallet recovery area of the company Cerámica Lima SACurrently, the knowledge that is available is tacit and not all the documented processes are counted, thus avoiding being able to be studied and finally improved, in addition they cause slowness in the decisions that are given at the time of recovering the pallets, which is summarized in lost money.\r\nThe objective of the study is to determine how the application of the seven-step methodology of continuous improvement will improve or increase the efficiency in the recovery of empty pallets of the company Cerámica Lima.\r\nFor this, various tools of the seven steps of continuous improvement are considered as a process map, Ishikawa diagram among others.\r\nThe results of the study will show an improvement in the efficiency of the empty pallet recovery process, which will allow us to provide a better customer service, in addition to the savings for not buying new pallets since more than 35,000 ceramic pallets are shipped per month.",
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Metodología de siete pasos de mejora continua en distribución.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Mejora continua",
+  "sector_empresa": "Manufactura",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "canari_sj.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/b58ef5bb-088b-4534-a329-e7c512ba71f8/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2021-02-25",
+  "archivo_json": "tesis/2019_Canari_Saavedra_19882.json"
+}

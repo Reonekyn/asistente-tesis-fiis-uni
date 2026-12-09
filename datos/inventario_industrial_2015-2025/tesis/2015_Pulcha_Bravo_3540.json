@@ -1,0 +1,50 @@
+{
+  "id": "20.500.14076/3540",
+  "uuid": "72098a86-d99b-4c94-819e-bd3dafb4201e",
+  "url": "https://repositorio.uni.edu.pe/handle/20.500.14076/3540",
+  "titulo": "Implementación de un modelo de mantenimiento autónomo en un departamento de producción de detergentes",
+  "autores": [
+    "Pulcha Bravo, Doris Lizbeth"
+  ],
+  "anio": 2015,
+  "asesor": {
+    "nombre": "Monzón Fernández, Jorge Felipe",
+    "orcid": null
+  },
+  "jurados": null,
+  "tipo_trabajo": "Tesis",
+  "grado": {
+    "nivel": "Título Profesional",
+    "nombre": "Ingeniero Industrial",
+    "disciplina": "Ingeniería Industrial",
+    "facultad": "Facultad de Ingeniería Industrial y de Sistemas (FIIS)"
+  },
+  "area_ocde": null,
+  "palabras_clave": [
+    "Empresas industriales",
+    "Mantenimiento industrial",
+    "Detergentes"
+  ],
+  "resumen": "En la actualidad, el sector industrial se enfrenta a los grandes retos que conlleva la Globalización, tratados de comercio internacional, acuerdos de importaciones, etc. Dentro de este contexto, toda empresa que se desempeñe dentro de cualquier rubro relacionado a la industria, poseería la obligación de garantizar un crecimiento operacional que satisfaga las crecientes demandas del sector y así convertirse en una empresa altamente competitiva dentro de los mercados internacionales.\r\nBajo este enfoque, el sector industrial debe garantizar una optimización en la calidad de producción. Esto se logra mediante una gestión eficiente de los recursos humanos y físicos disponibles, empleando materia prima de calidad y garantizando el buen funcionamiento y disponibilidad de la maquinaria de producción. Es entonces que surge el Mantenimiento Autónomo como una herramienta de administración industrial que involucra sistemas de dirección, cultura organizacional y talento humano, que busca racionalizar la gestión de todos los recursos que integran el proceso productivo, de manera que puedan optimizarse tanto su rendimiento como su productividad. El Mantenimiento Autónomo debe entenderse entonces como una estrategia amplia, orientada a las personas, máquinas y equipos, buscando maximizar la eficiencia de las maquinas, el proceso y la calidad del producto\r\n\r\nLa finalidad del presente documento es proporcionar elementos, propuestas y herramientas que permitan implementar un adecuado modelo de Mantenimiento Autónomo en una empresa del sector manufacturero de nuestro país. Las propuestas planteadas están acorde a las necesidades y recursos disponibles con los que se cuenta en la empresa, y tienen la finalidad de incrementar la disponibilidad de sus activos y por ende mejorar la producción y la calidad de la misma.",
+  "abstract_en": null,
+  "linea_investigacion": {
+    "linea": "Modelos de mejoramiento de la producción",
+    "inferida": true,
+    "confianza": "alta",
+    "justificacion": "Implementa mantenimiento autónomo (TPM) en producción de detergentes.",
+    "fuente_lineas": "Líneas de investigación FIIS – Ingeniería Industrial (R.D. N° 0215-18)"
+  },
+  "tema_principal": "Gestión de mantenimiento",
+  "sector_empresa": "Química",
+  "acceso": "restringido",
+  "pdf": {
+    "nombre": "pulcha_bd.pdf",
+    "url": "https://repositorio.uni.edu.pe/server/api/core/bitstreams/a8f018b0-f3ab-41f8-bdd0-4181910cd601/content",
+    "descargable_sin_login": false
+  },
+  "otros_archivos": null,
+  "licencia": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "idioma": "spa",
+  "fecha_ingreso_repositorio": "2017-06-28",
+  "archivo_json": "tesis/2015_Pulcha_Bravo_3540.json"
+}
